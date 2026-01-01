@@ -1,0 +1,237 @@
+SYMON'S INTERNET RADIO PLAYER v1.5.6 - RELEASE NOTES
+====================================================
+
+CRITICAL SCHEDULER TIMING FIXES:
+---------------------------------
+Fixed timing issues that were causing error messages and incorrect
+behavior when scheduled recordings started.
+
+BUGS FIXED IN v1.5.6:
+---------------------
+
+1. ✓ FIXED: "Please start playing" error during scheduled recordings
+2. ✓ FIXED: Scheduler now properly waits for stream to start
+3. ✓ FIXED: Stop Recording button now stops station for "Record Only"
+4. ✓ FIXED: Better synchronization between playback and recording
+
+DETAILED ISSUE DESCRIPTIONS:
+-----------------------------
+
+**Issue 1: "Please Start Playing" Error Message**
+Problem: When scheduled recording started, a messagebox appeared saying
+"Please start playing a station first" even though recording was
+starting correctly.
+
+Root Cause: The scheduler called play_station() asynchronously
+(using root.after()), then immediately called start_recording()
+(also asynchronously). The recording check for is_playing() happened
+before the stream had actually started.
+
+Solution: Scheduler now waits synchronously for the player to
+actually start playing before initiating recording. It checks
+player.is_playing() in a loop for up to 10 seconds.
+
+Result: No more error messages, recording starts smoothly.
+
+**Issue 2: Station Continued Playing After Stop Recording**
+Problem: When Stop Recording button was pressed for a scheduled
+"Record Only" recording, the recording stopped but the station
+continued playing.
+
+Root Cause: The stop_recording() function didn't know if this was
+a scheduled "Record Only" recording that should also stop the station.
+
+Solution: Added scheduled_record_only flag that tracks whether this
+is a "Record Only" scheduled recording. When Stop Recording is pressed,
+if this flag is true, the station is automatically stopped.
+
+Result: Stop Recording button now properly stops both recording AND
+playback for "Record Only" schedules.
+
+**Issue 3: Better Scheduler Timing**
+Problem: Previous version used a fixed 3-second wait which wasn't
+always enough for streams to start.
+
+Solution: Implemented intelligent waiting that:
+- Checks player.is_playing() every 0.5 seconds
+- Waits up to 10 seconds for stream to start
+- Fails gracefully if stream doesn't start
+- Only starts recording once stream is confirmed playing
+
+Result: More reliable scheduled recordings that adapt to different
+stream startup times.
+
+HOW SCHEDULER NOW WORKS:
+-------------------------
+
+**Execution Flow:**
+
+1. **Schedule Triggers**
+   - Checks if already recording (prevents duplicates)
+   - If yes, skips this schedule
+
+2. **Start Playback**
+   - Calls play_station() asynchronously
+   - Enters wait loop
+
+3. **Wait for Playback** (NEW!)
+   - Checks player.is_playing() every 0.5 seconds
+   - Maximum wait: 10 seconds
+   - If stream doesn't start, schedule fails gracefully
+
+4. **Confirm Playing** (NEW!)
+   - Only proceeds when stream is actually playing
+   - No more race conditions
+
+5. **Start Recording**
+   - Calls start_recording() with duration
+   - Sets scheduled_record_only flag if needed
+
+6. **Monitor Recording**
+   - Waits for recording to complete
+   - Checks is_recording status every second
+
+7. **Stop Appropriately**
+   - "Record Only": Stops station after recording
+   - "Play and Record": Leaves station playing
+   - "Play Only": Stops after playback duration
+
+STOP RECORDING BUTTON BEHAVIOR:
+--------------------------------
+
+**For Manual Recordings:**
+- Stops recording
+- Station continues playing
+- User manually stops station if desired
+
+**For "Record Only" Schedules:** (FIXED)
+- Stops recording
+- Automatically stops station
+- Clean shutdown
+
+**For "Play and Record" Schedules:**
+- Stops recording
+- Station continues playing
+- User manually stops station if desired
+
+TESTING RECOMMENDATIONS:
+------------------------
+
+**Test "Record Only" Schedule:**
+1. Create schedule for 1 minute from now
+2. Set action to "Record Only"
+3. Set duration to 2 minutes
+4. Wait for schedule to start
+5. Verify:
+   - No error messages ✓
+   - Station starts playing ✓
+   - Recording starts ✓
+6. Press Stop Recording button after 30 seconds
+7. Verify:
+   - Recording stops ✓
+   - Station stops ✓
+   - Only one MP3 file created ✓
+
+**Test Schedule Completion:**
+1. Create 2-minute "Record Only" schedule
+2. Let it run to completion
+3. Verify:
+   - Recording stops at 2 minutes ✓
+   - Station stops automatically ✓
+   - MP3 file is complete ✓
+
+**Test "Play and Record" Schedule:**
+1. Create 2-minute "Play and Record" schedule
+2. Let it run to completion
+3. Verify:
+   - Recording stops at 2 minutes ✓
+   - Station continues playing ✓
+
+TIMING IMPROVEMENTS:
+--------------------
+
+**Old Behavior:**
+- Fixed 3-second wait
+- No verification of playback
+- Could start recording before stream ready
+- Race conditions possible
+
+**New Behavior:**
+- Dynamic wait (up to 10 seconds)
+- Verifies playback before recording
+- Adapts to different stream startup times
+- No race conditions
+
+**Typical Timing:**
+- Fast streams: 1-2 seconds
+- Average streams: 2-4 seconds
+- Slow streams: 4-7 seconds
+- Failed streams: Timeout at 10 seconds
+
+ERROR HANDLING:
+---------------
+
+**If Stream Fails to Start:**
+- Scheduler logs error message
+- Schedule exits gracefully
+- No error popup (silent fail)
+- Can be seen in console/logs
+
+**If Already Recording:**
+- Schedule is skipped
+- Logged to console
+- No duplicate recordings
+- No error messages
+
+COMPATIBILITY:
+--------------
+
+All previous features work correctly:
+✓ Manual recordings
+✓ Timed recordings
+✓ Scheduled recordings
+✓ Auto-split recordings
+✓ Pause/resume during disconnection
+✓ All three schedule action types
+
+UPGRADING FROM v1.5.5:
+----------------------
+
+1. Replace v1.5.5 file with v1.5.6
+2. All existing schedules work unchanged
+3. Behavior improvements are automatic
+4. Test your schedules to see the improvement
+
+KNOWN BEHAVIORS:
+----------------
+
+1. **Station Plays During "Record Only":**
+   - This is required for recording
+   - Station now stops when recording completes
+   - Cannot record without playback
+
+2. **Maximum 10-Second Wait:**
+   - If stream doesn't start in 10 seconds, schedule fails
+   - This prevents infinite waiting
+   - Usually streams start in 2-4 seconds
+
+3. **One Recording at a Time:**
+   - If schedules overlap, second is skipped
+   - This prevents duplicate files and conflicts
+   - Plan schedules to not overlap
+
+SUMMARY OF FIXES:
+-----------------
+
+v1.5.6 fixes the remaining scheduler issues:
+- No more error messages during scheduled recordings
+- Stop Recording button properly stops station for "Record Only"
+- Better timing and synchronization
+- More reliable scheduled recordings
+
+All major scheduler issues from v1.5.5 are now resolved.
+
+Released: December 30, 2024
+Version: 1.5.6
+Priority: CRITICAL - Essential for anyone using scheduled recordings
+Upgrade: Highly recommended, especially if using scheduler

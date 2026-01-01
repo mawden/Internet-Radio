@@ -1,0 +1,102 @@
+SYMON'S INTERNET RADIO PLAYER v1.6.9 - DARK MODE & UI POLISH
+=============================================================
+
+NEW IN v1.6.9:
+--------------
+
+✓ NEW: Dark Mode toggle in Settings tab
+✓ Improved: Recording timer now BLACK and BOLD for better visibility
+✓ Updated: Version numbers throughout code
+
+FEATURE: DARK MODE
+------------------
+
+LOCATION: Settings tab → Appearance section
+
+HOW TO USE:
+1. Go to Settings tab
+2. Find "Appearance" section
+3. Check "Enable Dark Mode"
+4. Entire application switches to dark theme instantly!
+
+DARK MODE COLORS:
+- Background: Dark gray (#2b2b2b)
+- Text: White (#ffffff)
+- Frames: Medium gray (#3c3c3c)
+- Entry fields: Dark gray (#404040)
+- Spectrum: Black (always)
+
+BENEFITS:
+✓ Reduced eye strain in low light
+✓ Better for nighttime use
+✓ More comfortable for extended listening
+✓ Professional appearance
+✓ Battery saving on OLED screens
+
+IMPROVEMENT: RECORDING TIMER
+----------------------------
+
+CHANGED: Recording timer text color and weight
+
+BEFORE: Orange text, normal weight
+AFTER:  BLACK text, BOLD weight
+
+BENEFITS:
+✓ Much easier to see at a glance
+✓ Stands out more clearly
+✓ Better readability
+✓ Works well in both light and dark modes
+
+LOCATION: Recording section → Right side
+Format: "Time remaining: MM:SS" (bold black text)
+
+SETTINGS TAB LAYOUT:
+-------------------
+
+┌─ Settings ─────────────────────┐
+│ ┌─ Spectrum Analyzer ────┐     │
+│ │ ○ Bars ○ Wave ○ Blocks │     │
+│ └────────────────────────┘     │
+│                                │
+│ ┌─ Appearance ───────────┐     │
+│ │ ☑ Enable Dark Mode      │ ← NEW!
+│ └────────────────────────┘     │
+└────────────────────────────────┘
+
+USAGE TIPS:
+-----------
+
+**Use Dark Mode for:**
+- Nighttime listening
+- Dark rooms
+- Extended sessions
+- Reducing eye strain
+
+**Use Light Mode for:**
+- Daytime use
+- Bright environments
+- Well-lit rooms
+
+**Recording Timer:**
+Bold black text makes it easy to monitor time remaining
+from across the room!
+
+COMPATIBILITY:
+--------------
+
+✓ All v1.6.8 features work
+✓ Can switch themes anytime
+✓ No restart needed
+✓ No breaking changes
+
+UPGRADING:
+----------
+
+1. Replace v1.6.8 with v1.6.9
+2. Try dark mode in Settings tab ✓
+3. Notice bold recording timer ✓
+
+Released: December 31, 2024
+Version: 1.6.9
+Type: UI ENHANCEMENT
+Priority: RECOMMENDED - Better visibility

@@ -1,0 +1,13 @@
+# Symon's Internet Radio - Station List
+# Format: Station Name | Stream URL
+# Lines starting with # are comments and will be ignored
+# Exported: 2025-12-29 23:27:46
+#======================================================================
+
+1.FM Classic Rock | http://stream.1fm.com/crock
+Absolute Classic Rock | https://edge-bauerall-01-gos2.sharp-stream.com/absoluteclassicrock.mp3
+Kerrang! Radio | https://edge-bauerall-01-gos2.sharp-stream.com/kerrang.mp3
+Nordic Lodge Copenhagen | http://radio.streemlion.com:1160/stream
+Planet Rock | https://edge-bauerall-01-gos2.sharp-stream.com/planetrock.mp3
+Radio Paradise - Rock Mix (128k) | http://stream.radioparadise.com/rock-128
+Radio Paradise - Rock Mix (192k) | http://stream.radioparadise.com/rock-192

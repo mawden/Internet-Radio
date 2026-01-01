@@ -1,0 +1,122 @@
+SYMON'S INTERNET RADIO PLAYER v1.7.1 - BUG FIX
+===============================================
+
+NEW IN v1.7.1:
+--------------
+
+✓ Fixed: Schedule dialog button layout
+✓ Updated: Dialog height increased for proper spacing
+
+BUG FIX: SCHEDULE DIALOG LAYOUT
+--------------------------------
+
+PROBLEM:
+In v1.7.0, the Save and Cancel buttons in the Add/Edit Schedule
+dialog were positioned at row 5, overlapping with the new Alarm
+Clock controls (also at rows 5-6).
+
+Result: Buttons appeared on top of the Alarm Clock checkbox and
+description text, making both unusable.
+
+ROOT CAUSE:
+When Alarm Clock feature was added, it used rows 5-6, but the
+button frame was still positioned at row 5, causing overlap.
+
+SOLUTION:
+✓ Moved button frame to row 7 (after Alarm Clock section)
+✓ Increased dialog height from 500px to 550px
+✓ Proper spacing for all controls
+
+BEFORE (v1.7.0):
+┌─ Add Schedule ─────────────────┐
+│ Time: [09]:[00]                │ Row 0
+│ Duration: [60]                 │ Row 1
+│ Station: [BBC ▼]               │ Row 2
+│ Days: ☐ Mon ☐ Tue...           │ Row 3
+│ Action: ○ Play...              │ Row 4
+│ Alarm: ☑ Use as alarm...       │ Row 5
+│ (Volume will...)               │ Row 6
+│  [Save] [Cancel]               │ Row 5 ← OVERLAP!
+└────────────────────────────────┘
+
+AFTER (v1.7.1):
+┌─ Add Schedule ─────────────────┐
+│ Time: [09]:[00]                │ Row 0
+│ Duration: [60]                 │ Row 1
+│ Station: [BBC ▼]               │ Row 2
+│ Days: ☐ Mon ☐ Tue...           │ Row 3
+│ Action: ○ Play...              │ Row 4
+│ Alarm: ☑ Use as alarm...       │ Row 5
+│ (Volume will...)               │ Row 6
+│                                │
+│     [Save] [Cancel]            │ Row 7 ← FIXED!
+└────────────────────────────────┘
+
+CHANGES MADE:
+-------------
+
+**Code Changes:**
+
+1. Button Frame Row:
+   BEFORE: btn_frame.grid(row=5, ...)
+   AFTER:  btn_frame.grid(row=7, ...)
+
+2. Dialog Height:
+   BEFORE: dialog.geometry("450x500")
+   AFTER:  dialog.geometry("450x550")
+
+**Visual Result:**
+- All controls properly visible
+- No overlapping elements
+- Clean, professional layout
+- 50px additional height for spacing
+
+DIALOG LAYOUT (v1.7.1):
+-----------------------
+
+Row 0: Time (HH:MM)
+Row 1: Duration (minutes)
+Row 2: Station selection
+Row 3: Days of Week checkboxes
+Row 4: Action radio buttons
+Row 5: Alarm Clock checkbox
+Row 6: Alarm Clock description
+Row 7: Save and Cancel buttons ← Moved here
+
+TESTING:
+--------
+
+✓ Open Schedule tab
+✓ Click "Add Schedule"
+✓ All controls visible
+✓ Alarm Clock checkbox accessible
+✓ Buttons at bottom (not overlapping)
+✓ Dialog height appropriate
+✓ Can save/cancel normally
+
+COMPATIBILITY:
+--------------
+
+✓ All v1.7.0 features work
+✓ Alarm Clock feature works perfectly
+✓ All other dialogs unaffected
+✓ No breaking changes
+
+UPGRADING FROM v1.7.0:
+----------------------
+
+Simply replace v1.7.0 with v1.7.1.
+
+The schedule dialog will now display correctly with proper
+button positioning.
+
+SUMMARY:
+--------
+
+v1.7.1 fixes the schedule dialog layout issue introduced in v1.7.0.
+Buttons are now properly positioned below the Alarm Clock controls.
+
+Released: December 31, 2024
+Version: 1.7.1
+Type: BUG FIX
+Priority: RECOMMENDED - Fixes dialog layout

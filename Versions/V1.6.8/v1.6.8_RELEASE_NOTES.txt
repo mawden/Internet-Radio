@@ -1,0 +1,266 @@
+SYMON'S INTERNET RADIO PLAYER v1.6.8 - GUI IMPROVEMENTS & FIXES
+================================================================
+
+NEW IN v1.6.8:
+--------------
+
+✓ Fixed: Imported stations now appear in Stations tab
+✓ Improved: Bandwidth moved inline with Stream Status (more compact)
+✓ Improved: Now Playing area reduced - no blank lines
+✓ Updated: Version number in code header to v1.6.8
+
+FIX 1: IMPORTED STATIONS NOW VISIBLE
+-------------------------------------
+
+PROBLEM:
+After importing JSON station files, stations would save but not
+appear in the Stations tab listbox.
+
+ROOT CAUSE:
+Import function updated the dropdown combo box but forgot to update
+the Stations tab listbox display.
+
+SOLUTION:
+Added `self.update_station_listbox()` call after JSON import.
+
+NOW WORKS:
+1. Import any JSON file
+2. Stations appear in dropdown ✓
+3. Stations appear in Stations tab ✓
+4. Ready to manage/edit immediately!
+
+IMPROVEMENT 1: COMPACT STREAM STATUS
+-------------------------------------
+
+BEFORE (v1.6.7):
+┌─ Stream Status ───────────────────────────────┐
+│ Status: Connected  |  Bitrate: 128 kbps       │
+│ Bandwidth: Data: 12.3 MB | Rate: 15 MB/hr    │ ← Second row
+└───────────────────────────────────────────────┘
+
+AFTER (v1.6.8):
+┌─ Stream Status ───────────────────────────────────────┐
+│ Status: Connected | Bitrate: 128 kbps | Data: 12.3 MB (15 MB/hr) │
+└───────────────────────────────────────────────────────┘
+
+BENEFITS:
+✓ Single row instead of two
+✓ More compact display
+✓ Saves vertical space
+✓ Same information, cleaner layout
+
+NEW FORMAT:
+- Status: Connected
+- Bitrate: 128 kbps
+- Data: 45.2 MB (15.1 MB/hr)
+
+All on one line!
+
+IMPROVEMENT 2: COMPACT NOW PLAYING
+----------------------------------
+
+BEFORE (v1.6.7):
+┌─ Now Playing ─────────────────┐
+│ [Spectrum Analyzer]           │
+│                               │
+│ Playing: Planet Rock          │
+│ URL: http://stream.url        │
+│                               │  ← Blank line
+│ Loading metadata...           │
+│                               │  ← Blank line
+│                               │  ← Blank line
+└───────────────────────────────┘
+
+AFTER (v1.6.8):
+┌─ Now Playing ─────────────────┐
+│ [Spectrum Analyzer]           │
+│                               │
+│ Station: Planet Rock          │
+│ Now Playing: AC/DC - Back...  │
+└───────────────────────────────┘
+
+CHANGES:
+✓ Height reduced from 6 to 3 lines
+✓ Removed "URL:" line (not needed)
+✓ Removed blank lines between info
+✓ Changed "Playing:" to "Station:"
+✓ Shows only essential info:
+  - Station name
+  - Current track/show
+
+BENEFITS:
+✓ Saves significant vertical space
+✓ Cleaner, more focused display
+✓ Only shows what matters
+✓ Easier to read at a glance
+
+UPDATE: VERSION NUMBER IN CODE
+-------------------------------
+
+CHANGE:
+Updated the docstring at the top of the file from v1.6.4 to v1.6.8
+
+BEFORE:
+```python
+"""
+Symon's Internet Radio Player v1.6.4
+...
+"""
+```
+
+AFTER:
+```python
+"""
+Symon's Internet Radio Player v1.6.8
+...
+"""
+```
+
+This ensures the code header matches the actual version.
+
+COMPLETE GUI LAYOUT (v1.6.8):
+------------------------------
+
+```
+┌─────────────────────────────────────────────────┐
+│  Symon's Internet Radio v1.6.8                  │
+├─────────────────────────────────────────────────┤
+│ [Player] [Stations] [Schedule] [Splitter]...   │
+├─────────────────────────────────────────────────┤
+│                                                 │
+│ ┌─ Station Selection ─────────────────────┐    │
+│ │ [Dropdown ▼] [▶ Play] [⬛ Stop]         │    │
+│ └─────────────────────────────────────────┘    │
+│                                                 │
+│ ┌─ Stream Status ─────────────────────────┐    │
+│ │ Status: Connected | Bitrate: 128 | ...  │    │
+│ └─────────────────────────────────────────┘    │
+│                                                 │
+│ ┌─ Volume ────────────────────────────────┐    │
+│ │ [═══════○═══] 80% [Minimize]           │    │
+│ └─────────────────────────────────────────┘    │
+│                                                 │
+│ ┌─ Now Playing ───────────────────────────┐    │
+│ │ [▁▂▃▄▅▆▇█▇▆▅▄▃▂▁ Spectrum Analyzer]    │    │
+│ │                                         │    │
+│ │ Station: Planet Rock                   │    │
+│ │ Now Playing: AC/DC - Back in Black     │    │
+│ └─────────────────────────────────────────┘    │
+│                                                 │
+│ ┌─ Recording ──────────────────────────────┐   │
+│ │ [⏺ Start] [⏲ Timer] [☑ Auto-split]     │   │
+│ │ Not recording     Time: --:--           │   │
+│ └─────────────────────────────────────────┘   │
+│                                                 │
+└─────────────────────────────────────────────────┘
+```
+
+SPACE SAVINGS:
+---------------
+
+**Stream Status:**
+Before: 2 rows (~ 50 pixels)
+After:  1 row (~ 30 pixels)
+Saved:  ~20 pixels
+
+**Now Playing:**
+Before: 6 line height + blank lines (~ 120 pixels)
+After:  3 line height, no blanks (~ 70 pixels)
+Saved:  ~50 pixels
+
+**Total Saved: ~70 pixels vertical space**
+
+This makes the window more compact and easier to fit on screen!
+
+TESTING CHECKLIST:
+------------------
+
+✓ Import JSON files → stations appear in Stations tab
+✓ Import JSON files → stations appear in dropdown
+✓ Stream status displays on one line
+✓ Bandwidth shows compact format
+✓ Now Playing shows station + track only
+✓ No blank lines in Now Playing
+✓ Spectrum analyzer still works
+✓ All three modes work (bars/wave/blocks)
+✓ Recording timer still displays
+✓ Version number matches everywhere
+
+USAGE NOTES:
+------------
+
+**Importing Stations:**
+The Stations tab listbox now updates immediately when you
+import JSON files. You'll see all your new stations listed
+and can manage them right away.
+
+**Viewing Stream Info:**
+All stream information is now on one compact line. Glance
+at the Stream Status bar to see connection status, bitrate,
+and data usage instantly.
+
+**Tracking Current Song:**
+The Now Playing area focuses on essentials:
+- Station name (top line)
+- Current track (second line)
+That's all you need!
+
+BACKWARDS COMPATIBILITY:
+------------------------
+
+✓ All v1.6.7 features work
+✓ Settings tab unchanged
+✓ Recording features unchanged
+✓ Scheduler unchanged
+✓ Track splitter unchanged
+✓ All imports/exports work
+
+UPGRADING FROM v1.6.7:
+-----------------------
+
+1. Replace v1.6.7 with v1.6.8
+2. Import your station files
+3. Stations now visible in Stations tab ✓
+4. Enjoy more compact display ✓
+5. Everything else works as before ✓
+
+FILES TO IMPORT:
+----------------
+
+Now that import is fully working, import these:
+
+✓ chillout_stations.json (16 stations)
+✓ rock_stations.json (16 stations)
+✓ news_stations.json (16 stations)
+
+All 48 stations will appear immediately in both:
+- Player dropdown
+- Stations tab listbox
+
+SCREEN SIZE RECOMMENDATIONS:
+----------------------------
+
+With the more compact design:
+
+**Minimum:** 950x650 (was 950x750)
+**Recommended:** 950x700
+**Comfortable:** 950x750
+
+You can now use a smaller window height!
+
+SUMMARY:
+--------
+
+v1.6.8 focuses on polish and usability:
+- Fixed station import visibility
+- More compact Stream Status (1 row)
+- Cleaner Now Playing (3 lines, no blanks)
+- Version numbers all match
+- Saves ~70 pixels of vertical space
+
+Your radio player is now more polished and compact! 🎵
+
+Released: December 31, 2024
+Version: 1.6.8
+Type: GUI IMPROVEMENTS & BUG FIXES
+Priority: RECOMMENDED - Better layout and fixes

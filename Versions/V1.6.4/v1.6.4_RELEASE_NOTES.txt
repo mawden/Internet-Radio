@@ -1,0 +1,73 @@
+SYMON'S INTERNET RADIO PLAYER v1.6.4 - TECHNICAL IMPROVEMENTS
+===============================================================
+
+NEW IN v1.6.4:
+--------------
+
+✓ Detailed error logging system
+✓ Automatic daily settings backup  
+✓ Stream health monitoring with alerts
+✓ Bandwidth usage tracking
+
+FEATURE 1: ERROR LOGGING
+-------------------------
+File: radio_player.log
+
+WHAT'S LOGGED:
+- All play/stop events
+- Recording start/stop
+- Errors and warnings
+- Stream health issues
+- Backup operations
+
+USE: Troubleshoot problems, track usage history
+
+FEATURE 2: AUTO-BACKUP
+----------------------
+Folder: backups/
+
+WHAT'S BACKED UP:
+- radio_stations.json (daily)
+- radio_schedule.json (daily)
+- Timestamped filenames
+- Keeps last 7 days
+
+USE: Recover lost settings
+
+FEATURE 3: STREAM HEALTH MONITORING
+------------------------------------
+
+MONITORS:
+- Stream connection status
+- Error frequency
+- Alerts after 3 errors
+- Offers reconnection
+
+USE: Auto-detect offline streams
+
+FEATURE 4: BANDWIDTH TRACKING
+------------------------------
+
+DISPLAY: Stream Status panel
+
+FORMAT: "Bandwidth: Data: 45.2 MB  |  Rate: 15.1 MB/hr"
+
+TRACKS:
+- Total session data
+- Average download rate
+- Real-time updates
+
+USE: Monitor data usage
+
+GUI CHANGE:
+-----------
+Stream Status now has 2 rows:
+Row 1: Status | Bitrate
+Row 2: Bandwidth stats
+
+FILES CREATED:
+--------------
+- radio_player.log (event log)
+- backups/ (auto-backups folder)
+
+Released: December 30, 2024

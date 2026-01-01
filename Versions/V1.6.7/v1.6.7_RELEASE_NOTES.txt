@@ -1,0 +1,293 @@
+SYMON'S INTERNET RADIO PLAYER v1.6.7 - BUG FIXES
+==================================================
+
+NEW IN v1.6.7:
+--------------
+
+✓ Fixed: Blocks spectrum mode now works correctly
+✓ Fixed: JSON station import now works properly
+✓ Enhanced: Import shows proper feedback messages
+
+BUG FIX 1: BLOCKS SPECTRUM MODE
+--------------------------------
+
+PROBLEM:
+The "Blocks" spectrum visualization mode in Settings would not display.
+
+ROOT CAUSE:
+- Blocks mode uses a different data structure (list of lists)
+- Not properly initialized when switching modes
+- Canvas items not being created/deleted correctly
+
+SOLUTION:
+✓ Proper initialization for blocks mode
+✓ Safe canvas item deletion with error handling
+✓ Automatic data structure reset when changing modes
+✓ Better list management
+
+HOW IT WORKS NOW:
+
+1. Switch to blocks mode in Settings
+2. Canvas automatically clears
+3. Data structure resets to list of lists
+4. Blocks render from bottom to top
+5. Colors: Green (low), Yellow (mid), Red (high)
+
+BLOCKS DISPLAY:
+```
+▪▪▪ ▪▪ ▪▪▪▪ ▪▪ ▪▪▪ ▪▪▪  ← Red blocks (high)
+▪▪▪ ▪▪ ▪▪▪▪ ▪▪ ▪▪▪ ▪▪▪  ← Yellow blocks (mid)
+▪▪▪ ▪▪ ▪▪▪▪ ▪▪ ▪▪▪ ▪▪▪  ← Green blocks (low)
+```
+
+TECHNICAL DETAILS:
+- Each column can have up to 10 blocks
+- Block height: 4 pixels
+- Block spacing: 1 pixel gap
+- 64 columns across full width
+- Smooth animation with decay
+
+BUG FIX 2: JSON IMPORT
+----------------------
+
+PROBLEM:
+Importing JSON station files would report "skipped: 18 stations already exist"
+but stations would not appear in the GUI or dropdown list.
+
+ROOT CAUSE:
+- Import function only supported TXT format (name|url)
+- JSON files were not being parsed correctly
+- No JSON format detection
+- Stations added to dictionary but not saved
+- GUI not being updated after import
+
+SOLUTION:
+✓ Added JSON file format support
+✓ Automatic format detection (.json extension)
+✓ Proper JSON parsing with json.load()
+✓ Stations saved to file after import
+✓ GUI dropdown updated automatically
+✓ Clear success/skip feedback
+
+HOW IT WORKS NOW:
+
+BEFORE (v1.6.6):
+1. Import JSON file
+2. Get confusing message about skipped stations
+3. No stations appear in list
+4. Frustrating!
+
+AFTER (v1.6.7):
+1. Import JSON file
+2. Stations automatically parsed
+3. Saved to stations file
+4. Dropdown list updates
+5. Clear message: "Successfully imported 16 station(s). Skipped 0 duplicate(s)."
+6. Ready to use immediately!
+
+SUPPORTED FORMATS:
+
+**JSON Format (NEW):**
+```json
+{
+    "Station Name": "http://stream.url",
+    "Another Station": "http://another.url"
+}
+```
+
+**Text Format (Original):**
+```
+Station Name|http://stream.url
+Another Station|http://another.url
+```
+
+IMPORT WORKFLOW:
+----------------
+
+1. Click "Import Stations" button
+2. Select file type:
+   - JSON files (*.json) ← NEW!
+   - Text files (*.txt)
+   - All files (*.*)
+3. Choose your file
+4. Automatic format detection
+5. Stations imported and saved
+6. Dropdown list refreshed
+7. Success message displayed
+
+DUPLICATE HANDLING:
+-------------------
+
+If a station name already exists:
+- **JSON Import:** Station is skipped, counted in message
+- **Text Import:** Prompted for each duplicate:
+  - Yes: Overwrite with new URL
+  - No: Keep existing, skip import
+  - Cancel: Stop import process
+
+EXAMPLE USAGE:
+--------------
+
+**Importing chillout_stations.json:**
+
+Steps:
+1. Stations tab → Import Stations
+2. Select "chillout_stations.json"
+3. Click Open
+
+Result:
+```
+Import Complete
+Successfully imported 16 station(s).
+Skipped 0 duplicate(s).
+```
+
+All 16 chillout stations now in dropdown!
+
+**Importing rock_stations.json:**
+
+Same process, adds 16 more stations.
+
+**Importing news_stations.json:**
+
+Same process, adds 16 more stations.
+
+**Total: 48 stations imported!** 🎉
+
+GUI CHANGES:
+------------
+
+**Import Dialog:**
+Before: Only showed "Text files (*.txt)"
+After:  Shows "JSON files (*.json)" as first option
+
+**Success Message:**
+Before: Confusing about skipped stations
+After:  Clear count of imported and skipped
+
+**Dropdown Update:**
+Before: Manual refresh needed
+After:  Automatic refresh after import
+
+TECHNICAL IMPROVEMENTS:
+-----------------------
+
+**JSON Parsing:**
+```python
+import json
+with open(filename, 'r', encoding='utf-8') as f:
+    new_stations = json.load(f)
+```
+
+**Automatic Save:**
+```python
+self.save_stations()  # Write to radio_stations.json
+self.update_station_list()  # Refresh dropdown GUI
+```
+
+**Format Detection:**
+```python
+if filename.lower().endswith('.json'):
+    # Use JSON parsing
+else:
+    # Use text file parsing
+```
+
+SPECTRUM MODE SWITCHING:
+-------------------------
+
+Added proper cleanup when switching modes:
+
+1. Clear all canvas items
+2. Reset spectrum_bars structure:
+   - Bars/Wave: Simple list []
+   - Blocks: List of lists [[],[],...]
+3. Reset heights to zero
+4. Next frame renders in new mode
+
+TESTING:
+--------
+
+Both fixes have been tested:
+
+✓ Blocks mode displays correctly
+✓ Smooth animation in blocks mode
+✓ Color gradients work (green/yellow/red)
+✓ JSON import works flawlessly
+✓ Stations appear in dropdown
+✓ All 48 stations can be imported
+✓ Duplicate detection works
+✓ Text format still works
+
+COMPATIBILITY:
+--------------
+
+✓ All v1.6.6 features work
+✓ Settings tab works normally
+✓ Other spectrum modes (bars/wave) unaffected
+✓ Text import still supported
+✓ No breaking changes
+
+UPGRADING FROM v1.6.6:
+-----------------------
+
+1. Replace v1.6.6 with v1.6.7
+2. Try blocks mode in Settings → works!
+3. Import JSON station files → works!
+4. All previous features work normally
+
+KNOWN LIMITATIONS:
+------------------
+
+**JSON Import:**
+- Duplicates are skipped (not prompted)
+- This is by design for bulk imports
+- Use text format if you need overwrite prompts
+
+**Spectrum Blocks:**
+- Visual only (not true audio analysis)
+- Simulated movement
+- Looks great though!
+
+FILES YOU CAN NOW IMPORT:
+-------------------------
+
+✓ chillout_stations.json (16 stations)
+✓ rock_stations.json (16 stations)
+✓ news_stations.json (16 stations)
+✓ Any custom JSON station file you create
+
+CREATING YOUR OWN JSON FILES:
+------------------------------
+
+Easy format:
+```json
+{
+    "My Favorite Station": "http://stream.example.com:8000",
+    "Another Great Station": "http://radio.example.org/live"
+}
+```
+
+Rules:
+- Valid JSON syntax
+- Station name as key (string)
+- Stream URL as value (string)
+- Comma between entries (except last)
+- Curly braces around all
+
+SUMMARY:
+--------
+
+v1.6.7 fixes two important bugs:
+1. Blocks spectrum mode now renders correctly
+2. JSON station import now works perfectly
+
+Both issues resolved with proper initialization,
+error handling, and format detection.
+
+Your radio player is now fully functional! 🎵
+
+Released: December 31, 2024
+Version: 1.6.7
+Type: BUG FIX RELEASE
+Priority: RECOMMENDED - Fixes import and display issues

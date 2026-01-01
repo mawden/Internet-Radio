@@ -1,0 +1,133 @@
+SYMON'S INTERNET RADIO PLAYER v1.7.2 - BUG FIX
+===============================================
+
+NEW IN v1.7.2:
+--------------
+
+✓ Fixed: Alarm Clock volume control error
+✓ Updated: Correct volume attribute usage
+
+BUG FIX: ALARM CLOCK VOLUME ERROR
+----------------------------------
+
+PROBLEM:
+When an Alarm Clock schedule was triggered, the application crashed
+with error: "object has no attribute 'volume_var'"
+
+ROOT CAUSE:
+The alarm clock code was trying to access `self.volume_var` which
+doesn't exist. The actual volume control uses `self.volume_scale`.
+
+ERROR MESSAGE:
+```
+AttributeError: 'RadioPlayer' object has no attribute 'volume_var'
+```
+
+WHERE IT OCCURRED:
+1. execute_schedule() - setting initial 0 volume
+2. _gradual_volume_increase() - incrementing volume
+
+SOLUTION:
+Changed all references from:
+- `self.volume_var.get()` → `self.volume_scale.get()`
+- `self.volume_var.set(v)` → `self.volume_scale.set(v)`
+
+CODE CHANGES:
+-------------
+
+**Location 1: execute_schedule() method**
+
+BEFORE (v1.7.1):
+```python
+original_volume = self.volume_var.get()
+self.root.after(0, lambda: self.volume_var.set(0))
+```
+
+AFTER (v1.7.2):
+```python
+original_volume = self.volume_scale.get()
+self.root.after(0, lambda: self.volume_scale.set(0))
+```
+
+**Location 2: _gradual_volume_increase() method**
+
+BEFORE (v1.7.1):
+```python
+self.root.after(0, lambda v=current_volume: self.volume_var.set(v))
+```
+
+AFTER (v1.7.2):
+```python
+self.root.after(0, lambda v=current_volume: self.volume_scale.set(v))
+```
+
+VOLUME CONTROL ARCHITECTURE:
+-----------------------------
+
+The volume system uses:
+- `self.volume_scale` - ttk.Scale widget (slider)
+- `self.volume_label` - label showing percentage
+- `self.update_volume(value)` - method to update player
+
+There is NO `self.volume_var` variable.
+
+TESTING:
+--------
+
+✓ Create alarm clock schedule
+✓ Set wake-up time in Settings
+✓ Wait for alarm to trigger
+✓ Volume starts at 0%
+✓ Volume increases gradually
+✓ No error occurs
+✓ Alarm works correctly
+
+ALARM CLOCK NOW WORKS:
+----------------------
+
+Example:
+- Settings: 10 min wake, 50% target
+- Schedule: 07:00, BBC Radio
+
+Result:
+- 07:00:00 → Volume 0% (silent)
+- 07:05:00 → Volume 25%
+- 07:10:00 → Volume 50% (target)
+- No errors!
+
+VERIFICATION:
+-------------
+
+The alarm clock feature now properly:
+✓ Starts at 0 volume
+✓ Gradually increases volume
+✓ Updates volume slider visually
+✓ Updates volume label (%)
+✓ Reaches target volume
+✓ Continues playing
+
+COMPATIBILITY:
+--------------
+
+✓ All v1.7.1 features work
+✓ Alarm clock fully functional
+✓ No other changes
+✓ All other schedules unaffected
+
+UPGRADING FROM v1.7.1:
+----------------------
+
+Simply replace v1.7.1 with v1.7.2.
+
+Your alarm clock schedules will now work without errors!
+
+SUMMARY:
+--------
+
+v1.7.2 fixes the alarm clock crash by using the correct
+volume control attribute (volume_scale instead of volume_var).
+
+Released: December 31, 2024
+Version: 1.7.2
+Type: CRITICAL BUG FIX
+Priority: ESSENTIAL - Fixes alarm clock crash

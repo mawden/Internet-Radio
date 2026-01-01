@@ -1,0 +1,232 @@
+SYMON'S INTERNET RADIO PLAYER v1.5.9 - RELEASE NOTES
+====================================================
+
+CRITICAL FIX - BLOCKING MESSAGE DIALOG:
+----------------------------------------
+Fixed scheduled recordings requiring user interaction due to blocking
+completion message dialog.
+
+BUG FIXED IN v1.5.9:
+--------------------
+
+✓ FIXED: Scheduled recordings no longer show blocking completion message
+✓ FIXED: Recordings start immediately without requiring button clicks
+✓ Scheduled recordings complete silently in background
+✓ Manual recordings still show helpful completion messages
+
+DETAILED ISSUE DESCRIPTION:
+---------------------------
+
+**Problem:**
+When a scheduled recording started, it would immediately show a
+"Recording Complete" messagebox saying the file was saved. The user
+had to click "OK" to dismiss this message, and only THEN would the
+actual 30-minute recording start.
+
+**Root Cause:**
+The `_recording_complete()` function was showing a blocking messagebox
+with `messagebox.showinfo()`. This caused the entire thread to pause
+and wait for user interaction before continuing.
+
+For scheduled recordings, this created a terrible user experience:
+1. Schedule triggers at specified time
+2. Recording starts
+3. Immediately shows "Recording saved" message
+4. Recording PAUSES waiting for user to click OK
+5. User clicks OK
+6. Recording THEN actually runs for full duration
+
+This defeated the entire purpose of scheduled/automated recordings!
+
+**Solution:**
+Modified `_recording_complete()` to only show messagebox dialogs for
+MANUAL recordings, not scheduled ones. Scheduled recordings now
+complete silently, updating only the UI status.
+
+```python
+# Only show messagebox for manual recordings, not scheduled ones
+if not self.scheduled_record_only:
+    messagebox.showinfo("Recording Complete", status_msg)
+```
+
+**Result:**
+- Scheduled recordings start and run completely unattended
+- No user interaction required
+- Perfect for overnight/background recordings
+- Manual recordings still show helpful completion messages
+
+HOW IT WORKS NOW:
+-----------------
+
+**Manual Recordings:**
+1. User clicks "Start Recording"
+2. Recording runs
+3. User clicks "Stop Recording" or timer expires
+4. **Messagebox shows:** "Recording Complete" with details
+5. User clicks OK
+6. Status updated in UI
+
+**Scheduled Recordings:**
+1. Schedule triggers at specified time
+2. Recording starts automatically
+3. Recording runs for full duration
+4. Recording completes
+5. **NO messagebox shown**
+6. Status silently updated in UI
+7. Station stops (for "Record Only")
+
+**Timed Recordings (Manual with Timer):**
+1. User sets timer and starts recording
+2. Recording runs
+3. Timer expires
+4. **Messagebox shows:** "Recording Complete"
+5. User clicks OK
+6. Status updated in UI
+
+RECORDING TYPES COMPARISON:
+---------------------------
+
+| Type                | User Present? | Shows Messagebox? |
+|---------------------|---------------|-------------------|
+| Manual (no timer)   | YES           | YES               |
+| Manual (with timer) | YES           | YES               |
+| Scheduled           | NO            | NO (FIXED!)       |
+
+The messagebox behavior now matches user expectation and presence.
+
+BENEFITS:
+---------
+
+✅ **Truly Unattended:** Scheduled recordings run completely hands-off
+✅ **Overnight Recording:** Set it and forget it - no clicks needed
+✅ **Background Operation:** No interruptions during recording
+✅ **Manual Feedback:** Manual recordings still get confirmation
+✅ **Consistent UX:** Behavior matches user intention
+
+CHECKING RECORDING STATUS:
+--------------------------
+
+For scheduled recordings, check status without messageboxes:
+
+**During Recording:**
+- UI shows: "Recording to filename.mp3"
+- Timer shows: "Time remaining: XX:XX"
+- Record button: "⏹ Stop Recording"
+
+**After Completion:**
+- UI shows: "Recording saved: filename.mp3 (XX.XX MB)"
+- Status color: Green
+- Record button: "⏺ Start Recording"
+- File location shown in status
+
+**If Failed:**
+- UI shows: "Recording failed - file not created"
+- Status color: Red
+
+TESTING RECOMMENDATIONS:
+------------------------
+
+**Test Scheduled Recording (No Interaction):**
+1. Create 5-minute "Record Only" schedule
+2. Wait for schedule to start
+3. Walk away - don't touch computer
+4. Come back after 6 minutes
+5. Verify:
+   - Recording completed ✓
+   - NO messagebox appeared ✓
+   - MP3 file exists in recordings folder ✓
+   - UI shows "Recording saved" ✓
+   - Station stopped ✓
+
+**Test Manual Recording (With Message):**
+1. Manually start recording (click button)
+2. Let run for 1 minute
+3. Click "Stop Recording"
+4. Verify:
+   - Messagebox appears ✓
+   - Shows "Recording Complete" with details ✓
+   - Click OK closes message ✓
+   - UI status updated ✓
+
+**Test Timed Recording (With Message):**
+1. Set 2-minute timer
+2. Start recording
+3. Wait for timer to expire
+4. Verify:
+   - Messagebox appears ✓
+   - Shows completion details ✓
+   - Must click OK ✓
+
+WHEN MESSAGEBOXES APPEAR:
+-------------------------
+
+**Shows Messagebox:**
+- Manual recording stopped by user
+- Manual timed recording completes
+- Recording error/failure (always shown)
+
+**NO Messagebox (Silent):**
+- Scheduled recording completes
+- "Record Only" schedule finishes
+- "Play and Record" schedule finishes
+- Background/automated recordings
+
+UPGRADING FROM v1.5.8:
+----------------------
+
+1. Replace v1.5.8 file with v1.5.9
+2. All settings and schedules preserved
+3. Scheduled recordings now work unattended
+4. No configuration changes needed
+5. Test a short schedule to verify
+
+IMPORTANT NOTES:
+----------------
+
+1. **UI Status Always Updates:**
+   - Even without messagebox, UI shows status
+   - Check recordings folder for completed files
+   - Status label shows green for success
+
+2. **Manual Recordings Unchanged:**
+   - Still show helpful completion messages
+   - User gets immediate feedback
+   - Click OK to dismiss
+
+3. **Error Messages Always Show:**
+   - Recording failures always show messagebox
+   - Both scheduled and manual recordings
+   - Ensures user aware of problems
+
+4. **Scheduled Record Only:**
+   - Operates completely silently
+   - No audio output
+   - No completion popup
+   - Perfect for overnight recording
+
+COMPATIBILITY:
+--------------
+
+All previous features work correctly:
+✓ Silent "Record Only" mode
+✓ Periodic track info logging
+✓ Full duration recordings
+✓ Pause/resume on disconnection
+✓ Auto-split recordings
+✓ All schedule types
+
+SUMMARY:
+--------
+
+v1.5.9 removes blocking messages from scheduled recordings:
+- Scheduled recordings run completely unattended
+- No user interaction required
+- Manual recordings still get feedback
+- Perfect for overnight/background recording
+
+Scheduled recordings now truly automated!
+
+Released: December 30, 2024
+Version: 1.5.9
+Priority: CRITICAL - Essential for unattended scheduled recordings
+Upgrade: Mandatory for anyone using scheduled recordings

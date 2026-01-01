@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Internet Radio Player
+Comment=Stream and record internet radio stations
+Exec=python3 /path/to/radio_player.py
+Icon=radio
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+StartupNotify=true

@@ -1,0 +1,10 @@
+﻿[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Internet Radio Player
+Comment=Stream and record internet radio stations
+Exec=python3 /home/jillybean/Apps/Internet Radio/radio_player_v1_3.py
+Icon=radio
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+StartupNotify=true

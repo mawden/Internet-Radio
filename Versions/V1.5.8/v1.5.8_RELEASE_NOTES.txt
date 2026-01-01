@@ -1,0 +1,292 @@
+SYMON'S INTERNET RADIO PLAYER v1.5.8 - RELEASE NOTES
+====================================================
+
+CRITICAL FIXES FOR "RECORD ONLY" MODE:
+--------------------------------------
+Fixed "Record Only" to operate truly silently and improved track info
+logging to capture more comprehensive data.
+
+BUGS FIXED IN v1.5.8:
+---------------------
+
+1. ✓ FIXED: "Record Only" now operates silently (audio muted)
+2. ✓ FIXED: Track info captures periodic updates (every 5 minutes)
+3. ✓ FIXED: Better track logging prevents duplicate entries
+4. ✓ FIXED: Comprehensive track info even with unchanging metadata
+
+DETAILED ISSUE DESCRIPTIONS:
+-----------------------------
+
+**Issue 1: Audio Playing During "Record Only"**
+Problem: When "Record Only" was selected, audio played through speakers
+after about 10 minutes into the recording, defeating the purpose of
+"silent" recording.
+
+Root Cause: The scheduler always starts playback because recording
+requires an active stream. However, there was no mechanism to mute
+the audio output. The player's normal volume setting was applied,
+so users could hear the stream even though they selected "Record Only".
+
+Solution: Added `silent_mode` parameter to `play_station()` function.
+When a "Record Only" schedule executes, it now calls 
+`play_station(station, silent_mode=True)` which sets volume to 0,
+effectively muting the audio output while still maintaining the
+stream for recording.
+
+Result: "Record Only" recordings are now truly silent - no audio
+through speakers.
+
+**Issue 2: Track Info Only Showed First Track**
+Problem: Track info .txt file only contained information about the
+first track, even for 30-minute recordings that should have captured
+multiple songs.
+
+Root Cause: Two issues:
+1. Many internet radio streams don't update metadata frequently or
+   at all. If metadata doesn't change, no new entries are logged.
+2. The metadata update function only logs when metadata changes,
+   so static streams resulted in only one log entry.
+
+Solution: Implemented periodic logging that captures metadata every
+5 minutes regardless of whether it has changed. This ensures:
+- Multiple entries even on streams with unchanging metadata
+- Timestamps showing recording progress
+- Better documentation of long recordings
+
+Result: Track info files now contain entries throughout the recording
+duration, not just the first track.
+
+HOW "RECORD ONLY" NOW WORKS:
+-----------------------------
+
+**Scheduler Execution Flow:**
+
+1. **Schedule Triggers**
+   - Checks if "Record Only" mode
+   - Sets `is_record_only = True`
+
+2. **Start Playback (Muted)**
+   - Calls `play_station(station, silent_mode=True)`
+   - Stream starts but volume set to 0
+   - No audio output through speakers
+   - Stream available for recording
+
+3. **Start Recording**
+   - Recording captures stream data
+   - Saves to MP3 file
+   - Logs track information
+
+4. **Recording Completes**
+   - Recording stops
+   - Station stops automatically
+   - Volume returns to normal for next use
+
+**"Play and Record" (Different):**
+
+1. Start playback (normal volume)
+2. Stream plays through speakers
+3. Recording captures stream
+4. Recording stops but station continues
+
+**Key Difference:**
+- "Record Only": Volume = 0 (muted)
+- "Play and Record": Volume = user setting
+
+TRACK INFO IMPROVEMENTS:
+------------------------
+
+**Old Behavior:**
+- Only logged when metadata changed
+- Static streams resulted in single entry
+- Difficult to verify recording progress
+
+**New Behavior:**
+- Logs when metadata changes
+- ALSO logs every 5 minutes (periodic update)
+- Marked as "[Periodic Update]" in log
+- Shows recording progress even with static metadata
+- Duplicate consecutive entries prevented
+
+**Example Track Info File:**
+
+```
+TRACK INFORMATION LOG
+Station: Planet Rock
+Recording started: 2024-12-30 15:00:00
+Recording ended: 2024-12-30 15:30:00
+==================================================
+
+[2024-12-30 15:00:05] (Recording: 0:00:05)
+Now Playing: Classic Rock Show
+--------------------------------------------------
+
+[2024-12-30 15:05:10] (Recording: 0:05:10)
+Now Playing: Classic Rock Show [Periodic Update]
+--------------------------------------------------
+
+[2024-12-30 15:10:15] (Recording: 0:10:15)
+Now Playing: Classic Rock Show [Periodic Update]
+--------------------------------------------------
+
+[2024-12-30 15:12:30] (Recording: 0:12:30)
+Now Playing: AC/DC - Highway to Hell
+--------------------------------------------------
+
+[2024-12-30 15:15:40] (Recording: 0:15:40)
+Now Playing: AC/DC - Highway to Hell [Periodic Update]
+--------------------------------------------------
+
+[2024-12-30 15:17:22] (Recording: 0:17:22)
+Now Playing: Led Zeppelin - Kashmir
+--------------------------------------------------
+```
+
+**Track Info Features:**
+- Real metadata changes logged immediately
+- Periodic updates every 5 minutes
+- Each entry shows recording elapsed time
+- Timestamp for every entry
+- Prevents duplicate consecutive entries
+- Works even with unchanging metadata
+
+SILENT MODE TECHNICAL DETAILS:
+-------------------------------
+
+**Implementation:**
+- `silent_mode` parameter added to `play_station()`
+- When `True`, sets `player.audio_set_volume(0)`
+- When `False`, uses normal volume setting
+- Equalizer skipped in silent mode (no point)
+
+**Volume Behavior:**
+- Record Only: Volume = 0 throughout recording
+- After recording ends: Volume restored to user setting
+- Play and Record: Normal volume throughout
+- Manual recordings: Normal volume
+
+**Stream Requirements:**
+- Stream must be playing for recording to work
+- Muting doesn't affect stream data
+- FFmpeg captures stream regardless of volume
+- Recording quality unaffected by mute
+
+TESTING RECOMMENDATIONS:
+------------------------
+
+**Test "Record Only" Silent Operation:**
+1. Create 10-minute "Record Only" schedule
+2. Set volume to 50% in UI
+3. Wait for schedule to start
+4. Verify:
+   - No audio heard through speakers ✓
+   - Recording indicator shows active ✓
+   - MP3 file being created ✓
+5. Let recording complete
+6. Verify:
+   - MP3 file plays correctly when opened ✓
+   - Full 10 minutes of audio in file ✓
+   - Station stopped after recording ✓
+
+**Test Track Info Periodic Logging:**
+1. Create 15-minute recording
+2. Choose station with static metadata
+3. Let recording run to completion
+4. Check .txt file
+5. Verify:
+   - Multiple entries (at least 3 for 15 min) ✓
+   - Entries every 5 minutes approximately ✓
+   - Some marked "[Periodic Update]" ✓
+   - Timestamps show progression ✓
+
+**Test Track Info with Changing Metadata:**
+1. Record from station with frequent metadata updates
+2. Record for 10 minutes
+3. Check .txt file
+4. Verify:
+   - Multiple track changes captured ✓
+   - Each track has timestamp ✓
+   - Periodic updates also present ✓
+   - No duplicate consecutive entries ✓
+
+**Test Volume Restoration:**
+1. Set volume to 70%
+2. Create "Record Only" schedule
+3. Let schedule run and complete
+4. Manually play a station
+5. Verify:
+   - Volume is back to 70% ✓
+   - Not stuck at 0% ✓
+
+SCHEDULE ACTION COMPARISON:
+---------------------------
+
+| ACTION          | AUDIBLE? | STOPS AFTER? | TRACK INFO? |
+|-----------------|----------|--------------|-------------|
+| Play Only       | YES      | YES          | NO          |
+| Record Only     | NO (NEW!)| YES          | YES         |
+| Play and Record | YES      | NO           | YES         |
+
+"Record Only" is now truly silent - no audio output during recording!
+
+IMPORTANT NOTES:
+----------------
+
+1. **Stream Still Required:**
+   - "Record Only" still plays the stream (required for recording)
+   - Stream is just muted (volume = 0)
+   - Cannot record without an active stream
+
+2. **Periodic Updates:**
+   - Logged every 5 minutes during recording
+   - Marked with "[Periodic Update]" tag
+   - Shows recording is progressing
+   - Useful for static metadata streams
+
+3. **Volume Behavior:**
+   - User volume setting preserved
+   - Restored after "Record Only" completes
+   - Only muted during "Record Only" recording
+   - Manual recordings use normal volume
+
+4. **Track Info Quality:**
+   - Best on stations with frequent metadata updates
+   - Periodic logging ensures coverage on static streams
+   - Duplicate prevention keeps file clean
+   - Empty if stream provides no metadata at all
+
+UPGRADING FROM v1.5.7:
+----------------------
+
+1. Replace v1.5.7 file with v1.5.8
+2. All settings and schedules preserved
+3. "Record Only" now operates silently
+4. Track info files more comprehensive
+5. No configuration changes needed
+
+COMPATIBILITY:
+--------------
+
+All previous features work correctly:
+✓ Manual recordings
+✓ Timed recordings
+✓ Scheduled recordings
+✓ Auto-split recordings
+✓ Pause/resume on reconnection
+✓ All schedule actions
+✓ Stop Recording button
+
+SUMMARY:
+--------
+
+v1.5.8 completes the "Record Only" functionality:
+- Truly silent recording (no audio output)
+- Comprehensive track info logging
+- Periodic updates every 5 minutes
+- Better documentation of recordings
+
+"Record Only" now works as intended - silent background recording!
+
+Released: December 30, 2024
+Version: 1.5.8
+Priority: IMPORTANT - Fixes "Record Only" behavior
+Upgrade: Recommended for anyone using "Record Only" schedules

@@ -1,0 +1,90 @@
+TRACK INFORMATION LOG
+Station: SomaFM Groove Salad
+Recording started: 2025-12-31 16:01:50
+Recording ended: 2025-12-31 16:43:40
+==================================================
+
+[2025-12-31 16:01:50] (Recording: 0:00:00)
+Track: groovesalad-128-mp3
+--------------------------------------------------
+
+[2025-12-31 16:03:17] (Recording: 0:01:26)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:05:18] (Recording: 0:03:27)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:07:18] (Recording: 0:05:27)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:09:18] (Recording: 0:07:27)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:11:18] (Recording: 0:09:27)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:13:18] (Recording: 0:11:27)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:15:19] (Recording: 0:13:28)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:17:19] (Recording: 0:15:28)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:19:19] (Recording: 0:17:28)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:21:19] (Recording: 0:19:28)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:23:19] (Recording: 0:21:28)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:25:20] (Recording: 0:23:29)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:27:20] (Recording: 0:25:29)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:29:20] (Recording: 0:27:29)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:31:20] (Recording: 0:29:29)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:33:20] (Recording: 0:31:29)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:35:21] (Recording: 0:33:30)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:37:21] (Recording: 0:35:30)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:39:21] (Recording: 0:37:30)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 16:43:21] (Recording: 0:41:30)
+Track: groovesalad-128-mp3 [Periodic Update]
+--------------------------------------------------
+

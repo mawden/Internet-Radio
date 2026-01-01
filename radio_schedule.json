@@ -1,0 +1,13 @@
+[
+  {
+    "time": "06:40",
+    "duration": 240,
+    "station": "Nordic Lodge Copenhagen",
+    "days": [
+      "Mon",
+      "Tue"
+    ],
+    "action": "record",
+    "id": 1
+  }
+]

@@ -1,0 +1,211 @@
+SYMON'S INTERNET RADIO PLAYER v1.7.3 - BUG FIXES
+=================================================
+
+NEW IN v1.7.3:
+--------------
+
+✓ Fixed: Now Playing text area now stays fixed at 4 lines
+✓ Fixed: Wave visualization now animates properly
+✓ Updated: Version 1.7.3
+
+FIX 1: NOW PLAYING TEXT AREA
+-----------------------------
+
+PROBLEM:
+The Now Playing text area would expand or shrink when the
+application window border was resized. It was not staying
+fixed at 4 lines as intended.
+
+ROOT CAUSE:
+The text widget was configured with `expand=True` which made
+it grow/shrink with the window.
+
+SOLUTION:
+Changed from:
+```python
+self.metadata_text.pack(fill='both', expand=True)
+```
+
+To:
+```python
+self.metadata_text.pack(fill='x', expand=False)
+```
+
+RESULT:
+✓ Text area stays fixed at 4 lines
+✓ Doesn't expand when window grows
+✓ Doesn't shrink when window shrinks
+✓ Consistent height always
+
+BEFORE (v1.7.2):
+Window small  → Text area 2-3 lines (compressed)
+Window normal → Text area 4 lines
+Window large  → Text area 6-8 lines (expanded)
+
+AFTER (v1.7.3):
+Window small  → Text area 4 lines (fixed)
+Window normal → Text area 4 lines (fixed)
+Window large  → Text area 4 lines (fixed)
+
+FIX 2: WAVE VISUALIZATION
+--------------------------
+
+PROBLEM:
+When spectrum mode was set to "Wave", it displayed only a
+stationary thick green horizontal line with no movement or
+waveform pattern.
+
+ROOT CAUSE:
+The wave calculation had:
+1. Too small amplitude (±15 pixels with random noise)
+2. No time-based animation
+3. Static sine wave position
+
+SOLUTION:
+Enhanced wave visualization:
+
+**NEW ALGORITHM:**
+```python
+# Animated flowing wave
+time_offset = time.time() * 2  # Changes over time
+wave_val = math.sin((i * 0.15) + time_offset) * 15
+noise = random.uniform(-3, 3)
+target = wave_val + noise
+```
+
+**IMPROVEMENTS:**
+✓ Time-based animation (flows left to right)
+✓ Proper sine wave calculation
+✓ Random variation for organic look
+✓ Smooth transitions (70/30 smoothing)
+✓ Increased line width to 3px
+
+BEFORE (v1.7.2):
+```
+═══════════════════════  ← Thick horizontal line
+                         ← No movement
+```
+
+AFTER (v1.7.3):
+```
+    ╱╲    ╱╲    ╱╲       ← Flowing sine wave
+   ╱  ╲  ╱  ╲  ╱  ╲      ← Animated movement
+  ╱    ╲╱    ╲╱    ╲     ← Smooth curves
+```
+
+WAVE CHARACTERISTICS:
+---------------------
+
+**Amplitude:** ±15 pixels from center
+**Frequency:** 0.15 (creates smooth waves)
+**Speed:** 2x time (moderate flow speed)
+**Smoothing:** 70% old + 30% new (prevents jitter)
+**Width:** 3px line (visible but not too thick)
+**Color:** Green (#00ff00)
+
+**Movement:**
+The wave flows continuously from left to right, creating
+a pleasant, organic visualization.
+
+**Randomness:**
+Small random variations (±3 pixels) added to each point
+prevent the wave from looking too mechanical.
+
+TECHNICAL DETAILS:
+------------------
+
+**Now Playing Fix:**
+
+Changed packing options:
+- fill='both' → fill='x' (only fill horizontally)
+- expand=True → expand=False (don't expand vertically)
+
+Result: Height locked at 4 lines (determined by height=4 parameter)
+
+**Wave Visualization Fix:**
+
+Added time-based animation:
+```python
+time_offset = time.time() * 2
+wave_val = math.sin((i * 0.15) + time_offset) * 15
+```
+
+This creates:
+- Horizontal flow (time_offset increases)
+- Sine wave pattern (math.sin)
+- Smooth amplitude (±15 pixels)
+- Continuous animation (updates 20 FPS)
+
+VISUALIZATION MODES:
+--------------------
+
+All three modes now work correctly:
+
+**BARS MODE:**
+```
+█     █
+█   █ █  █
+█ █ █ █ ██
+```
+Classic vertical bar graph (default)
+
+**WAVE MODE:**
+```
+    ╱╲    ╱╲
+   ╱  ╲  ╱  ╲
+  ╱    ╲╱    ╲
+```
+Flowing sine wave (NOW ANIMATED!)
+
+**BLOCKS MODE:**
+```
+▪▪▪ ▪▪ ▪▪▪▪
+▪▪▪ ▪▪ ▪▪▪▪
+▪▪▪ ▪▪ ▪▪▪▪
+```
+LED/VU meter style
+
+TESTING:
+--------
+
+**Now Playing:**
+✓ Resize window smaller → Text stays 4 lines
+✓ Resize window larger → Text stays 4 lines
+✓ Maximize window → Text stays 4 lines
+✓ Normal window → Text stays 4 lines
+
+**Wave Mode:**
+✓ Switch to Wave mode
+✓ See flowing sine wave
+✓ Wave animates continuously
+✓ Smooth, organic movement
+✓ No static horizontal line
+
+COMPATIBILITY:
+--------------
+
+✓ All v1.7.2 features work
+✓ All spectrum modes functional
+✓ Bars and Blocks modes unchanged
+✓ Alarm clock works
+✓ All other features normal
+
+UPGRADING FROM v1.7.2:
+----------------------
+
+Simply replace v1.7.2 with v1.7.3.
+
+Your Now Playing area will stay fixed at 4 lines,
+and Wave visualization will animate properly!
+
+SUMMARY:
+--------
+
+v1.7.3 fixes two UI issues:
+- Now Playing area stays fixed at 4 lines
+- Wave visualization now flows and animates
+
+Released: December 31, 2024
+Version: 1.7.3
+Type: BUG FIX
+Priority: RECOMMENDED - Improves UI behavior

@@ -1,0 +1,340 @@
+SYMON'S INTERNET RADIO PLAYER v1.5.11 - RELEASE NOTES
+=====================================================
+
+CRITICAL FIXES - SCHEDULE CONFLICTS AND STATE MANAGEMENT:
+----------------------------------------------------------
+Fixed issues preventing consecutive schedules from running and crashes
+when recording completion cleanup occurred.
+
+BUGS FIXED IN v1.5.11:
+----------------------
+
+✓ FIXED: "Play and Record" schedules no longer blocked by previous recordings
+✓ FIXED: is_recording flag properly cleared between schedules
+✓ FIXED: TypeError crash when _recording_complete called with None path
+✓ FIXED: Recursive call loop in _recording_complete
+✓ Better state management for back-to-back schedules
+
+DETAILED ISSUE DESCRIPTIONS:
+----------------------------
+
+**Issue 1: "Schedule skipped - already recording"**
+
+Problem:
+When trying to run a "Play and Record" schedule after a "Record Only"
+schedule, the second schedule would show "Schedule skipped - already
+recording" even though the first recording had completed.
+
+Root Cause:
+The `is_recording` flag was not being consistently cleared when
+recordings completed. The flag remained `True` after "Record Only"
+finished, blocking subsequent schedules.
+
+Solution:
+1. Ensured `is_recording = False` is explicitly set in `_recording_complete()`
+2. Moved flag clearing before calling `stop_station()` to prevent timing issues
+3. Added redundant clearing to ensure state is always reset
+
+Result:
+Consecutive schedules now work correctly. "Record Only" followed by
+"Play and Record" runs without conflicts.
+
+**Issue 2: TypeError - path should be string, not NoneType**
+
+Problem:
+```
+File "internet_radio_player_v1.5.11.py", line 1523, in _recording_complete
+    if os.path.exists(self.current_recording_file):
+TypeError: stat: path should be string, bytes, os.PathLike or integer, not NoneType
+```
+
+Root Cause:
+`_recording_complete()` was being called multiple times or after state
+was already cleared, so `self.current_recording_file` was `None`.
+
+The function assumed the file path would always exist, but:
+- Could be called twice due to recursive loop
+- Could be called after cleanup already happened
+- State could be cleared by another thread
+
+Solution:
+Added comprehensive None checks:
+```python
+if self.current_recording_file and os.path.exists(self.current_recording_file):
+    # Handle success case
+elif self.current_recording_file:
+    # Handle failure case (path set but file doesn't exist)
+else:
+    # Handle already cleaned up case (path is None)
+```
+
+Result:
+No more crashes when _recording_complete is called multiple times or
+after cleanup.
+
+**Issue 3: Recursive Call Loop**
+
+Problem:
+`_recording_complete()` could enter recursive loop:
+1. `_recording_complete()` calls `stop_station()` (line 1560)
+2. `stop_station()` calls `stop_recording()` (line 1037)
+3. `stop_recording()` calls `_recording_complete()` (line 1512)
+4. Loop repeats → crashes or hangs
+
+Root Cause:
+The order of operations in `_recording_complete()`:
+```python
+# OLD CODE:
+if self.scheduled_record_only:
+    self.stop_station()  # This calls stop_recording → recursive!
+    self.scheduled_record_only = False
+```
+
+Solution:
+1. Clear flag BEFORE calling stop_station:
+```python
+# NEW CODE:
+if self.scheduled_record_only:
+    self.scheduled_record_only = False  # Clear first
+    self.stop_station()  # Now safe to call
+```
+
+2. Ensure is_recording cleared before stop_station:
+```python
+self.is_recording = False  # Clear recording flag
+```
+
+3. stop_station checks before calling stop_recording:
+```python
+if self.is_recording:  # Only if still recording
+    self.stop_recording()
+```
+
+Result:
+No more recursive calls. Clean shutdown sequence.
+
+STATE MANAGEMENT IMPROVEMENTS:
+------------------------------
+
+**Recording State Lifecycle (Fixed):**
+
+1. **Recording Starts:**
+   - `is_recording = True`
+   - `scheduled_record_only = True` (if applicable)
+   - Recording files created
+
+2. **Recording Runs:**
+   - State maintained
+   - Flags unchanged
+
+3. **Recording Completes:**
+   - `is_recording = False` ← NOW EXPLICIT
+   - `scheduled_record_only = False` ← CLEARED FIRST
+   - Files cleaned up
+   - Ready for next recording
+
+4. **Next Schedule:**
+   - Checks `is_recording` → False ✓
+   - Proceeds normally ✓
+
+**Cleanup Order (Fixed):**
+
+OLD (Broken):
+```python
+def _recording_complete():
+    # ... handle files ...
+    self.current_recording_file = None
+    
+    if self.scheduled_record_only:
+        self.stop_station()  # Recursive!
+        self.scheduled_record_only = False
+```
+
+NEW (Fixed):
+```python
+def _recording_complete():
+    # ... handle files ...
+    self.current_recording_file = None
+    
+    self.is_recording = False  # Clear flag
+    
+    if self.scheduled_record_only:
+        self.scheduled_record_only = False  # Clear first
+        self.stop_station()  # Now safe
+```
+
+CONSECUTIVE SCHEDULES NOW WORK:
+-------------------------------
+
+**Example Schedule Sequence:**
+
+Schedule 1: "Record Only" - 30 minutes
+- Starts at 10:00
+- Records silently
+- Completes at 10:30
+- Clears all flags ✓
+- Stops station ✓
+
+Schedule 2: "Play and Record" - 15 minutes  
+- Starts at 10:31
+- Checks is_recording → False ✓
+- Starts normally ✓
+- Records with audio
+- Completes at 10:46
+
+**Previously:**
+Schedule 2 would see "Schedule skipped - already recording"
+
+**Now:**
+Both schedules run successfully!
+
+TESTING RECOMMENDATIONS:
+------------------------
+
+**Test Consecutive "Record Only":**
+1. Create Schedule 1: "Record Only" 5 minutes
+2. Create Schedule 2: "Record Only" 5 minutes (starts 1 min after #1 ends)
+3. Let both run
+4. Verify:
+   - Schedule 1 completes ✓
+   - Schedule 2 starts ✓
+   - No "skipped" messages ✓
+   - Both MP3 files created ✓
+
+**Test "Record Only" → "Play and Record":**
+1. Create Schedule 1: "Record Only" 5 minutes
+2. Create Schedule 2: "Play and Record" 5 minutes (starts after #1)
+3. Let both run
+4. Verify:
+   - Schedule 1 silent ✓
+   - Schedule 1 completes ✓
+   - Schedule 2 starts ✓
+   - Schedule 2 audible ✓
+   - Both recordings successful ✓
+
+**Test "Play and Record" → "Record Only":**
+1. Create Schedule 1: "Play and Record" 5 minutes
+2. Create Schedule 2: "Record Only" 5 minutes (starts after #1)
+3. Let both run
+4. Verify:
+   - Schedule 1 audible ✓
+   - Schedule 1 completes, station stays on ✓
+   - Schedule 2 starts ✓
+   - Schedule 2 silent ✓
+   - Both recordings successful ✓
+
+**Test Multiple Back-to-Back:**
+1. Create 4 schedules:
+   - 10:00 "Record Only" 5 min
+   - 10:06 "Play and Record" 5 min
+   - 10:12 "Record Only" 5 min
+   - 10:18 "Play Only" 5 min
+2. Let all run
+3. Verify:
+   - All 4 execute ✓
+   - No "skipped" messages ✓
+   - Correct audio behavior each ✓
+
+ERROR HANDLING IMPROVEMENTS:
+----------------------------
+
+**_recording_complete() Now Handles:**
+
+1. **Normal Completion:**
+   - File exists
+   - Shows success message
+   - Cleans up properly
+
+2. **File Creation Failed:**
+   - Path set but file missing
+   - Shows error message
+   - Cleans up state
+
+3. **Already Cleaned Up:**
+   - Path is None
+   - Shows "Ready to record"
+   - No crash
+
+4. **Multiple Calls:**
+   - Second call sees None path
+   - Handles gracefully
+   - No recursion
+
+**Prevents:**
+- TypeError crashes
+- Recursive loops
+- State corruption
+- Schedule conflicts
+
+SCHEDULE TYPE BEHAVIORS:
+------------------------
+
+| Schedule Type | Audio? | Stops After? | Next Schedule OK? |
+|---------------|--------|--------------|-------------------|
+| Play Only | YES | YES | YES (FIXED!) |
+| Record Only | NO | YES | YES (FIXED!) |
+| Play & Record | YES | NO | YES (FIXED!) |
+
+All schedule types now properly clean up and allow next schedule!
+
+UPGRADING FROM v1.5.10:
+-----------------------
+
+1. Replace v1.5.10 file with v1.5.11
+2. All settings and schedules preserved
+3. Consecutive schedules now work
+4. No configuration changes needed
+5. Test back-to-back schedules
+
+IMPORTANT NOTES:
+----------------
+
+1. **Schedules Can Now Overlap:**
+   - If Schedule 1 set to not stop after
+   - And Schedule 2 starts before 1 ends
+   - Schedule 2 will be skipped (by design)
+   - For "Play and Record" - station keeps playing
+
+2. **Schedule Timing:**
+   - Leave 1-2 minutes gap between schedules
+   - Ensures first completes before second starts
+   - Prevents conflicts
+
+3. **Multiple Recordings:**
+   - Can't record two streams simultaneously
+   - Second schedule waits or skips
+   - Sequential schedules work perfectly
+
+4. **State Cleanup:**
+   - Happens automatically
+   - No manual intervention needed
+   - Ready for next recording immediately
+
+COMPATIBILITY:
+--------------
+
+All previous features work correctly:
+✓ Silent "Record Only" mode
+✓ No blocking messages
+✓ Periodic track info
+✓ Full duration recordings
+✓ Pause/resume on disconnection
+✓ Auto-split recordings
+✓ All schedule action types
+
+SUMMARY:
+--------
+
+v1.5.11 fixes critical schedule and state management issues:
+- Consecutive schedules work correctly
+- No more "already recording" errors
+- No more TypeError crashes
+- No more recursive loops
+- Clean state transitions
+
+Multiple schedules can now run back-to-back!
+
+Released: December 30, 2024
+Version: 1.5.11
+Priority: CRITICAL - Essential for using multiple schedules
+Upgrade: Mandatory for anyone using multiple schedules

@@ -1,0 +1,64 @@
+SYMON'S INTERNET RADIO PLAYER v1.4 - RECORDING LOCATION FIX
+============================================================
+
+ISSUE FIXED:
+------------
+Recordings were being saved to the Downloads folder instead of the 
+application's directory.
+
+SOLUTION:
+---------
+All recordings are now saved to a "recordings" subfolder that is 
+automatically created in the same directory as the application.
+
+RECORDINGS LOCATION:
+--------------------
+If your app is located at:
+  /home/user/InternetRadio/internet_radio_player_v1.4.py
+
+Your recordings will be saved to:
+  /home/user/InternetRadio/recordings/
+
+WHAT HAPPENS:
+-------------
+1. When you first run the app, it creates a "recordings" folder 
+   in the same directory as the Python script
+
+2. All recording files (both .mp3 and .txt) are saved to this folder
+
+3. The folder is created automatically - you don't need to do anything
+
+4. When recordings complete, you'll see the location displayed in the 
+   completion message
+
+FILENAME FORMAT:
+----------------
+Standard recording:
+  recordings/StationName_20241229_143022.mp3
+  recordings/StationName_20241229_143022.txt
+
+With auto-split enabled:
+  recordings/StationName_20241229_143022_part1.mp3
+  recordings/StationName_20241229_143022_part1.txt
+  recordings/StationName_20241229_143022_part2.mp3
+  recordings/StationName_20241229_143022_part2.txt
+  ... and so on
+
+BENEFITS:
+---------
+✓ All recordings organized in one place
+✓ Easy to find and manage your recordings
+✓ Keeps your main directory clean
+✓ No more searching through Downloads folder
+✓ Works with auto-split feature
+✓ Track info files stay with audio files
+
+NOTE:
+-----
+If you run the application from different locations, each location 
+will have its own "recordings" subfolder. For best organization, 
+always run the app from the same location.
+
+
+Updated: December 29, 2024
+Version: 1.4

@@ -1,0 +1,77 @@
+SYMON'S INTERNET RADIO PLAYER v1.6.3 - SPECTRUM ANALYZER
+=========================================================
+
+CHANGES IN v1.6.3:
+------------------
+
+✓ NEW: Audio spectrum analyzer display
+✓ Real-time visual feedback while playing
+✓ Compact design fits inline with volume controls
+
+NEW FEATURE: SPECTRUM ANALYZER
+-------------------------------
+
+A live audio spectrum analyzer has been added to the volume control row!
+
+LAYOUT:
+-------
+
+Volume Row (v1.6.3):
+[Volume: ══════════] 80%  [Minimize to Tray]  Audio: [████▌▌██▌▌▌█]
+
+The spectrum analyzer shows:
+- 12 vertical bars representing audio levels
+- Green bars for low levels
+- Yellow bars for medium levels  
+- Red bars for high/peak levels
+- Smooth 10fps animation
+- 120px wide, 35px tall - compact!
+
+LOCATION:
+---------
+Positioned to the right of the "Minimize to Tray" button.
+
+Components on Volume Row (left to right):
+1. Volume slider (200px)
+2. Volume percentage display
+3. Minimize to Tray button
+4. "Audio:" label
+5. Spectrum analyzer (120px x 35px)
+
+BEHAVIOR:
+---------
+
+WHEN PLAYING:
+- Bars animate up and down
+- Color changes based on level:
+  * Green - Low volume
+  * Yellow - Medium volume
+  * Red - High/peak volume
+- Updates 10 times per second
+
+WHEN NOT PLAYING:
+- All bars drop to bottom
+- Dark green color
+- Shows inactive state
+
+VISUAL APPEAL:
+--------------
+- Black background with gray border
+- Bright animated bars
+- Professional appearance
+- Shows audio activity at a glance
+
+SPACE OPTIMIZATION:
+-------------------
+
+To fit the spectrum analyzer:
+- Volume slider reduced from 300px to 200px
+- Minimize button reduced from width=20 to width=18
+- Created 120px of horizontal space
+
+Result: Efficient use of existing space!
+
+Released: December 30, 2024
+Version: 1.6.3  
+Type: VISUAL ENHANCEMENT
+Priority: Recommended

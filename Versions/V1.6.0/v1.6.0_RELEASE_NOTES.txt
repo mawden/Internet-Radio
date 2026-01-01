@@ -1,0 +1,412 @@
+SYMON'S INTERNET RADIO PLAYER v1.6.0 - RELEASE NOTES
+====================================================
+
+🎉 MAJOR FEATURE RELEASE - TRACK SPLITTER
+==========================================
+
+BRAND NEW FEATURE: TRACK SPLITTER
+----------------------------------
+Split your recorded radio shows into individual track files with proper
+metadata and organized folder structure!
+
+NEW FEATURES IN v1.6.0:
+-----------------------
+
+✓ NEW: Track Splitter tab with full splitting interface
+✓ NEW: Automatic track extraction from metadata timestamps
+✓ NEW: ID3 tag support (artist and title)
+✓ NEW: Files organized by Station/Date folders
+✓ NEW: Progress indicator during splitting
+✓ NEW: Option to keep or delete original recording
+✓ NEW: Professional music library creation
+
+WHAT IS TRACK SPLITTER?
+------------------------
+
+The Track Splitter analyzes the metadata text file created during
+recording and uses the timestamps to split your MP3 into individual
+track files. Each track becomes its own MP3 file with proper tags!
+
+**Example:**
+Your 30-minute Nordic Lodge recording with 5 tracks becomes:
+
+```
+recordings/
+└── Split/
+    └── Nordic_Lodge_Copenhagen/
+        └── 20251230/
+            ├── 01_Heimat.de_Alphawezen.mp3
+            ├── 02_Hi-Tech_Mosaic_Chronos.mp3
+            ├── 03_Empty_Your_Mind_Blue_Lunar_Monkey.mp3
+            ├── 04_Philippinian_Morning_Downtempo_Fujiyama.mp3
+            └── 05_Jasmine_Dragon_Jimpster.mp3
+```
+
+Each file has:
+- Proper duration (only that track)
+- ID3 tags with artist and title
+- Sequential numbering
+- Clean, safe filenames
+
+HOW IT WORKS:
+-------------
+
+**Step 1: Record with Metadata**
+- Record any station (manual or scheduled)
+- Metadata automatically logged to .txt file
+- Track changes captured with timestamps
+
+**Step 2: Split Recording**
+1. Open "Track Splitter" tab
+2. Click "🔄 Refresh List" to see available recordings
+3. Select recording from list
+4. Choose options (keep original, add ID3 tags)
+5. Click "✂ Split Selected Recording"
+6. Wait for progress bar to complete
+
+**Step 3: Enjoy Your Music Library**
+- Individual track files created
+- Organized by station and date
+- Ready to play, share, or import to music player
+
+FOLDER STRUCTURE:
+-----------------
+
+Split files are organized as: **recordings/Split/Station/Date/**
+
+**Example Structure:**
+
+```
+recordings/
+├── Nordic_Lodge_Copenhagen_20251230_222211.mp3  (original)
+├── Nordic_Lodge_Copenhagen_20251230_222211.txt  (metadata)
+└── Split/
+    ├── Nordic_Lodge_Copenhagen/
+    │   └── 20251230/
+    │       ├── 01_Heimat.de_Alphawezen.mp3
+    │       ├── 02_Hi-Tech_Mosaic_Chronos.mp3
+    │       ├── 03_Empty_Your_Mind_Blue_Lunar_Monkey.mp3
+    │       ├── 04_Philippinian_Morning_Downtempo_Fujiyama.mp3
+    │       └── 05_Jasmine_Dragon_Jimpster.mp3
+    └── Planet_Rock/
+        ├── 20251229/
+        │   ├── 01_AC-DC_Back_in_Black.mp3
+        │   ├── 02_Led_Zeppelin_Kashmir.mp3
+        │   └── 03_Pink_Floyd_Comfortably_Numb.mp3
+        └── 20251230/
+            ├── 01_Metallica_Enter_Sandman.mp3
+            └── 02_Iron_Maiden_The_Trooper.mp3
+```
+
+**Benefits:**
+- All tracks from one station grouped together
+- Organized by date for easy finding
+- No file name conflicts
+- Professional music library structure
+
+TRACK SPLITTER INTERFACE:
+--------------------------
+
+**Recording List:**
+- Shows all recordings that have metadata files
+- Displays filename and file size
+- Sorted by date (newest first)
+- Auto-refreshes after splitting
+
+**Split Options:**
+
+1. **Keep original MP3 file after splitting**
+   - ✓ Checked: Original file preserved
+   - ✗ Unchecked: Original deleted after successful split
+   - Default: Checked (safe)
+
+2. **Add ID3 tags (artist/title) to split files**
+   - ✓ Checked: Each file gets proper metadata tags
+   - ✗ Unchecked: Files have no tags
+   - Default: Checked (recommended)
+
+**Progress Display:**
+- Progress bar shows splitting progress
+- Status text shows current track being processed
+- Completion message shows output location
+
+TECHNICAL DETAILS:
+------------------
+
+**Metadata Parsing:**
+1. Reads .txt file created during recording
+2. Extracts timestamps and track changes
+3. Filters out periodic updates (uses only actual changes)
+4. Handles multiple metadata formats:
+   - "Now Playing: Title - Artist"
+   - "Track: Title"
+   - "Artist: Artist\nTrack: Title"
+
+**Track Extraction:**
+1. Uses FFmpeg with `-acodec copy` (no re-encoding)
+2. Splits by exact timestamps from metadata
+3. Fast processing (no quality loss)
+4. Start time and duration calculated automatically
+
+**ID3 Tagging:**
+1. Uses mutagen library (Python)
+2. Adds TIT2 (title) tag
+3. Adds TPE1 (artist) tag
+4. UTF-8 encoding for international characters
+
+**Filename Sanitization:**
+1. Removes problematic characters (/, \, :, *, ?, ", <, >, |)
+2. Replaces with underscores
+3. Limits to 100 characters
+4. Ensures valid filesystem names
+
+EXAMPLE: SPLITTING YOUR NORDIC LODGE RECORDING
+-----------------------------------------------
+
+**Your Recording:**
+- File: Nordic_Lodge_Copenhagen_20251230_222211.mp3 (30 minutes)
+- Metadata: Nordic_Lodge_Copenhagen_20251230_222211.txt (21 entries)
+
+**Detected Tracks:**
+1. Heimat.de - Alphawezen (0:03:48 - 0:08:16 = 4:28)
+2. Hi-Tech Mosaic - Chronos (0:08:16 - 0:14:45 = 6:29)
+3. Empty Your Mind - Blue Lunar Monkey (0:14:45 - 0:23:08 = 8:23)
+4. Philippinian Morning - Downtempo - Fujiyama (0:23:08 - 0:27:06 = 3:58)
+5. Jasmine Dragon - Jimpster (0:27:06 - 0:29:07 = 2:01)
+
+**Split Process:**
+```
+Parsing metadata file...
+Found 5 tracks
+
+Creating output directory:
+recordings/Split/Nordic_Lodge_Copenhagen/20251230/
+
+Splitting track 1 of 5... ✓
+Splitting track 2 of 5... ✓
+Splitting track 3 of 5... ✓
+Splitting track 4 of 5... ✓
+Splitting track 5 of 5... ✓
+
+Adding ID3 tags...
+Done!
+
+Split complete! 5 tracks saved.
+```
+
+**Result:**
+5 individual MP3 files, each with:
+- Exact track audio (no extra silence)
+- Proper filename
+- Artist and title in ID3 tags
+- Ready to play in any music player
+
+REQUIREMENTS:
+-------------
+
+**FFmpeg (Required):**
+- Already required for recording
+- If you can record, you can split!
+- Ubuntu: `sudo apt-get install ffmpeg`
+
+**Mutagen (Optional, for ID3 tags):**
+- Python library for MP3 metadata
+- Install: `pip install mutagen --break-system-packages`
+- If not installed: splitting works, but no ID3 tags added
+- Recommended for best results
+
+LIMITATIONS:
+------------
+
+**Minimum Tracks:**
+- Need at least 2 different tracks to split
+- If only 1 track logged, splitting not possible
+- Solution: Longer recordings = more tracks
+
+**Metadata Dependent:**
+- Can only split where track changes detected
+- Quality depends on station's metadata
+- Some stations don't provide metadata
+
+**File Names:**
+- Limited to 100 characters
+- Special characters replaced with underscores
+- Very long titles truncated
+
+**Performance:**
+- Large files take longer
+- 30-minute file: ~10-20 seconds
+- Progress bar shows status
+
+TIPS FOR BEST RESULTS:
+----------------------
+
+**Record from Stations with Good Metadata:**
+- Commercial stations usually best
+- Music-focused stations better than talk
+- Check GUI during playback - if shows tracks, will split well
+
+**Use Longer Recordings:**
+- More tracks = more split files
+- 30+ minutes ideal
+- Overnight recordings create large libraries
+
+**Enable ID3 Tags:**
+- Makes files work better in music players
+- Shows artist/title in iTunes, VLC, etc.
+- Small overhead, big benefit
+
+**Keep Originals Initially:**
+- Test splitting with originals kept
+- Verify results before deleting
+- Can always split again if needed
+
+**Organize by Station:**
+- Folder structure does this automatically
+- Easy to find tracks from favorite shows
+- Build station-specific playlists
+
+TROUBLESHOOTING:
+----------------
+
+**"No recordings with metadata found"**
+→ No .txt files found with corresponding .mp3 files
+→ Make sure recordings were created with v1.5.8 or later
+→ Older recordings don't have metadata files
+
+**"Recording doesn't have enough track changes"**
+→ Only 1 track or 0 tracks detected in metadata
+→ Record longer or choose station with more music
+→ Check .txt file to verify track changes logged
+
+**"FFmpeg not found"**
+→ FFmpeg not installed
+→ Install: `sudo apt-get install ffmpeg`
+
+**"Split files have no ID3 tags"**
+→ mutagen library not installed
+→ Install: `pip install mutagen --break-system-packages`
+→ Or uncheck "Add ID3 tags" option
+
+**"Error splitting recording"**
+→ Check error message for details
+→ Ensure enough disk space
+→ Verify original files not corrupted
+→ Check file permissions
+
+USE CASES:
+----------
+
+**Build Personal Music Library:**
+- Record favorite shows weekly
+- Split into tracks
+- Organize by genre/station
+- Create playlists
+
+**Archive Radio Shows:**
+- Record special programs
+- Split by segment/topic
+- Keep individual pieces
+- Share specific tracks
+
+**Discover New Music:**
+- Record discovery shows
+- Split into individual songs
+- Identify favorites
+- Build "new music" playlist
+
+**DJ Mixes:**
+- Record DJ sets
+- Split by track
+- Study transitions
+- Create track lists
+
+**Sleep Timer Content:**
+- Record ambient/chill stations
+- Split by track
+- Create custom playlists
+- Perfect-length tracks
+
+UPGRADING FROM v1.5.12:
+-----------------------
+
+1. Replace v1.5.12 file with v1.6.0
+2. All settings and schedules preserved
+3. New "Track Splitter" tab appears
+4. All existing recordings compatible
+5. (Optional) Install mutagen for ID3 tags:
+   `pip install mutagen --break-system-packages`
+
+**Compatibility:**
+- Existing recordings can be split
+- Old .txt files work perfectly
+- No migration needed
+- Works with all previous features
+
+FUTURE RECORDINGS:
+------------------
+
+All future recordings automatically support splitting:
+- Metadata logged during recording
+- .txt files created automatically
+- Ready to split any time
+- No special settings needed
+
+QUICK START GUIDE:
+------------------
+
+**First Time Using Track Splitter:**
+
+1. **Record something:**
+   - Choose station with good metadata
+   - Record for 30+ minutes
+   - Wait for completion
+
+2. **Open Track Splitter tab:**
+   - Click "Track Splitter" tab
+   - Click "🔄 Refresh List"
+   - See your recording listed
+
+3. **Split your first recording:**
+   - Select recording from list
+   - Keep both options checked
+   - Click "✂ Split Selected Recording"
+   - Wait for completion
+
+4. **Find your tracks:**
+   - Open: `recordings/Split/StationName/Date/`
+   - Play individual tracks
+   - Check ID3 tags in music player
+
+5. **Enjoy!**
+   - Build your library
+   - Share favorite tracks
+   - Create playlists
+
+COMPATIBILITY:
+--------------
+
+All previous features work correctly:
+✓ Silent "Record Only" mode
+✓ Consecutive schedules
+✓ Improved metadata capture
+✓ Full duration recordings
+✓ All recording features
+
+SUMMARY:
+--------
+
+v1.6.0 adds professional track splitting:
+- Turn radio recordings into music libraries
+- Automatic extraction by timestamp
+- Organized folder structure
+- ID3 tag support
+- Easy-to-use interface
+
+Transform your radio recordings into individual tracks!
+
+Released: December 30, 2024
+Version: 1.6.0
+Type: MAJOR FEATURE RELEASE
+Priority: RECOMMENDED - Unlock full recording potential
+Upgrade: Highly recommended for all users

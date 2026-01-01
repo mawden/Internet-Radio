@@ -1,0 +1,190 @@
+TRACK INFORMATION LOG
+Station: Nordic Lodge Copenhagen
+Recording started: 2025-12-31 10:40:05
+Recording ended: 2025-12-31 11:41:09
+==================================================
+
+[2025-12-31 10:40:05] (Recording: 0:00:00)
+Now Playing: Heaven's Gonna Burn Your Eyes - Thievery Corporation Feat. Emiliana Torrini
+--------------------------------------------------
+
+[2025-12-31 10:40:09] (Recording: 0:00:04)
+Now Playing: Heaven's Gonna Burn Your Eyes - Thievery Corporation Feat. Emiliana Torrini [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:42:09] (Recording: 0:02:04)
+Now Playing: Heaven's Gonna Burn Your Eyes - Thievery Corporation Feat. Emiliana Torrini [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:42:40] (Recording: 0:02:34)
+Now Playing: In the Bottom of the Ocean - D. Batistatos
+--------------------------------------------------
+
+[2025-12-31 10:44:10] (Recording: 0:04:04)
+Now Playing: In the Bottom of the Ocean - D. Batistatos [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:46:10] (Recording: 0:06:05)
+Now Playing: In the Bottom of the Ocean - D. Batistatos [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:48:10] (Recording: 0:08:05)
+Now Playing: In the Bottom of the Ocean - D. Batistatos [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:48:38] (Recording: 0:08:32)
+Now Playing: Rum Cay - Jan Hammer
+--------------------------------------------------
+
+[2025-12-31 10:50:11] (Recording: 0:10:05)
+Now Playing: Rum Cay - Jan Hammer [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:51:26] (Recording: 0:11:20)
+Now Playing: The Mist - AstroPilot
+--------------------------------------------------
+
+[2025-12-31 10:52:11] (Recording: 0:12:06)
+Now Playing: The Mist - AstroPilot [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:54:11] (Recording: 0:14:06)
+Now Playing: The Mist - AstroPilot [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:56:12] (Recording: 0:16:06)
+Now Playing: The Mist - AstroPilot [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 10:58:12] (Recording: 0:18:07)
+Now Playing: The Mist - AstroPilot [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:00:12] (Recording: 0:20:07)
+Now Playing: The Mist - AstroPilot [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:00:18] (Recording: 0:20:13)
+Now Playing: Tres Ebow - The Flashbulb
+--------------------------------------------------
+
+[2025-12-31 11:02:13] (Recording: 0:22:07)
+Now Playing: Tres Ebow - The Flashbulb [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:02:58] (Recording: 0:22:52)
+Now Playing: Junk Yard - Sonny Cheeba
+--------------------------------------------------
+
+[2025-12-31 11:04:13] (Recording: 0:24:07)
+Now Playing: Junk Yard - Sonny Cheeba [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:06:13] (Recording: 0:26:08)
+Now Playing: Junk Yard - Sonny Cheeba [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:07:28] (Recording: 0:27:23)
+Now Playing: Distress Call - Displacer
+--------------------------------------------------
+
+[2025-12-31 11:08:14] (Recording: 0:28:08)
+Now Playing: Distress Call - Displacer [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:10:14] (Recording: 0:30:08)
+Now Playing: Distress Call - Displacer [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:11:08] (Recording: 0:31:03)
+Now Playing: Silent Lamb - De-Phazz
+--------------------------------------------------
+
+[2025-12-31 11:12:14] (Recording: 0:32:09)
+Now Playing: Silent Lamb - De-Phazz [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:14:15] (Recording: 0:34:09)
+Now Playing: Silent Lamb - De-Phazz [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:14:39] (Recording: 0:34:33)
+Now Playing: Pyjama - Tosca
+--------------------------------------------------
+
+[2025-12-31 11:16:15] (Recording: 0:36:09)
+Now Playing: Pyjama - Tosca [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:18:15] (Recording: 0:38:10)
+Now Playing: Pyjama - Tosca [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:18:18] (Recording: 0:38:13)
+Now Playing: Posterity - Saru
+--------------------------------------------------
+
+[2025-12-31 11:20:16] (Recording: 0:40:10)
+Now Playing: Posterity - Saru [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:22:16] (Recording: 0:42:10)
+Now Playing: Posterity - Saru [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:22:46] (Recording: 0:42:41)
+Now Playing: Like a Star - Sandy Parker
+--------------------------------------------------
+
+[2025-12-31 11:24:16] (Recording: 0:44:11)
+Now Playing: Like a Star - Sandy Parker [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:26:17] (Recording: 0:46:11)
+Now Playing: Cradle - Sounds From The Ground
+--------------------------------------------------
+
+[2025-12-31 11:26:17] (Recording: 0:46:11)
+Now Playing: Cradle - Sounds From The Ground [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:28:17] (Recording: 0:48:11)
+Now Playing: Cradle - Sounds From The Ground [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:30:17] (Recording: 0:50:12)
+Now Playing: Cradle - Sounds From The Ground [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:31:38] (Recording: 0:51:33)
+Now Playing: When We Die - Tricky
+--------------------------------------------------
+
+[2025-12-31 11:32:17] (Recording: 0:52:12)
+Now Playing: When We Die - Tricky [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:34:18] (Recording: 0:54:12)
+Now Playing: When We Die - Tricky [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:35:18] (Recording: 0:55:13)
+Now Playing: Arrival - Jeff Benentt's Lounge Experience
+--------------------------------------------------
+
+[2025-12-31 11:36:18] (Recording: 0:56:13)
+Now Playing: Arrival - Jeff Benentt's Lounge Experience [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:38:18] (Recording: 0:58:13)
+Now Playing: Arrival - Jeff Benentt's Lounge Experience [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:40:19] (Recording: 1:00:13)
+Now Playing: Arrival - Jeff Benentt's Lounge Experience [Periodic Update]
+--------------------------------------------------
+
+[2025-12-31 11:40:58] (Recording: 1:00:52)
+Now Playing: Forester - AWITW
+--------------------------------------------------
+
