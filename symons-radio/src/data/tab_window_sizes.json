@@ -1,0 +1,68 @@
+{
+  "Library": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Schedule": {
+    "width": 1366,
+    "height": 420,
+    "x": 2,
+    "y": 65
+  },
+  "Station Discovery": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Track Splitter": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Analyse": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Mood Map": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Audio": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Settings": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Log": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Player": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  },
+  "Stations": {
+    "width": 1366,
+    "height": 673,
+    "x": 0,
+    "y": 64
+  }
+}

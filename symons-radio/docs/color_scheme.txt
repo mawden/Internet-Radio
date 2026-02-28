@@ -1,0 +1,318 @@
+Symon's Internet Radio Player v4.0.0 - Color Scheme Reference
+=============================================================
+
+Arranged by tab. All hex values lowercase for consistency.
+
+
+================================================================================
+PLAYER TAB  (src/ui/player_ui.py, src/radio_app.py)
+================================================================================
+
+  Spectrum Visualiser
+  -------------------
+  Canvas background           #1a1a1a
+  Bar < 30% height            #00ff00       bright green
+  Bar 30-60% height           #88ff00       yellow-green
+  Bar 60-80% height           #ffff00       bright yellow
+  Bar > 80% height            #ff4400       orange-red
+
+  Status Labels
+  -------------
+  Playing status              green
+  Stopped/idle status         gray
+  Record active               red
+  Record idle                 gray
+  Record timer                blue
+  Network label (active)      black
+  Network label (idle)        gray
+  Data label (active)         black
+  Data label (idle)           gray
+
+  Metadata Text
+  -------------
+  Field labels                blue
+  Field values                black
+
+
+================================================================================
+STATIONS TAB  (src/ui/stations_ui.py)
+================================================================================
+
+  Station Status Tags
+  -------------------
+  Online                      green
+  Offline                     red
+  Unknown                     gray
+
+
+================================================================================
+LIBRARY TAB  (src/ui/library_ui.py, src/radio_app.py)
+================================================================================
+
+  Treeview Rows
+  -------------
+  Odd row background          #e8e8e8       light gray
+  Odd row text                black
+  Even row background         white
+  Even row text               black
+
+  Status Labels
+  -------------
+  Stats label                 gray
+  Empty state label           gray
+  Playing label               green
+  Idle label                  gray
+  Enrich status (default)     gray
+  Loading status              blue
+  Success labels              green
+  Trimming label              blue
+
+
+================================================================================
+AUDIO TAB  (src/ui/audio_ui.py)
+================================================================================
+
+  Frequency Response Canvas
+  -------------------------
+  Canvas background           #1a1a1a
+  Canvas border               gray
+  Centre line                 #444444       dark gray
+  EQ boost bar                #00aa00       dark green
+  EQ cut bar                  #aa0000       dark red
+
+  Labels
+  ------
+  Station label (playing)     black
+  Station label (idle)        gray
+  EQ slider values            blue
+  Helper text                 gray
+  -20dB label                 gray
+
+
+================================================================================
+SCHEDULE TAB  (src/ui/schedule_ui.py)
+================================================================================
+
+  Treeview
+  --------
+  Active recording bg         #ffcccc       light pink
+
+
+================================================================================
+SPLITTER TAB  (src/ui/splitter_ui.py)
+================================================================================
+
+  Listbox Items
+  -------------
+  Already split               #888888       mid gray
+  Too small to split          #cc8800       brown-orange
+
+  Labels
+  ------
+  Helper text                 gray
+  Status label (default)      gray
+
+
+================================================================================
+MP3 EDIT TAB  (src/ui/mp3_edit_ui.py, src/radio_app.py)
+================================================================================
+
+  Treeview Rows
+  -------------
+  Odd row background          #e8e8e8       light gray
+  Odd row text                black
+  Even row background         white
+  Even row text               black
+
+  Labels
+  ------
+  Heading label               blue
+  Field labels                gray
+
+
+================================================================================
+DISCOVERY TAB  (src/ui/discovery_ui.py)
+================================================================================
+
+  Labels
+  ------
+  Status label                gray
+
+
+================================================================================
+ANALYSE TAB  (src/ui/analyse_ui.py)
+================================================================================
+
+  Labels
+  ------
+  Status label                gray
+
+  Gap Analysis Plot (radio_app.py)
+  --------------------------------
+  Gap line                    b             matplotlib blue
+  Min gap line                g             matplotlib green
+  Max gap line                r             matplotlib red
+
+
+================================================================================
+MOOD MAP TAB  (src/ui/mood_map_ui.py)
+================================================================================
+
+  Common / Shared
+  ---------------
+  Preset description text     gray
+
+  --- Polar Plot ---
+
+  Figure background           #2b2b2b       dark gray
+  Axes background             #1a1a1a       near black
+  Radial grid labels          #666          medium gray
+  Tick label color            #888          lighter gray
+  Spine (outer rim)           #444          dark gray
+  Spine linewidth             2.5
+  Title text                  #aaa          light gray
+  Scatter dot edges           white
+  Scatter dot fill            plt.cm.cool   colourmap by radius
+  Progress wedge              cyan
+  Pulse effect                cyan
+  Status text                 cyan
+  Neighbour vector line       #ffd700       gold
+
+  --- Box Plot ---
+
+  Figure background           white
+  Axes background             white
+  BPM box                     #ff6b6b       salmon red
+  Loudness box                #4ecdc4       teal
+  Noisiness box               #ffe66d       light yellow
+  Brightness box              #a8e6cf       light green
+  Percussion box              #ff8b94       pink
+  Crispness box               #b8a9c9       lavender
+  Box edge                    black
+  Median line                 black
+  Whiskers / caps             black
+  Outlier markers             black
+  Range labels                black
+  X-axis labels               black
+  Grid lines                  #bbb          light gray
+  Time bar                    #00ff00       bright green
+  Time bar edge               black
+  Time bar text               black
+  Playing song dots           blue
+  Playing song line           blue
+  Pulse rings                 blue
+  Next neighbour dots         red
+  Next neighbour line         red          dashed
+  Next label text             red
+
+  --- Radar Plot ---
+
+  Figure background           #2b2b2b       dark gray
+  Axes background             #1a1a1a       near black
+  Dimension labels            #aaa          light gray
+  Radial grid lines           #444          dark gray
+  Spoke tick marks            #666          medium gray
+  Spine (outer rim)           #444          dark gray
+  Spine linewidth             2.5
+  Y-axis tick color           #888
+  Progress wedge              cyan
+  Playing polygon fill        cyan          alpha 0.3
+  Playing polygon outline     cyan          linewidth 2
+  Playing dots                cyan          white edge
+  Pulse rings                 cyan
+  Next polygon fill           #ffd700       gold, alpha 0.2
+  Next polygon outline        #ffd700       gold, dashed
+  Next dots                   #ffd700       gold, white edge
+  Next label text             #ffd700       gold
+
+  --- 6D Plot (Plotly) ---
+
+  Paper background            #2b2b2b       dark gray
+  Plot background             #1a1a1a       near black
+  Font color                  #888
+  Title font color            #aaa
+  Line colorscale             Viridis       coloured by BPM
+  Playing annotation          cyan
+  Next annotation             gold
+
+
+================================================================================
+LOG PANEL  (src/radio_app.py)
+================================================================================
+
+  Log Text Widget
+  ---------------
+  Background                  black
+  Foreground (default)        #ffd700       gold
+  Insert cursor               yellow
+  ERROR tag                   #ff4444       bright red
+  WARNING tag                 #ffa500       orange
+  INFO tag                    #ffd700       gold
+  DEBUG tag                   #00bfff       deep sky blue
+
+  Labels
+  ------
+  Status label (default)      gray
+  Error status                red
+  Success status              green
+  Filter active               blue
+  Line count label            gray
+
+
+================================================================================
+SETTINGS TAB  (src/ui/settings_ui.py)
+================================================================================
+
+  Labels
+  ------
+  Helper text                 gray
+  Timer active                green
+  Timer cancelled             gray
+  Backup enabled              blue
+  Backup disabled             gray
+  Backup location set         green
+
+
+================================================================================
+DIALOGS  (src/ui/dialogs.py, src/ui/progress_dialog.py)
+================================================================================
+
+  Credits Dialog
+  --------------
+  Credits text                gray
+
+  Progress Dialog
+  ---------------
+  Detail label                gray
+
+
+================================================================================
+TOOLTIPS  (src/ui/tooltips.py)
+================================================================================
+
+  Tooltip background          #ffffe0       light cream/yellow
+
+
+================================================================================
+GLOBAL STATUS INDICATORS (used across multiple tabs)
+================================================================================
+
+  Active / Playing / Success  green
+  Error / Offline             red
+  Warning                     orange
+  Inactive / Default          gray
+  Information / Selected      blue
+
+
+================================================================================
+DARK THEME PALETTE (Polar Plot, Radar Plot, 6D Plot, Spectrum, Freq Response)
+================================================================================
+
+  Figure background           #2b2b2b
+  Axes / canvas background    #1a1a1a
+  Spine / grid (dark)         #444
+  Tick marks                  #666
+  Tick labels                 #888
+  Text labels                 #aaa
+  Playing highlight           cyan
+  Neighbour highlight         #ffd700       gold

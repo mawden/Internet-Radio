@@ -1,0 +1,1150 @@
+{
+  "name": "Player_Layout",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "width": 1184,
+  "height": 554,
+  "backgroundColor": {
+    "r": 0.95,
+    "g": 0.95,
+    "b": 0.95,
+    "a": 1
+  },
+  "children": [
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 10,
+      "width": 1164,
+      "height": 534,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 10,
+      "width": 407,
+      "height": 534,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TLabelframe_Station_Selection",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 10,
+      "width": 407,
+      "height": 121,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "sectionTitle": "Station Selection",
+      "characters": "Station Selection"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 27,
+      "y": 44,
+      "width": 373,
+      "height": 70,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TLabel_Select_Station:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 30,
+      "y": 46,
+      "width": 96,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "Select Station:"
+    },
+    {
+      "name": "TCombobox_combobox",
+      "type": "RECTANGLE",
+      "widgetType": "TCombobox",
+      "x": 120,
+      "y": 45,
+      "width": 231,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "value": "Radio Paradise - Rock Mix (192k)",
+      "characters": "Radio Paradise - Rock Mix (192k)",
+      "options": [
+        "1.FM Classic Rock",
+        "181.FM - 80s Hairband",
+        "181.FM - 90s Alternative",
+        "181.FM - Classic Hits",
+        "181.FM - Rock 181",
+        "ABC NewsRadio Australia",
+        "Ambient Sleeping Pill",
+        "BBC World Service",
+        "Big R Radio - Classic Rock",
+        "CBC Radio One Toronto",
+        "Chillout Lounge Radio",
+        "ChillSide Radio",
+        "Classic Rock Florida",
+        "Deutsche Welle English",
+        "France 24 English",
+        "Ibiza Global Radio - Chillout",
+        "KQED San Francisco (NPR)",
+        "KUT Austin (NPR)",
+        "LBC London",
+        "Lounge FM Chill Out",
+        "Nordic Lodge Copenhagen",
+        "NPR News Now",
+        "Radio Paradise - Main Mix",
+        "Radio Paradise - Rock Mix",
+        "Radio Paradise - Rock Mix (128k)",
+        "Radio Paradise - Rock Mix (192k)",
+        "Radio Schizoid - Chillout",
+        "Rock Antenne",
+        "ROCK ANTENNE Classic Perlen",
+        "Rockantenne",
+        "RTE Radio 1 Ireland",
+        "Sky News Radio",
+        "SomaFM Beat Blender",
+        "SomaFM Black Rock FM",
+        "SomaFM Covers",
+        "SomaFM Deepspace One",
+        "SomaFM Drone Zone",
+        "SomaFM Fluid",
+        "SomaFM Groove Salad",
+        "SomaFM Illinois Street Lounge",
+        "SomaFM Indie Pop Rocks",
+        "SomaFM Left Coast 70s",
+        "SomaFM Metal Detector",
+        "SomaFM PopTron",
+        "SomaFM Space Station Soma",
+        "SomaFM Underground 80s",
+        "Talk Radio UK",
+        "The Trip",
+        "Times Radio UK",
+        "WAMU Washington DC (NPR)",
+        "WBUR Boston (NPR)",
+        "WNYC New York (NPR)"
+      ],
+      "font": "TkTextFont",
+      "state": "readonly"
+    },
+    {
+      "name": "TLabel_Favorites:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 30,
+      "y": 81,
+      "width": 67,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "Favorites:"
+    },
+    {
+      "name": "TCombobox_combobox2",
+      "type": "RECTANGLE",
+      "widgetType": "TCombobox",
+      "x": 120,
+      "y": 80,
+      "width": 231,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "value": "Radio Paradise - Rock Mix (192k)",
+      "characters": "Radio Paradise - Rock Mix (192k)",
+      "options": [
+        "1.FM Classic Rock",
+        "Nordic Lodge Copenhagen",
+        "Radio Paradise - Rock Mix (192k)",
+        "ROCK ANTENNE Classic Perlen"
+      ],
+      "font": "TkTextFont",
+      "state": "readonly"
+    },
+    {
+      "name": "TLabelframe_Volume",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 141,
+      "width": 407,
+      "height": 70,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "sectionTitle": "Volume",
+      "characters": "Volume"
+    },
+    {
+      "name": "TScale_scale",
+      "type": "RECTANGLE",
+      "widgetType": "TScale",
+      "x": 27,
+      "y": 176,
+      "width": 313,
+      "height": 17,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.7,
+            "g": 0.7,
+            "b": 0.7,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": 50.0,
+      "min": 0.0,
+      "max": 100.0
+    },
+    {
+      "name": "TLabel_50%",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 350,
+      "y": 175,
+      "width": 50,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "50%"
+    },
+    {
+      "name": "TLabelframe_Playback_Controls",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 221,
+      "width": 407,
+      "height": 79,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "sectionTitle": "Playback Controls",
+      "characters": "Playback Controls"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 27,
+      "y": 255,
+      "width": 373,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TButton_\u23f8_Pause",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 32,
+      "y": 255,
+      "width": 107,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "\u23f8 Pause"
+    },
+    {
+      "name": "TButton_\u2b1b_Stop",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 144,
+      "y": 255,
+      "width": 107,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "\u2b1b Stop"
+    },
+    {
+      "name": "TButton_\ud83d\uddd5_Tray",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 256,
+      "y": 255,
+      "width": 83,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "\ud83d\uddd5 Tray"
+    },
+    {
+      "name": "TLabelframe_Recording",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 310,
+      "width": 407,
+      "height": 127,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "sectionTitle": "Recording",
+      "characters": "Recording"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 27,
+      "y": 344,
+      "width": 373,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TButton_\u23f9_Stop_Recording",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 32,
+      "y": 344,
+      "width": 123,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "\u23f9 Stop Recording"
+    },
+    {
+      "name": "TButton_\u23f2_Timed",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 168,
+      "y": 344,
+      "width": 83,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "\u23f2 Timed"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 27,
+      "y": 379,
+      "width": 373,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TCheckbutton_Auto-split_every",
+      "type": "RECTANGLE",
+      "widgetType": "TCheckbutton",
+      "x": 34,
+      "y": 380,
+      "width": 122,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "Auto-split every",
+      "checked": true
+    },
+    {
+      "name": "TEntry_PY_VAR1",
+      "type": "RECTANGLE",
+      "widgetType": "TEntry",
+      "x": 187,
+      "y": 380,
+      "width": 36,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "value": "60",
+      "characters": "60",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_min",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 234,
+      "y": 381,
+      "width": 27,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "min"
+    },
+    {
+      "name": "TFrame_frame3",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 27,
+      "y": 404,
+      "width": 373,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TLabel_Recording...",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 34,
+      "y": 405,
+      "width": 79,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "Recording...",
+      "foreground": "red"
+    },
+    {
+      "name": "TLabel_\u23fa_Recording:_03:42_|",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 118,
+      "y": 405,
+      "width": 263,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "\u23fa Recording: 03:42 | Part 1 (next: 56:17)",
+      "foreground": "blue"
+    },
+    {
+      "name": "TLabelframe_Status",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 447,
+      "width": 407,
+      "height": 97,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "sectionTitle": "Status",
+      "characters": "Status"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 22,
+      "y": 478,
+      "width": 383,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TLabel_Status:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 27,
+      "y": 478,
+      "width": 43,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "Status:",
+      "font": "Arial 9 bold"
+    },
+    {
+      "name": "TLabel_Playing",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 75,
+      "y": 478,
+      "width": 43,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "Playing",
+      "font": "Arial 9",
+      "foreground": "green"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 22,
+      "y": 498,
+      "width": 383,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TLabel_Network:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 27,
+      "y": 498,
+      "width": 54,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "Network:",
+      "font": "Arial 9 bold"
+    },
+    {
+      "name": "TLabel_0_kbps",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 86,
+      "y": 498,
+      "width": 38,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "0 kbps",
+      "font": "Arial 9",
+      "foreground": "black"
+    },
+    {
+      "name": "TFrame_frame3",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 22,
+      "y": 518,
+      "width": 383,
+      "height": 12,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TLabel_Data:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 27,
+      "y": 518,
+      "width": 33,
+      "height": 12,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "Data:",
+      "font": "Arial 9 bold"
+    },
+    {
+      "name": "TLabel_6.0_MB_(4:22)",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 65,
+      "y": 518,
+      "width": 75,
+      "height": 12,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "6.0 MB (4:22)",
+      "font": "Arial 9",
+      "foreground": "black"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 427,
+      "y": 10,
+      "width": 747,
+      "height": 534,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TLabelframe_Now_Playing",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 427,
+      "y": 10,
+      "width": 747,
+      "height": 534,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "sectionTitle": "Now Playing",
+      "characters": "Now Playing"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 449,
+      "y": 49,
+      "width": 703,
+      "height": 140,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 449,
+      "y": 49,
+      "width": 240,
+      "height": 140,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4
+    },
+    {
+      "name": "Text_text",
+      "type": "RECTANGLE",
+      "widgetType": "Text",
+      "x": 449,
+      "y": 49,
+      "width": 240,
+      "height": 140,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 5,
+      "characters": "Station: Radio Paradise - Rock Mix (192k)\nArtist: Modest Mouse\nTrack: Dashboard\nAlbum: \u2014\nGenre: Rock",
+      "font": "Arial 12 bold",
+      "foreground": "#000000"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 912,
+      "y": 49,
+      "width": 240,
+      "height": 130,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4
+    },
+    {
+      "name": "Canvas_canvas",
+      "type": "RECTANGLE",
+      "widgetType": "Canvas",
+      "x": 912,
+      "y": 49,
+      "width": 240,
+      "height": 130,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.1,
+            "g": 0.1,
+            "b": 0.1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 5,
+      "scrollRegion": ""
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 650,
+      "y": 234,
+      "width": 300,
+      "height": 288,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "Label_label",
+      "type": "TEXT",
+      "widgetType": "Label",
+      "x": 650,
+      "y": 234,
+      "width": 300,
+      "height": 288,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "font": "Arial 72",
+      "foreground": "#000000"
+    }
+  ]
+}

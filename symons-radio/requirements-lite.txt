@@ -1,0 +1,55 @@
+# ============================================================
+# Symon's Internet Radio Player — Pi / Lite Setup (piradio)
+# Tabs: Player, Library, Station Discovery, Settings, Log
+# ============================================================
+#
+# STEP 1 — Install git and system packages
+# ----------------------------------------
+#   sudo apt update
+#   sudo apt install git vlc ffmpeg python3-tk python3-pip python3-venv
+#
+# STEP 2 — Clone the repository
+# ------------------------------
+#   git clone https://github.com/mawden/Internet-Radio.git
+#   cd Internet-Radio/symons-radio
+#
+# STEP 3 — Activate the Pi profile
+# ---------------------------------
+#   cp profile-piradio.json profile.json
+#
+# STEP 4 — Create a virtual environment (required on Pi OS Bookworm+)
+# --------------------------------------------------------------------
+#   python3 -m venv venv
+#   source venv/bin/activate
+#
+# STEP 5 — Install Python packages (lite — no matplotlib/plotly/scipy)
+# ---------------------------------------------------------------------
+#   pip install -r requirements-lite.txt
+#
+# STEP 6 — Run the app
+# ---------------------
+#   python3 main.py
+#
+# To run without activating the venv each time:
+#   venv/bin/python3 main.py
+#
+# ---- Audio output on Raspberry Pi --------------------------------
+# On a Pi 400 connected via HDMI-to-VGA (no HDMI audio):
+#   Open Settings tab → Audio Output → select bcm2835 Headphones
+#   This routes audio to the 3.5mm jack instead of HDMI
+#
+# To make the 3.5mm jack the system default permanently:
+#   sudo raspi-config → System Options → Audio → Headphones
+# ------------------------------------------------------------------
+#
+# ============================================================
+
+# Core playback
+python-vlc
+
+# Audio metadata (Library tab)
+mutagen
+
+# Artwork fetching and display
+requests
+pillow

@@ -1,0 +1,650 @@
+{
+  "name": "Log_Layout",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "width": 1354,
+  "height": 637,
+  "backgroundColor": {
+    "r": 0.95,
+    "g": 0.95,
+    "b": 0.95,
+    "a": 1
+  },
+  "children": [
+    {
+      "name": "TLabel_Application_Log_File",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 595,
+      "y": 10,
+      "width": 163,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0,
+      "characters": "Application Log Files",
+      "font": "Arial 12 bold"
+    },
+    {
+      "name": "TLabel_View_application_log",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 331,
+      "y": 46,
+      "width": 692,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0,
+      "characters": "View application logs for debugging and monitoring. Logs contain INFO, WARNING, and ERROR messages.",
+      "foreground": "gray"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 75,
+      "width": 1334,
+      "height": 557,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0
+    },
+    {
+      "name": "TLabelframe_Log_Files",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 75,
+      "width": 243,
+      "height": 557,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "sectionTitle": "Log Files",
+      "characters": "Log Files"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 22,
+      "y": 104,
+      "width": 219,
+      "height": 410,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TScrollbar_scrollbar",
+      "type": "RECTANGLE",
+      "widgetType": "TScrollbar",
+      "x": 226,
+      "y": 104,
+      "width": 15,
+      "height": 410,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.85,
+            "g": 0.85,
+            "b": 0.85,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "Listbox_listbox",
+      "type": "RECTANGLE",
+      "widgetType": "Listbox",
+      "x": 22,
+      "y": 104,
+      "width": 204,
+      "height": 410,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "font": "TkDefaultFont",
+      "foreground": "#000000"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 22,
+      "y": 524,
+      "width": 219,
+      "height": 96,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TButton_Refresh",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 22,
+      "y": 526,
+      "width": 219,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Refresh"
+    },
+    {
+      "name": "TButton_Delete",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 22,
+      "y": 558,
+      "width": 219,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Delete"
+    },
+    {
+      "name": "TButton_Clear_All",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 22,
+      "y": 590,
+      "width": 219,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Clear All"
+    },
+    {
+      "name": "TLabelframe_Log_Content",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 258,
+      "y": 75,
+      "width": 1086,
+      "height": 557,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "sectionTitle": "Log Content",
+      "characters": "Log Content"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 270,
+      "y": 104,
+      "width": 1062,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_File:_radio_player_2",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 270,
+      "y": 104,
+      "width": 350,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "File: radio_player_2026-02-01.log | Size: 594.3 KB | Lines: 3877",
+      "font": "Arial 9",
+      "foreground": "gray"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 270,
+      "y": 125,
+      "width": 1062,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Filter:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 270,
+      "y": 129,
+      "width": 40,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Filter:"
+    },
+    {
+      "name": "TCombobox_PY_VAR47",
+      "type": "RECTANGLE",
+      "widgetType": "TCombobox",
+      "x": 320,
+      "y": 128,
+      "width": 97,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "all",
+      "characters": "all",
+      "options": [
+        "all",
+        "ERROR",
+        "WARNING",
+        "INFO",
+        "DEBUG"
+      ],
+      "font": "TkTextFont",
+      "state": "readonly"
+    },
+    {
+      "name": "TLabel_Search:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 442,
+      "y": 129,
+      "width": 50,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Search:"
+    },
+    {
+      "name": "TEntry_PY_VAR48",
+      "type": "RECTANGLE",
+      "widgetType": "TEntry",
+      "x": 502,
+      "y": 128,
+      "width": 204,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TButton_Clear",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 716,
+      "y": 125,
+      "width": 75,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Clear"
+    },
+    {
+      "name": "TFrame_frame3",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 270,
+      "y": 158,
+      "width": 1062,
+      "height": 438,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "Frame_frame",
+      "type": "FRAME",
+      "widgetType": "Frame",
+      "x": 270,
+      "y": 158,
+      "width": 1062,
+      "height": 438,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "Scrollbar_scrollbar",
+      "type": "RECTANGLE",
+      "widgetType": "Scrollbar",
+      "x": 1319,
+      "y": 158,
+      "width": 13,
+      "height": 438,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.8,
+            "g": 0.8,
+            "b": 0.8,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4
+    },
+    {
+      "name": "Text_frame",
+      "type": "RECTANGLE",
+      "widgetType": "Text",
+      "x": 270,
+      "y": 158,
+      "width": 1049,
+      "height": 438,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "# Radio Player Log - Started 2026-02-01 12:30:17\n[2026-02-01 12:30:17] [INFO] Loaded 8 stations from file\n[2026-02-01 12:30:17] [INFO] No schedule file found\n[2026-02-01 12:30:17] [INFO] Core components initialized\n[2026-02-01 12:30:18] [DEBUG] Volume set to 50%\n[2026-02-01 12:30:19] [INFO] Settings loaded from file\n[2026-02-01 12:30:19] [DEBUG] Keyboard shortcuts enabled\n[2026-02-01 12:30:19] [INFO] UI initialized\n[2026-02-01 12:30:19] [INFO] Scheduler started\n[2026-02-01 12:30:19] [INFO] Backg",
+      "font": "Courier 10",
+      "foreground": "#FFD700",
+      "state": "disabled"
+    },
+    {
+      "name": "TFrame_frame4",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 270,
+      "y": 601,
+      "width": 1062,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Showing_all",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 270,
+      "y": 601,
+      "width": 77,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Showing all",
+      "foreground": "green"
+    },
+    {
+      "name": "TLabel_3877_/_3877_lines",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 1219,
+      "y": 601,
+      "width": 113,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "3877 / 3877 lines",
+      "foreground": "gray"
+    }
+  ]
+}

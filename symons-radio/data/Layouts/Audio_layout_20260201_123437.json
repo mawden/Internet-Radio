@@ -1,0 +1,66 @@
+{
+  "name": "Audio_Layout",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "width": 1,
+  "height": 1,
+  "backgroundColor": {
+    "r": 0.95,
+    "g": 0.95,
+    "b": 0.95,
+    "a": 1
+  },
+  "children": [
+    {
+      "name": "TLabel_+20dB",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": -13,
+      "y": 0,
+      "width": 28,
+      "height": 13,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "+20dB",
+      "font": "Arial 7",
+      "foreground": "gray"
+    },
+    {
+      "name": "TLabel_-20dB",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": -12,
+      "y": -12,
+      "width": 26,
+      "height": 13,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 4,
+      "characters": "-20dB",
+      "font": "Arial 7",
+      "foreground": "gray"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
-﻿[Desktop Entry]
+[Desktop Entry]
 Version=1.0
 Type=Application
-Name=Internet Radio Player
+Name=Symon's Internet Radio Player
 Comment=Stream and record internet radio stations
-Exec=python3 /home/jillybean/Apps/Internet Radio/radio_player_v1_3.py
+Exec=bash -c 'cd "/home/jillybean/Apps/Internet Radio/symons-radio" && python3 main.py'
 Icon=radio
 Terminal=false
 Categories=AudioVideo;Audio;Player;

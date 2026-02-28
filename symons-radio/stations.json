@@ -1,0 +1,475 @@
+{
+  "Radio Paradise - Rock Mix (192k)": {
+    "url": "http://stream.radioparadise.com/rock-192",
+    "genre": "Rock Mix",
+    "favorite": true,
+    "status": "online",
+    "volume": 50,
+    "custom": false,
+    "description": "Eclectic rock mix, listener supported",
+    "country": "US",
+    "bitrate": "192k",
+    "last_played": "2026-02-28T12:41:04.000819",
+    "play_count": 12
+  },
+  "Radio Paradise - Rock Mix (128k)": {
+    "url": "http://stream.radioparadise.com/rock-128",
+    "genre": "Rock Mix",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": false,
+    "description": "Eclectic rock mix, listener supported",
+    "country": "US",
+    "bitrate": "128k",
+    "last_played": "2026-02-07T13:52:49.766399",
+    "play_count": 6
+  },
+  "Nordic Lodge Copenhagen": {
+    "url": "http://radio.streemlion.com:1160/stream",
+    "genre": "Downtempo/Trip-Hop",
+    "favorite": true,
+    "status": "online",
+    "volume": 50,
+    "custom": false,
+    "description": "Downtempo and trip-hop",
+    "country": "DK",
+    "bitrate": "128k",
+    "last_played": "2026-02-07T13:49:38.618311",
+    "play_count": 81
+  },
+  "1.FM Classic Rock": {
+    "url": "http://stream.1fm.com/crock",
+    "genre": "Classic Rock",
+    "favorite": true,
+    "status": "offline",
+    "volume": 50,
+    "custom": false,
+    "description": "Classic rock from 1.FM",
+    "country": "US",
+    "bitrate": "128k",
+    "last_played": "2026-02-07T13:49:50.812474",
+    "play_count": 9
+  },
+  "Rock Antenne": {
+    "url": "http://mp3channels.webradio.rockantenne.de/rockantenne",
+    "genre": "rock",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true,
+    "country": "Germany",
+    "last_played": "2026-01-29T20:39:45.946025",
+    "play_count": 1
+  },
+  "ROCK ANTENNE Classic Perlen": {
+    "url": "http://mp3channels.webradio.rockantenne.de/classic-perlen",
+    "genre": "rock classics",
+    "favorite": true,
+    "status": "online",
+    "volume": 50,
+    "custom": true,
+    "country": "Germany",
+    "last_played": "2026-02-02T20:08:12.497239",
+    "play_count": 22
+  },
+  "Radio Paradise - Rock Mix": {
+    "url": "http://stream.radioparadise.com/rock-128",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-02T10:55:30.411064",
+    "play_count": 1
+  },
+  "Radio Paradise - Main Mix": {
+    "url": "http://stream.radioparadise.com/rp_128",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-07T13:50:15.055241",
+    "play_count": 3
+  },
+  "SomaFM Left Coast 70s": {
+    "url": "https://ice2.somafm.com/seventies-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Black Rock FM": {
+    "url": "https://ice2.somafm.com/brfm-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Indie Pop Rocks": {
+    "url": "https://ice2.somafm.com/indiepop-128-mp3",
+    "genre": "",
+    "favorite": true,
+    "status": "online",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-07T13:12:51.006582",
+    "play_count": 2
+  },
+  "SomaFM PopTron": {
+    "url": "https://ice2.somafm.com/poptron-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Underground 80s": {
+    "url": "https://ice2.somafm.com/u80s-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Covers": {
+    "url": "https://ice2.somafm.com/covers-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Metal Detector": {
+    "url": "https://ice2.somafm.com/metal-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "Classic Rock Florida": {
+    "url": "http://198.58.98.83:8258/stream",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "181.FM - Rock 181": {
+    "url": "http://listen.181fm.com/181-rock_128k.mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "181.FM - 80s Hairband": {
+    "url": "http://listen.181fm.com/181-hairband_128k.mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-07T15:20:54.254636",
+    "play_count": 2
+  },
+  "181.FM - Classic Hits": {
+    "url": "http://listen.181fm.com/181-greatoldies_128k.mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-07T22:08:11.891441",
+    "play_count": 3
+  },
+  "181.FM - 90s Alternative": {
+    "url": "http://listen.181fm.com/181-90salt_128k.mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "Rockantenne": {
+    "url": "http://mp3channels.webradio.rockantenne.de/rockantenne",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "Big R Radio - Classic Rock": {
+    "url": "http://bigrradio-edge1.cdnstream.com/5106_128",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Groove Salad": {
+    "url": "https://ice2.somafm.com/groovesalad-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Drone Zone": {
+    "url": "https://ice2.somafm.com/dronezone-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Deepspace One": {
+    "url": "https://ice2.somafm.com/deepspaceone-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Illinois Street Lounge": {
+    "url": "https://ice2.somafm.com/illstreet-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Beat Blender": {
+    "url": "https://ice2.somafm.com/beatblender-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Fluid": {
+    "url": "https://ice2.somafm.com/fluid-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "SomaFM Space Station Soma": {
+    "url": "https://ice2.somafm.com/spacestation-128-mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-07T13:12:05.601780",
+    "play_count": 1
+  },
+  "Chillout Lounge Radio": {
+    "url": "http://uk5.internet-radio.com:8041/stream",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "Ibiza Global Radio - Chillout": {
+    "url": "http://ibizaglobalradio.streaming-pro.com:8024/stream",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-07T13:10:53.796489",
+    "play_count": 1
+  },
+  "Lounge FM Chill Out": {
+    "url": "http://cast.loungefm.com.ua/chillout128",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-02T10:34:13.651583",
+    "play_count": 1
+  },
+  "Radio Schizoid - Chillout": {
+    "url": "http://schizoid.in:8000/chillout",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "Ambient Sleeping Pill": {
+    "url": "http://perseus.shoutca.st:8447/stream",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-02T10:31:54.628992",
+    "play_count": 3
+  },
+  "ChillSide Radio": {
+    "url": "http://hyades.shoutca.st:8043/stream",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "The Trip": {
+    "url": "http://thetrip.pls.llnwd.net/thetrip_mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "BBC World Service": {
+    "url": "http://stream.live.vc.bbcmedia.co.uk/bbc_world_service",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "LBC London": {
+    "url": "http://media-ice.musicradio.com/LBC973",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "Talk Radio UK": {
+    "url": "http://media-sov.musicradio.com/TalkRadioUK",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "Times Radio UK": {
+    "url": "http://timesradio.wireless.radio/stream",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "Sky News Radio": {
+    "url": "http://edge-bauerall-01-gos2.sharp-stream.com/skyradio.mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "NPR News Now": {
+    "url": "http://npr-ice.streamguys1.com/live.mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "WNYC New York (NPR)": {
+    "url": "http://fm939.wnyc.org/wnycfm",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "KQED San Francisco (NPR)": {
+    "url": "http://streams2.kqed.org/kqedradio",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "WBUR Boston (NPR)": {
+    "url": "http://wbur-sc.streamguys1.com/wbur128",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "WAMU Washington DC (NPR)": {
+    "url": "http://wamu-1.streamguys1.com/tiered/news128.mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "KUT Austin (NPR)": {
+    "url": "https://streams.kut.org/4426_128.mp3",
+    "genre": "",
+    "favorite": false,
+    "status": "online",
+    "volume": 50,
+    "custom": true
+  },
+  "CBC Radio One Toronto": {
+    "url": "http://cbcliveradio-lh.akamaihd.net/i/CBCR1_TOR@382869/master.m3u8",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "ABC NewsRadio Australia": {
+    "url": "http://live-radio01.mediahubaustralia.com/2NRW/mp3/",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true,
+    "last_played": "2026-02-07T13:50:02.968064",
+    "play_count": 1
+  },
+  "RTE Radio 1 Ireland": {
+    "url": "http://icecast1.rte.ie/rte1",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "France 24 English": {
+    "url": "http://f24hls-i.akamaihd.net/hls/live/221147/F24_EN_LO_HLS/master.m3u8",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "Deutsche Welle English": {
+    "url": "http://dw-i.akamaihd.net/hls/live/232852/dwradio/english/stream.m3u8",
+    "genre": "",
+    "favorite": false,
+    "status": "offline",
+    "volume": 50,
+    "custom": true
+  },
+  "Total instrumental": {
+    "url": "http://stream.laut.fm/total-instrumental",
+    "genre": "ambient",
+    "favorite": false,
+    "status": "",
+    "volume": 50,
+    "custom": true,
+    "country": "Germany",
+    "last_played": "2026-02-07T13:31:42.733349",
+    "play_count": 2
+  }
+}

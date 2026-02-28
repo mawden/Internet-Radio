@@ -1,0 +1,50 @@
+# ============================================================
+# Symon's Internet Radio Player — Full Setup (symons-radio)
+# ============================================================
+#
+# STEP 1 — Install git and system packages
+# ----------------------------------------
+#   sudo apt update
+#   sudo apt install git vlc ffmpeg python3-tk python3-pip python3-venv
+#
+# STEP 2 — Clone the repository
+# ------------------------------
+#   git clone https://github.com/mawden/Internet-Radio.git
+#   cd Internet-Radio/symons-radio
+#
+# STEP 3 — Create a virtual environment (required on Pi OS Bookworm+)
+# --------------------------------------------------------------------
+#   python3 -m venv venv
+#   source venv/bin/activate
+#
+# STEP 4 — Install Python packages
+# ---------------------------------
+#   pip install -r requirements.txt
+#
+# STEP 5 — Run the app
+# ---------------------
+#   python3 main.py
+#
+# To run without activating the venv each time:
+#   venv/bin/python3 main.py
+#
+# ============================================================
+
+# Core playback
+python-vlc
+
+# Audio metadata (Library tab, MP3 Edit tab)
+mutagen
+
+# Artwork fetching and display
+requests
+pillow
+
+# Plotting — Mood Map and Analyse tabs
+matplotlib
+plotly
+numpy
+scipy
+
+# Global hotkeys (minimised window volume control)
+keyboard

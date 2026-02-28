@@ -1,0 +1,149 @@
+{
+  "Arrow Classic Rock": {
+    "eq_enabled": true,
+    "eq_preset": "Custom",
+    "eq_values": [
+      -6.0,
+      -6.0,
+      0.0,
+      4.0,
+      7.0,
+      7.0,
+      6.0,
+      2.0,
+      0.0,
+      -4.0
+    ],
+    "volume": 18,
+    "stereo_width": 100,
+    "compressor_enabled": false,
+    "compressor_ratio": 4.0,
+    "late_night_mode": false
+  },
+  "Radio Paradise - Rock Mix (192k)": {
+    "eq_enabled": true,
+    "eq_preset": "Custom",
+    "eq_values": [
+      7.0588235294117645,
+      3.529411764705884,
+      -6.0,
+      -8.0,
+      -3.0,
+      4.0,
+      9.0,
+      8.235294117647058,
+      6.470588235294116,
+      2.9411764705882355
+    ],
+    "volume": 23,
+    "stereo_width": 100,
+    "compressor_enabled": false,
+    "compressor_ratio": 4.0,
+    "late_night_mode": false
+  },
+  "Radio Paradise - Rock Mix (128k)": {
+    "eq_enabled": true,
+    "eq_preset": "Custom",
+    "eq_values": [
+      8.0,
+      5.0,
+      -6.0,
+      -8.0,
+      -3.0,
+      4.0,
+      9.0,
+      5.2941176470588225,
+      5.2941176470588225,
+      1.764705882352942
+    ],
+    "volume": 35,
+    "stereo_width": 100,
+    "compressor_enabled": false,
+    "compressor_ratio": 4.0,
+    "late_night_mode": false
+  },
+  "Nordic Lodge Copenhagen": {
+    "eq_enabled": true,
+    "eq_preset": "Custom",
+    "eq_values": [
+      8.0,
+      5.0,
+      -6.0,
+      -8.0,
+      -3.0,
+      4.0,
+      9.0,
+      6.470588235294116,
+      2.352941176470587,
+      -1.1764705882352935
+    ],
+    "volume": 35,
+    "stereo_width": 100,
+    "compressor_enabled": false,
+    "compressor_ratio": 4.0,
+    "late_night_mode": false
+  },
+  "Antenne Bayern - Classic Rock Live (MP3)": {
+    "eq_enabled": true,
+    "eq_preset": "Custom",
+    "eq_values": [
+      8.0,
+      5.0,
+      -6.0,
+      -8.0,
+      -3.0,
+      4.0,
+      9.0,
+      8.235294117647058,
+      7.647058823529411,
+      7.0588235294117645
+    ],
+    "volume": 35,
+    "stereo_width": 100,
+    "compressor_enabled": false,
+    "compressor_ratio": 4.0,
+    "late_night_mode": false
+  },
+  "ROCK ANTENNE Classic Perlen": {
+    "eq_enabled": true,
+    "eq_preset": "Custom",
+    "eq_values": [
+      0.0,
+      0.0,
+      -6.0,
+      -8.0,
+      -3.0,
+      4.0,
+      9.0,
+      6.470588235294116,
+      5.882352941176469,
+      5.882352941176469
+    ],
+    "volume": 33,
+    "stereo_width": 100,
+    "compressor_enabled": false,
+    "compressor_ratio": 4.0,
+    "late_night_mode": false
+  },
+  "Ianos Radio": {
+    "eq_enabled": true,
+    "eq_preset": "Custom",
+    "eq_values": [
+      -3.529411764705884,
+      -4.117647058823529,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -3.529411764705884,
+      -1.7647058823529385,
+      -2.352941176470587
+    ],
+    "volume": 0,
+    "stereo_width": 100,
+    "compressor_enabled": false,
+    "compressor_ratio": 4.0,
+    "late_night_mode": false
+  }
+}

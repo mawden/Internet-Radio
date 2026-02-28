@@ -1,0 +1,68 @@
+Mood Map v2 - Voyager Integration Verification Steps
+=====================================================
+
+Pre-requisite:
+  pip install voyager
+
+1. Confirm import works:
+   python3 -c "from voyager import Index, Space; print('OK')"
+
+2. Start app, go to Mood Map tab
+   - Should show empty song list (no folder browse needed)
+   - Process button visible instead of Browse
+   - Auto Next checkbox visible
+
+3. Click Process
+   - Should scan data/Recordings/Split/ and data/Library/ directories
+   - Progress shown: "Analyzing X/Y: filename..."
+   - Song list populates with Track, Artist, BPM columns
+   - Status shows total songs mapped
+
+4. Select a preset (Energy Map), click Generate Map
+   - Polar plot appears with song dots
+   - Title shows axis labels (e.g., "Radius: BPM | Angle: Loudness")
+
+5. Click a dot on the map
+   - Song plays via VLC
+   - Pulse effect animates around the dot
+   - Progress ring shows playback position
+   - Dashed line drawn from playing song to its nearest neighbor
+
+6. Check Auto Next checkbox
+   - When current track ends, nearest neighbor auto-plays
+   - Vector line updates to show new nearest neighbor
+   - Cycle continues through library
+
+7. Uncheck Auto Next
+   - Playback stops after current track ends
+   - No auto-advance
+
+8. Test presets
+   - Switch between Energy/Texture/Club/Chill/Custom
+   - Click Generate Map - plot re-renders with different axis mapping
+   - Vector line redraws on new axes
+
+9. Close and reopen app
+   - Song list persists (loaded from song_metadata.json)
+   - No re-analysis needed
+   - Can immediately Generate Map from persisted data
+
+10. Add new recordings, click Process again
+    - Only new files are analyzed (incremental)
+    - Deleted files removed from index
+    - Status shows "Processed X new songs (Y total)"
+
+11. Verify persistence files exist:
+    - data/mood_map_6d.vt (Voyager binary index)
+    - data/song_metadata.json (metadata JSON)
+
+12. Test Stop button
+    - Stops playback, clears pulse effect and vector line
+    - Auto-next polling stops
+
+13. Test Volume slider
+    - Volume changes during playback
+
+14. Clean shutdown
+    - Close app - no terminal hang
+    - Check loop cancelled, animation stopped, figures closed

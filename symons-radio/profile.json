@@ -1,0 +1,17 @@
+{
+  "profile_name": "symons-radio",
+  "enabled_tabs": [
+    "Player",
+    "Library",
+    "Schedule",
+    "Stations",
+    "Station Discovery",
+    "Track Splitter",
+    "Analyse",
+    "Mood Map",
+    "MP3 Edit",
+    "Audio",
+    "Settings",
+    "Log"
+  ]
+}

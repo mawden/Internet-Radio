@@ -1,0 +1,10 @@
+{
+  "profile_name": "piradio",
+  "enabled_tabs": [
+    "Player",
+    "Library",
+    "Station Discovery",
+    "Settings",
+    "Log"
+  ]
+}

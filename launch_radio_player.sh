@@ -1,4 +1,4 @@
 #!/bin/bash
-# Radio Player Launcher
-cd "$(dirname "$0")"
-python3 radio_player.py &>/dev/null &
+# Symon's Internet Radio Player - Launcher
+cd "/home/jillybean/Apps/Internet Radio/symons-radio"
+python3 main.py &>/dev/null &

@@ -1,0 +1,236 @@
+{
+  "name": "Schedule_Layout",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "width": 1354,
+  "height": 637,
+  "backgroundColor": {
+    "r": 0.95,
+    "g": 0.95,
+    "b": 0.95,
+    "a": 1
+  },
+  "children": [
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 10,
+      "width": 1334,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0
+    },
+    {
+      "name": "TButton_Add_Schedule",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 12,
+      "y": 10,
+      "width": 107,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "characters": "Add Schedule"
+    },
+    {
+      "name": "TButton_Edit",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 123,
+      "y": 10,
+      "width": 107,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "characters": "Edit"
+    },
+    {
+      "name": "TButton_Delete",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 234,
+      "y": 10,
+      "width": 107,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "characters": "Delete"
+    },
+    {
+      "name": "TButton_Refresh",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 345,
+      "y": 10,
+      "width": 107,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "characters": "Refresh"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 48,
+      "width": 1334,
+      "height": 553,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0
+    },
+    {
+      "name": "Treeview_treeview",
+      "type": "RECTANGLE",
+      "widgetType": "Treeview",
+      "x": 10,
+      "y": 48,
+      "width": 1319,
+      "height": 553,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "columns": [
+        "time",
+        "duration",
+        "station",
+        "days",
+        "action",
+        "status"
+      ],
+      "columnHeadings": [
+        "Time",
+        "Duration",
+        "Station",
+        "Days",
+        "Action",
+        "Status"
+      ]
+    },
+    {
+      "name": "TScrollbar_scrollbar",
+      "type": "RECTANGLE",
+      "widgetType": "TScrollbar",
+      "x": 1329,
+      "y": 48,
+      "width": 15,
+      "height": 553,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.85,
+            "g": 0.85,
+            "b": 0.85,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TLabel_0_schedules",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 643,
+      "y": 611,
+      "width": 68,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0,
+      "characters": "0 schedules",
+      "font": "Arial 9"
+    }
+  ]
+}

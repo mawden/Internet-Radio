@@ -1,0 +1,2528 @@
+====================================================================================================
+WIDGET POSITIONS REPORT
+====================================================================================================
+
+Level  Class                X      Y      RootX   RootY   Width   Height  Manager                       
+----------------------------------------------------------------------------------------------------
+0      Tk                   764    235    764     235     600     500                                   
+1        Menu               0      0      0       0       1       1                                     
+2          Menu             0      0      0       0       1       1                                     
+2          Menu             0      0      0       0       1       1                                     
+2          Menu             0      0      0       0       1       1                                     
+1        TNotebook          5      5      769     240     590     490     pack(side=top)                
+2          TFrame           1      25     770     265     588     464                                   
+3            TFrame         10     10     780     275     568     444     pack(side=top)                
+4              TFrame       0      0      780     275     397     444     pack(side=left)               
+5                TLabelframe 0      0      780     275     397     103     pack(side=top)                
+6                  TLabel   17     35     797     310     96      19      grid(row=0, col=0)            
+6                  TCombobox 123    34     903     309     257     21      grid(row=0, col=1)            
+6                  TLabel   17     66     797     341     67      19      grid(row=1, col=0)            
+6                  TCombobox 123    65     903     340     257     21      grid(row=1, col=1)            
+5                TLabelframe 0      113    780     388     397     70      pack(side=top)                
+6                  TScale   17     35     797     423     303     17      pack(side=left)               
+6                  TLabel   330    34     1110    422     50      19      pack(side=left)               
+5                TLabelframe 0      193    780     468     397     79      pack(side=top)                
+6                  TFrame   39     34     819     502     319     28      pack(side=top)                
+7                    TButton 5      0      824     502     107     28      pack(side=left)               
+7                    TButton 122    0      941     502     107     28      pack(side=left)               
+7                    TButton 239    0      1058    502     75      28      pack(side=left)               
+5                TLabelframe 0      282    780     557     397     127     pack(side=top)                
+6                  TFrame   12     34     792     591     373     28      pack(side=top)                
+7                    TButton 5      0      797     591     123     28      pack(side=left)               
+7                    TButton 138    0      930     591     75      28      pack(side=left)               
+6                  TFrame   12     69     792     626     373     21      pack(side=top)                
+7                    TCheckbutton 5      0      797     626     122     21      pack(side=left)               
+7                    TEntry 134    0      926     626     36      21      pack(side=left)               
+7                    TLabel 172    1      964     627     27      19      pack(side=left)               
+6                  TFrame   12     94     792     651     373     19      pack(side=top)                
+7                    TLabel 5      0      797     651     90      19      pack(side=left)               
+7                    TLabel 366    0      1158    651     2       19      pack(side=right)              
+5                TLabelframe 0      419    780     694     397     25      pack(side=top)                
+6                  TFrame   0      0      780     694     1       1       pack(side=top)                
+7                    TLabel 0      0      780     694     1       1       pack(side=left)               
+7                    TLabel 0      0      780     694     1       1       pack(side=left)               
+6                  TFrame   0      0      780     694     1       1       pack(side=top)                
+7                    TLabel 0      0      780     694     1       1       pack(side=left)               
+7                    TLabel 0      0      780     694     1       1       pack(side=left)               
+6                  TFrame   0      0      780     694     1       1       pack(side=top)                
+7                    TLabel 0      0      780     694     1       1       pack(side=left)               
+7                    TLabel 0      0      780     694     1       1       pack(side=left)               
+4              TFrame       407    0      1187    275     161     444     pack(side=left)               
+5                TLabelframe 0      0      1187    275     161     444     pack(side=top)                
+6                  TFrame   12     39     1199    314     137     200     pack(side=top)                
+7                    Label  0      0      1199    314     137     200     pack(side=top)                
+6                  Text     22     249    1209    524     117     173     pack(side=top)                
+2          TFrame           0      0      769     240     1       1                                     
+3            TLabel         0      0      769     240     1       1       pack(side=top)                
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TLabel       0      0      769     240     1       1       pack(side=left)               
+4              TCombobox    0      0      769     240     1       1       pack(side=left)               
+4              TLabel       0      0      769     240     1       1       pack(side=left)               
+4              TCombobox    0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TLabel       0      0      769     240     1       1       pack(side=right)              
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TScrollbar   0      0      769     240     1       1       pack(side=right)              
+4              Treeview     0      0      769     240     1       1       pack(side=left)               
+3            TLabelframe    0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TButton    0      0      769     240     1       1       pack(side=left)               
+5                TButton    0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TScale     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TSpinbox   0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TSpinbox   0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+4              TLabel       0      0      769     240     1       1       pack(side=top)                
+3            TLabelframe    0      0      769     240     1       1       pack(side=top)                
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TLabel       0      0      769     240     1       1       pack(side=left)               
+2          TFrame           0      0      769     240     1       1                                     
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              Treeview     0      0      769     240     1       1       pack(side=left)               
+4              TScrollbar   0      0      769     240     1       1       pack(side=right)              
+3            TLabel         0      0      769     240     1       1       pack(side=top)                
+2          TFrame           0      0      769     240     1       1                                     
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TEntry     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TCombobox  0      0      769     240     1       1       pack(side=left)               
+5                TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=right)              
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TScrollbar 0      0      769     240     1       1       pack(side=right)              
+5                TScrollbar 0      0      769     240     1       1       pack(side=bottom)             
+5                Treeview   0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=right)              
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+2          TFrame           0      0      769     240     1       1                                     
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=left)               
+5                TLabelframe 0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=top)                
+6                  TEntry   0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=top)                
+6                  TCombobox 0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=top)                
+6                  TCombobox 0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=top)                
+6                  TCombobox 0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+5                TLabelframe 0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TScrollbar 0      0      769     240     1       1       pack(side=right)              
+6                  TScrollbar 0      0      769     240     1       1       pack(side=bottom)             
+6                  Treeview 0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TEntry   0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+2          TFrame           0      0      769     240     1       1                                     
+3            TLabel         0      0      769     240     1       1       pack(side=top)                
+3            TLabel         0      0      769     240     1       1       pack(side=top)                
+3            TLabelframe    0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TScrollbar 0      0      769     240     1       1       pack(side=right)              
+5                Listbox    0      0      769     240     1       1       pack(side=left)               
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TButton    0      0      769     240     1       1       pack(side=left)               
+5                TButton    0      0      769     240     1       1       pack(side=left)               
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TLabelframe  0      0      769     240     1       1       pack(side=left)               
+5                TCheckbutton 0      0      769     240     1       1       pack(side=top)                
+5                TCheckbutton 0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TSpinbox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+4              TLabelframe  0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TSpinbox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TSpinbox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TSpinbox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TSpinbox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=right)              
+3            TLabelframe    0      0      769     240     1       1       pack(side=top)                
+4              TProgressbar 0      0      769     240     1       1       pack(side=top)                
+4              TLabel       0      0      769     240     1       1       pack(side=top)                
+2          TFrame           0      0      769     240     1       1                                     
+3            TLabel         0      0      769     240     1       1       pack(side=top)                
+3            TLabelframe    0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TEntry     0      0      769     240     1       1       pack(side=left)               
+5                TButton    0      0      769     240     1       1       pack(side=left)               
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TButton    0      0      769     240     1       1       pack(side=left)               
+5                TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TProgressbar 0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+3            TLabelframe    0      0      769     240     1       1       pack(side=top)                
+4              TPanedwindow 0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1                                     
+6                  TLabel   0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       pack(side=top)                
+7                    TScrollbar 0      0      769     240     1       1       pack(side=right)              
+7                    Listbox 0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1                                     
+6                  TLabel   0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       pack(side=top)                
+7                    Frame  0      0      769     240     1       1       pack(side=top)                
+8                      Scrollbar 0      0      769     240     1       1       pack(side=right)              
+8                      Text 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       pack(side=bottom)             
+7                    TButton 0      0      769     240     1       1       pack(side=left)               
+7                    TButton 0      0      769     240     1       1       pack(side=left)               
+7                    TButton 0      0      769     240     1       1       pack(side=left)               
+2          TFrame           0      0      769     240     1       1                                     
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TLabelframe  0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TCombobox 0      0      769     240     1       1       pack(side=left)               
+5                TLabelframe 0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       grid(row=0, col=0)            
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=0)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=1)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=2)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=3)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=4)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=5)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=6)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=7)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=8)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TFrame   0      0      769     240     1       1       grid(row=1, col=9)            
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+7                    TScale 0      0      769     240     1       1       pack(side=top)                
+7                    TLabel 0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       grid(row=2, col=0)            
+5                TLabelframe 0      0      769     240     1       1       pack(side=top)                
+6                  Canvas   0      0      769     240     1       1       pack(side=top)                
+4              TLabelframe  0      0      769     240     1       1       pack(side=right)              
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TButton    0      0      769     240     1       1       pack(side=top)                
+5                TButton    0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TSeparator 0      0      769     240     1       1       pack(side=top)                
+5                TButton    0      0      769     240     1       1       pack(side=top)                
+3            TLabelframe    0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TScale     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+4              TFrame       0      0      769     240     1       1       pack(side=left)               
+5                TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TSpinbox   0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+4              TFrame       0      0      769     240     1       1       pack(side=left)               
+5                TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+3            TLabelframe    0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=top)                
+5                TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TSeparator 0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TScale     0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=left)               
+5                TButton    0      0      769     240     1       1       pack(side=left)               
+4              TLabel       0      0      769     240     1       1       pack(side=top)                
+2          TFrame           0      0      769     240     1       1                                     
+3            TLabel         0      0      769     240     1       1       pack(side=top)                
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TFrame       0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TEntry   0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TEntry   0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TCombobox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TCombobox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TEntry   0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+4              TFrame       0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TEntry   0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TSpinbox 0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TSpinbox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TEntry   0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TCheckbutton 0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+5                TLabel     0      0      769     240     1       1       pack(side=top)                
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+4              TButton      0      0      769     240     1       1       pack(side=left)               
+2          TFrame           0      0      769     240     1       1                                     
+3            TLabel         0      0      769     240     1       1       pack(side=top)                
+3            TLabel         0      0      769     240     1       1       pack(side=top)                
+3            TFrame         0      0      769     240     1       1       pack(side=top)                
+4              TLabelframe  0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TScrollbar 0      0      769     240     1       1       pack(side=right)              
+6                  Listbox  0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+6                  TButton  0      0      769     240     1       1       pack(side=top)                
+4              TLabelframe  0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TCombobox 0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TEntry   0      0      769     240     1       1       pack(side=left)               
+6                  TButton  0      0      769     240     1       1       pack(side=left)               
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  Frame    0      0      769     240     1       1       pack(side=top)                
+7                    Scrollbar 0      0      769     240     1       1       pack(side=right)              
+7                    Text   0      0      769     240     1       1       pack(side=top)                
+5                TFrame     0      0      769     240     1       1       pack(side=top)                
+6                  TLabel   0      0      769     240     1       1       pack(side=left)               
+6                  TLabel   0      0      769     240     1       1       pack(side=right)              
+
+====================================================================================================
+DETAILED WIDGET LIST
+====================================================================================================
+
+[Tk] .
+  Position: x=764, y=235 | Root: x=764, y=235
+  Size: 600x500
+
+  [Menu] .!menu
+    Position: x=0, y=0 | Root: x=0, y=0
+    Size: 1x1
+
+    [Menu] .!menu.!menu
+      Position: x=0, y=0 | Root: x=0, y=0
+      Size: 1x1
+
+    [Menu] .!menu.!menu2
+      Position: x=0, y=0 | Root: x=0, y=0
+      Size: 1x1
+
+    [Menu] .!menu.!menu3
+      Position: x=0, y=0 | Root: x=0, y=0
+      Size: 1x1
+
+  [TNotebook] .!notebook
+    Position: x=5, y=5 | Root: x=769, y=240
+    Size: 590x490
+    Manager: pack(side=top)
+
+    [TFrame] .!notebook.!frame
+      Position: x=1, y=25 | Root: x=770, y=265
+      Size: 588x464
+
+      [TFrame] .!notebook.!frame.!frame
+        Position: x=10, y=10 | Root: x=780, y=275
+        Size: 568x444
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame.!frame.!frame
+          Position: x=0, y=0 | Root: x=780, y=275
+          Size: 397x444
+          Manager: pack(side=left)
+
+          [TLabelframe] .!notebook.!frame.!frame.!frame.!labelframe
+            Position: x=0, y=0 | Root: x=780, y=275
+            Size: 397x103
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame.!frame.!frame.!labelframe.!label
+              Position: x=17, y=35 | Root: x=797, y=310
+              Size: 96x19
+              Manager: grid(row=0, col=0)
+
+            [TCombobox] .!notebook.!frame.!frame.!frame.!labelframe.!combobox
+              Position: x=123, y=34 | Root: x=903, y=309
+              Size: 257x21
+              Manager: grid(row=0, col=1)
+
+            [TLabel] .!notebook.!frame.!frame.!frame.!labelframe.!label2
+              Position: x=17, y=66 | Root: x=797, y=341
+              Size: 67x19
+              Manager: grid(row=1, col=0)
+
+            [TCombobox] .!notebook.!frame.!frame.!frame.!labelframe.!combobox2
+              Position: x=123, y=65 | Root: x=903, y=340
+              Size: 257x21
+              Manager: grid(row=1, col=1)
+
+          [TLabelframe] .!notebook.!frame.!frame.!frame.!labelframe2
+            Position: x=0, y=113 | Root: x=780, y=388
+            Size: 397x70
+            Manager: pack(side=top)
+
+            [TScale] .!notebook.!frame.!frame.!frame.!labelframe2.!scale
+              Position: x=17, y=35 | Root: x=797, y=423
+              Size: 303x17
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame.!frame.!frame.!labelframe2.!label
+              Position: x=330, y=34 | Root: x=1110, y=422
+              Size: 50x19
+              Manager: pack(side=left)
+
+          [TLabelframe] .!notebook.!frame.!frame.!frame.!labelframe3
+            Position: x=0, y=193 | Root: x=780, y=468
+            Size: 397x79
+            Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame.!frame.!frame.!labelframe3.!frame
+              Position: x=39, y=34 | Root: x=819, y=502
+              Size: 319x28
+              Manager: pack(side=top)
+
+              [TButton] .!notebook.!frame.!frame.!frame.!labelframe3.!frame.!button
+                Position: x=5, y=0 | Root: x=824, y=502
+                Size: 107x28
+                Manager: pack(side=left)
+
+              [TButton] .!notebook.!frame.!frame.!frame.!labelframe3.!frame.!button2
+                Position: x=122, y=0 | Root: x=941, y=502
+                Size: 107x28
+                Manager: pack(side=left)
+
+              [TButton] .!notebook.!frame.!frame.!frame.!labelframe3.!frame.!button3
+                Position: x=239, y=0 | Root: x=1058, y=502
+                Size: 75x28
+                Manager: pack(side=left)
+
+          [TLabelframe] .!notebook.!frame.!frame.!frame.!labelframe4
+            Position: x=0, y=282 | Root: x=780, y=557
+            Size: 397x127
+            Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame.!frame.!frame.!labelframe4.!frame
+              Position: x=12, y=34 | Root: x=792, y=591
+              Size: 373x28
+              Manager: pack(side=top)
+
+              [TButton] .!notebook.!frame.!frame.!frame.!labelframe4.!frame.!button
+                Position: x=5, y=0 | Root: x=797, y=591
+                Size: 123x28
+                Manager: pack(side=left)
+
+              [TButton] .!notebook.!frame.!frame.!frame.!labelframe4.!frame.!button2
+                Position: x=138, y=0 | Root: x=930, y=591
+                Size: 75x28
+                Manager: pack(side=left)
+
+            [TFrame] .!notebook.!frame.!frame.!frame.!labelframe4.!frame2
+              Position: x=12, y=69 | Root: x=792, y=626
+              Size: 373x21
+              Manager: pack(side=top)
+
+              [TCheckbutton] .!notebook.!frame.!frame.!frame.!labelframe4.!frame2.!checkbutton
+                Position: x=5, y=0 | Root: x=797, y=626
+                Size: 122x21
+                Manager: pack(side=left)
+
+              [TEntry] .!notebook.!frame.!frame.!frame.!labelframe4.!frame2.!entry
+                Position: x=134, y=0 | Root: x=926, y=626
+                Size: 36x21
+                Manager: pack(side=left)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe4.!frame2.!label
+                Position: x=172, y=1 | Root: x=964, y=627
+                Size: 27x19
+                Manager: pack(side=left)
+
+            [TFrame] .!notebook.!frame.!frame.!frame.!labelframe4.!frame3
+              Position: x=12, y=94 | Root: x=792, y=651
+              Size: 373x19
+              Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe4.!frame3.!label
+                Position: x=5, y=0 | Root: x=797, y=651
+                Size: 90x19
+                Manager: pack(side=left)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe4.!frame3.!label2
+                Position: x=366, y=0 | Root: x=1158, y=651
+                Size: 2x19
+                Manager: pack(side=right)
+
+          [TLabelframe] .!notebook.!frame.!frame.!frame.!labelframe5
+            Position: x=0, y=419 | Root: x=780, y=694
+            Size: 397x25
+            Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame.!frame.!frame.!labelframe5.!frame
+              Position: x=0, y=0 | Root: x=780, y=694
+              Size: 1x1
+              Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe5.!frame.!label
+                Position: x=0, y=0 | Root: x=780, y=694
+                Size: 1x1
+                Manager: pack(side=left)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe5.!frame.!label2
+                Position: x=0, y=0 | Root: x=780, y=694
+                Size: 1x1
+                Manager: pack(side=left)
+
+            [TFrame] .!notebook.!frame.!frame.!frame.!labelframe5.!frame2
+              Position: x=0, y=0 | Root: x=780, y=694
+              Size: 1x1
+              Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe5.!frame2.!label
+                Position: x=0, y=0 | Root: x=780, y=694
+                Size: 1x1
+                Manager: pack(side=left)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe5.!frame2.!label2
+                Position: x=0, y=0 | Root: x=780, y=694
+                Size: 1x1
+                Manager: pack(side=left)
+
+            [TFrame] .!notebook.!frame.!frame.!frame.!labelframe5.!frame3
+              Position: x=0, y=0 | Root: x=780, y=694
+              Size: 1x1
+              Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe5.!frame3.!label
+                Position: x=0, y=0 | Root: x=780, y=694
+                Size: 1x1
+                Manager: pack(side=left)
+
+              [TLabel] .!notebook.!frame.!frame.!frame.!labelframe5.!frame3.!label2
+                Position: x=0, y=0 | Root: x=780, y=694
+                Size: 1x1
+                Manager: pack(side=left)
+
+        [TFrame] .!notebook.!frame.!frame.!frame2
+          Position: x=407, y=0 | Root: x=1187, y=275
+          Size: 161x444
+          Manager: pack(side=left)
+
+          [TLabelframe] .!notebook.!frame.!frame.!frame2.!labelframe
+            Position: x=0, y=0 | Root: x=1187, y=275
+            Size: 161x444
+            Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame.!frame.!frame2.!labelframe.!frame
+              Position: x=12, y=39 | Root: x=1199, y=314
+              Size: 137x200
+              Manager: pack(side=top)
+
+              [Label] .!notebook.!frame.!frame.!frame2.!labelframe.!frame.!label
+                Position: x=0, y=0 | Root: x=1199, y=314
+                Size: 137x200
+                Manager: pack(side=top)
+
+            [Text] .!notebook.!frame.!frame.!frame2.!labelframe.!text
+              Position: x=22, y=249 | Root: x=1209, y=524
+              Size: 117x173
+              Manager: pack(side=top)
+
+    [TFrame] .!notebook.!frame2
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TLabel] .!notebook.!frame2.!label
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+      [TFrame] .!notebook.!frame2.!frame
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TLabel] .!notebook.!frame2.!frame.!label
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TCombobox] .!notebook.!frame2.!frame.!combobox
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TLabel] .!notebook.!frame2.!frame.!label2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TCombobox] .!notebook.!frame2.!frame.!combobox2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame2.!frame.!button
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame2.!frame.!button2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TLabel] .!notebook.!frame2.!frame.!label3
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=right)
+
+      [TFrame] .!notebook.!frame2.!frame2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TScrollbar] .!notebook.!frame2.!frame2.!scrollbar
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=right)
+
+        [Treeview] .!notebook.!frame2.!frame2.!treeview
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+      [TLabelframe] .!notebook.!frame2.!labelframe
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame2.!labelframe.!frame
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TButton] .!notebook.!frame2.!labelframe.!frame.!button
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TButton] .!notebook.!frame2.!labelframe.!frame.!button2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TScale] .!notebook.!frame2.!labelframe.!frame.!scale
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label4
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TSpinbox] .!notebook.!frame2.!labelframe.!frame.!spinbox
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label5
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label6
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label7
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TSpinbox] .!notebook.!frame2.!labelframe.!frame.!spinbox2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label8
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame2.!labelframe.!frame.!label9
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+        [TLabel] .!notebook.!frame2.!labelframe.!label
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+      [TLabelframe] .!notebook.!frame2.!labelframe2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TButton] .!notebook.!frame2.!labelframe2.!button
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame2.!labelframe2.!button2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame2.!labelframe2.!button3
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame2.!labelframe2.!button4
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame2.!labelframe2.!button5
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame2.!labelframe2.!button6
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TLabel] .!notebook.!frame2.!labelframe2.!label
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+    [TFrame] .!notebook.!frame3
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TFrame] .!notebook.!frame3.!frame
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TButton] .!notebook.!frame3.!frame.!button
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame3.!frame.!button2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame3.!frame.!button3
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame3.!frame.!button4
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+      [TFrame] .!notebook.!frame3.!frame2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [Treeview] .!notebook.!frame3.!frame2.!treeview
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TScrollbar] .!notebook.!frame3.!frame2.!scrollbar
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=right)
+
+      [TLabel] .!notebook.!frame3.!label
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+    [TFrame] .!notebook.!frame4
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TFrame] .!notebook.!frame4.!frame
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame4.!frame.!frame
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame4.!frame.!frame.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TEntry] .!notebook.!frame4.!frame.!frame.!entry
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame4.!frame.!frame.!label2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TCombobox] .!notebook.!frame4.!frame.!frame.!combobox
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TCheckbutton] .!notebook.!frame4.!frame.!frame.!checkbutton
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame4.!frame.!frame.!label3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=right)
+
+        [TFrame] .!notebook.!frame4.!frame.!frame2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TScrollbar] .!notebook.!frame4.!frame.!frame2.!scrollbar
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=right)
+
+          [TScrollbar] .!notebook.!frame4.!frame.!frame2.!scrollbar2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=bottom)
+
+          [Treeview] .!notebook.!frame4.!frame.!frame2.!treeview
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame4.!frame.!frame3
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame4.!frame.!frame3.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame.!button2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame.!button3
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame.!button4
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame.!button5
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame.!button6
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame4.!frame.!frame3.!frame2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=right)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame2.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame2.!button2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame4.!frame.!frame3.!frame2.!button3
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+    [TFrame] .!notebook.!frame5
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TFrame] .!notebook.!frame5.!frame
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame5.!frame.!frame
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TLabelframe] .!notebook.!frame5.!frame.!frame.!labelframe
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame5.!frame.!frame.!labelframe.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TEntry] .!notebook.!frame5.!frame.!frame.!labelframe.!entry
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame5.!frame.!frame.!labelframe.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TCombobox] .!notebook.!frame5.!frame.!frame.!labelframe.!combobox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame5.!frame.!frame.!labelframe.!label3
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TCombobox] .!notebook.!frame5.!frame.!frame.!labelframe.!combobox2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame5.!frame.!frame.!labelframe.!label4
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TCombobox] .!notebook.!frame5.!frame.!frame.!labelframe.!combobox3
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+          [TLabelframe] .!notebook.!frame5.!frame.!frame.!labelframe2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe2.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe2.!button2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe2.!button3
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe2.!button4
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe2.!button5
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe2.!button6
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe2.!button7
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame.!labelframe2.!button8
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame5.!frame.!frame2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame5.!frame.!frame2.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame5.!frame.!frame2.!frame.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame5.!frame.!frame2.!frame2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TScrollbar] .!notebook.!frame5.!frame.!frame2.!frame2.!scrollbar
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=right)
+
+            [TScrollbar] .!notebook.!frame5.!frame.!frame2.!frame2.!scrollbar2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=bottom)
+
+            [Treeview] .!notebook.!frame5.!frame.!frame2.!frame2.!treeview
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame5.!frame.!frame2.!frame3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame5.!frame.!frame2.!frame3.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame5.!frame.!frame2.!frame3.!button2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame5.!frame.!frame2.!frame3.!button3
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame5.!frame.!frame2.!frame3.!button4
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame5.!frame.!frame2.!frame3.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TEntry] .!notebook.!frame5.!frame.!frame2.!frame3.!entry
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame5.!frame.!frame2.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+    [TFrame] .!notebook.!frame6
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TLabel] .!notebook.!frame6.!label
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+      [TLabel] .!notebook.!frame6.!label2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+      [TLabelframe] .!notebook.!frame6.!labelframe
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame6.!labelframe.!frame
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TScrollbar] .!notebook.!frame6.!labelframe.!frame.!scrollbar
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=right)
+
+          [Listbox] .!notebook.!frame6.!labelframe.!frame.!listbox
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+        [TFrame] .!notebook.!frame6.!labelframe.!frame2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TButton] .!notebook.!frame6.!labelframe.!frame2.!button
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TButton] .!notebook.!frame6.!labelframe.!frame2.!button2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+      [TFrame] .!notebook.!frame6.!frame
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TLabelframe] .!notebook.!frame6.!frame.!labelframe
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TCheckbutton] .!notebook.!frame6.!frame.!labelframe.!checkbutton
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TCheckbutton] .!notebook.!frame6.!frame.!labelframe.!checkbutton2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame6.!frame.!labelframe.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe.!frame.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TSpinbox] .!notebook.!frame6.!frame.!labelframe.!frame.!spinbox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe.!frame.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame6.!frame.!labelframe.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+        [TLabelframe] .!notebook.!frame6.!frame.!labelframe2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame6.!frame.!labelframe2.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TSpinbox] .!notebook.!frame6.!frame.!labelframe2.!frame.!spinbox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame6.!frame.!labelframe2.!frame2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame2.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TSpinbox] .!notebook.!frame6.!frame.!labelframe2.!frame2.!spinbox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame2.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame6.!frame.!labelframe2.!frame3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame3.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TSpinbox] .!notebook.!frame6.!frame.!labelframe2.!frame3.!spinbox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame3.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame6.!frame.!labelframe2.!frame4
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame4.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TSpinbox] .!notebook.!frame6.!frame.!labelframe2.!frame4.!spinbox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame4.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame6.!frame.!labelframe2.!frame5
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame6.!frame.!labelframe2.!frame5.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame6.!frame.!labelframe2.!frame5.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=right)
+
+      [TLabelframe] .!notebook.!frame6.!labelframe2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TProgressbar] .!notebook.!frame6.!labelframe2.!progressbar
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+        [TLabel] .!notebook.!frame6.!labelframe2.!label
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+    [TFrame] .!notebook.!frame7
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TLabel] .!notebook.!frame7.!label
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+      [TLabelframe] .!notebook.!frame7.!labelframe
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame7.!labelframe.!frame
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame7.!labelframe.!frame.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TEntry] .!notebook.!frame7.!labelframe.!frame.!entry
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TButton] .!notebook.!frame7.!labelframe.!frame.!button
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+        [TFrame] .!notebook.!frame7.!labelframe.!frame2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TButton] .!notebook.!frame7.!labelframe.!frame2.!button
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TCheckbutton] .!notebook.!frame7.!labelframe.!frame2.!checkbutton
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+        [TFrame] .!notebook.!frame7.!labelframe.!frame3
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TProgressbar] .!notebook.!frame7.!labelframe.!frame3.!progressbar
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame7.!labelframe.!frame3.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+      [TLabelframe] .!notebook.!frame7.!labelframe2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TPanedwindow] .!notebook.!frame7.!labelframe2.!panedwindow
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame7.!labelframe2.!panedwindow.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+
+            [TLabel] .!notebook.!frame7.!labelframe2.!panedwindow.!frame.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame7.!labelframe2.!panedwindow.!frame.!frame
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+              [TScrollbar] .!notebook.!frame7.!labelframe2.!panedwindow.!frame.!frame.!scrollbar
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=right)
+
+              [Listbox] .!notebook.!frame7.!labelframe2.!panedwindow.!frame.!frame.!listbox
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+
+            [TLabel] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!frame
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+              [Frame] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!frame.!frame
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+                [Scrollbar] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!frame.!frame.!scrollbar
+                  Position: x=0, y=0 | Root: x=769, y=240
+                  Size: 1x1
+                  Manager: pack(side=right)
+
+                [Text] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!frame.!frame
+                  Position: x=0, y=0 | Root: x=769, y=240
+                  Size: 1x1
+                  Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!frame2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=bottom)
+
+              [TButton] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!frame2.!button
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=left)
+
+              [TButton] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!frame2.!button2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=left)
+
+              [TButton] .!notebook.!frame7.!labelframe2.!panedwindow.!frame2.!frame2.!button3
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=left)
+
+    [TFrame] .!notebook.!frame8
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TFrame] .!notebook.!frame8.!frame
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TLabelframe] .!notebook.!frame8.!frame.!labelframe
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame8.!frame.!labelframe.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TCheckbutton] .!notebook.!frame8.!frame.!labelframe.!frame.!checkbutton
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame8.!frame.!labelframe.!frame.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TCombobox] .!notebook.!frame8.!frame.!labelframe.!frame.!combobox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabelframe] .!notebook.!frame8.!frame.!labelframe.!labelframe
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=0, col=0)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=0)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=1)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame2.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame2.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame2.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame3
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=2)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame3.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame3.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame3.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame4
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=3)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame4.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame4.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame4.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame5
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=4)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame5.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame5.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame5.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame6
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=5)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame6.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame6.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame6.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame7
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=6)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame7.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame7.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame7.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame8
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=7)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame8.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame8.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame8.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame9
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=8)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame9.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame9.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame9.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TFrame] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame10
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=1, col=9)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame10.!label
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TScale] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame10.!scale
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+              [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!frame10.!label2
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame8.!frame.!labelframe.!labelframe.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: grid(row=2, col=0)
+
+          [TLabelframe] .!notebook.!frame8.!frame.!labelframe.!labelframe2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [Canvas] .!notebook.!frame8.!frame.!labelframe.!labelframe2.!canvas
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+        [TLabelframe] .!notebook.!frame8.!frame.!labelframe2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=right)
+
+          [TLabel] .!notebook.!frame8.!frame.!labelframe2.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TButton] .!notebook.!frame8.!frame.!labelframe2.!button
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TButton] .!notebook.!frame8.!frame.!labelframe2.!button2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame8.!frame.!labelframe2.!label2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TSeparator] .!notebook.!frame8.!frame.!labelframe2.!separator
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TButton] .!notebook.!frame8.!frame.!labelframe2.!button3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+      [TLabelframe] .!notebook.!frame8.!labelframe
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame8.!labelframe.!frame
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame8.!labelframe.!frame.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TScale] .!notebook.!frame8.!labelframe.!frame.!scale
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame8.!labelframe.!frame.!label2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+        [TFrame] .!notebook.!frame8.!labelframe.!frame2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TCheckbutton] .!notebook.!frame8.!labelframe.!frame2.!checkbutton
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame8.!labelframe.!frame2.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TSpinbox] .!notebook.!frame8.!labelframe.!frame2.!spinbox
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame8.!labelframe.!frame2.!label2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+        [TFrame] .!notebook.!frame8.!labelframe.!frame3
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TCheckbutton] .!notebook.!frame8.!labelframe.!frame3.!checkbutton
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+      [TLabelframe] .!notebook.!frame8.!labelframe2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame8.!labelframe2.!frame
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+          [TCheckbutton] .!notebook.!frame8.!labelframe2.!frame.!checkbutton
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TSeparator] .!notebook.!frame8.!labelframe2.!frame.!separator
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame8.!labelframe2.!frame.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame8.!labelframe2.!frame.!label2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TScale] .!notebook.!frame8.!labelframe2.!frame.!scale
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame8.!labelframe2.!frame.!label3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+          [TButton] .!notebook.!frame8.!labelframe2.!frame.!button
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=left)
+
+        [TLabel] .!notebook.!frame8.!labelframe2.!label
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=top)
+
+    [TFrame] .!notebook.!frame9
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TLabel] .!notebook.!frame9.!label
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+      [TFrame] .!notebook.!frame9.!frame
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TFrame] .!notebook.!frame9.!frame.!frame
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TCheckbutton] .!notebook.!frame9.!frame.!frame.!frame.!checkbutton
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame.!frame2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame2.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TEntry] .!notebook.!frame9.!frame.!frame.!frame2.!entry
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame2.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame.!frame3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame3.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TEntry] .!notebook.!frame9.!frame.!frame.!frame3.!entry
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame3.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label4
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label5
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label6
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame.!frame4
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame4.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TCombobox] .!notebook.!frame9.!frame.!frame.!frame4.!combobox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame4.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame.!frame5
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TCheckbutton] .!notebook.!frame9.!frame.!frame.!frame5.!checkbutton
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame.!frame6
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame9.!frame.!frame.!frame6.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame9.!frame.!frame.!frame6.!button2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label7
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label8
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame.!label9
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame.!frame7
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame7.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TCombobox] .!notebook.!frame9.!frame.!frame.!frame7.!combobox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame7.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame.!frame8
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame.!frame8.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TEntry] .!notebook.!frame9.!frame.!frame.!frame8.!entry
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame9.!frame.!frame.!frame8.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+        [TFrame] .!notebook.!frame9.!frame.!frame2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame2.!label
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TCheckbutton] .!notebook.!frame9.!frame.!frame2.!frame.!checkbutton
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame2.!frame2.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TEntry] .!notebook.!frame9.!frame.!frame2.!frame2.!entry
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame2.!frame2.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame2.!frame3.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame9.!frame.!frame2.!frame3.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame2.!label2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame2.!label3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame2.!label4
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame4
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TCheckbutton] .!notebook.!frame9.!frame.!frame2.!frame4.!checkbutton
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame5
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame2.!frame5.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TSpinbox] .!notebook.!frame9.!frame.!frame2.!frame5.!spinbox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame6
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame2.!frame6.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TSpinbox] .!notebook.!frame9.!frame.!frame2.!frame6.!spinbox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame2.!frame6.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame2.!label5
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame2.!label6
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame2.!label7
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame7
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TCheckbutton] .!notebook.!frame9.!frame.!frame2.!frame7.!checkbutton
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame8
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame9.!frame.!frame2.!frame8.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TEntry] .!notebook.!frame9.!frame.!frame2.!frame8.!entry
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame9.!frame.!frame2.!frame8.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame9
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TCheckbutton] .!notebook.!frame9.!frame.!frame2.!frame9.!checkbutton
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame10
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TCheckbutton] .!notebook.!frame9.!frame.!frame2.!frame10.!checkbutton
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame9.!frame.!frame2.!frame11
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame9.!frame.!frame2.!frame11.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame9.!frame.!frame2.!frame11.!button2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TLabel] .!notebook.!frame9.!frame.!frame2.!label8
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+      [TFrame] .!notebook.!frame9.!frame2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TButton] .!notebook.!frame9.!frame2.!button
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+        [TButton] .!notebook.!frame9.!frame2.!button2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+    [TFrame] .!notebook.!frame10
+      Position: x=0, y=0 | Root: x=769, y=240
+      Size: 1x1
+
+      [TLabel] .!notebook.!frame10.!label
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+      [TLabel] .!notebook.!frame10.!label2
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+      [TFrame] .!notebook.!frame10.!frame
+        Position: x=0, y=0 | Root: x=769, y=240
+        Size: 1x1
+        Manager: pack(side=top)
+
+        [TLabelframe] .!notebook.!frame10.!frame.!labelframe
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame10.!frame.!labelframe.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TScrollbar] .!notebook.!frame10.!frame.!labelframe.!frame.!scrollbar
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=right)
+
+            [Listbox] .!notebook.!frame10.!frame.!labelframe.!frame.!listbox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame10.!frame.!labelframe.!frame2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame10.!frame.!labelframe.!frame2.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame10.!frame.!labelframe.!frame2.!button2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+            [TButton] .!notebook.!frame10.!frame.!labelframe.!frame2.!button3
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+        [TLabelframe] .!notebook.!frame10.!frame.!labelframe2
+          Position: x=0, y=0 | Root: x=769, y=240
+          Size: 1x1
+          Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame10.!frame.!labelframe2.!frame
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame10.!frame.!labelframe2.!frame.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame10.!frame.!labelframe2.!frame2
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame10.!frame.!labelframe2.!frame2.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TCombobox] .!notebook.!frame10.!frame.!labelframe2.!frame2.!combobox
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame10.!frame.!labelframe2.!frame2.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TEntry] .!notebook.!frame10.!frame.!labelframe2.!frame2.!entry
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TButton] .!notebook.!frame10.!frame.!labelframe2.!frame2.!button
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+          [TFrame] .!notebook.!frame10.!frame.!labelframe2.!frame3
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [Frame] .!notebook.!frame10.!frame.!labelframe2.!frame3.!frame
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=top)
+
+              [Scrollbar] .!notebook.!frame10.!frame.!labelframe2.!frame3.!frame.!scrollbar
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=right)
+
+              [Text] .!notebook.!frame10.!frame.!labelframe2.!frame3.!frame
+                Position: x=0, y=0 | Root: x=769, y=240
+                Size: 1x1
+                Manager: pack(side=top)
+
+          [TFrame] .!notebook.!frame10.!frame.!labelframe2.!frame4
+            Position: x=0, y=0 | Root: x=769, y=240
+            Size: 1x1
+            Manager: pack(side=top)
+
+            [TLabel] .!notebook.!frame10.!frame.!labelframe2.!frame4.!label
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=left)
+
+            [TLabel] .!notebook.!frame10.!frame.!labelframe2.!frame4.!label2
+              Position: x=0, y=0 | Root: x=769, y=240
+              Size: 1x1
+              Manager: pack(side=right)
+
+
+Total widgets: 422

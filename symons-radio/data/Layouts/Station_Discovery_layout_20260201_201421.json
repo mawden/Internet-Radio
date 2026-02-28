@@ -1,0 +1,935 @@
+{
+  "name": "Station_Discovery_Layout",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "width": 1354,
+  "height": 637,
+  "backgroundColor": {
+    "r": 0.95,
+    "g": 0.95,
+    "b": 0.95,
+    "a": 1
+  },
+  "children": [
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 10,
+      "width": 1334,
+      "height": 617,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 10,
+      "width": 180,
+      "height": 617,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TLabelframe_Search",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 10,
+      "width": 180,
+      "height": 258,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "sectionTitle": "Search",
+      "characters": "Search"
+    },
+    {
+      "name": "TLabel_Name:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 20,
+      "y": 37,
+      "width": 38,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Name:",
+      "font": "Arial 9"
+    },
+    {
+      "name": "TEntry_PY_VAR9",
+      "type": "RECTANGLE",
+      "widgetType": "TEntry",
+      "x": 20,
+      "y": 55,
+      "width": 160,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_Country:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 20,
+      "y": 84,
+      "width": 48,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Country:",
+      "font": "Arial 9"
+    },
+    {
+      "name": "TCombobox_PY_VAR10",
+      "type": "RECTANGLE",
+      "widgetType": "TCombobox",
+      "x": 20,
+      "y": 102,
+      "width": 160,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "All Countries",
+      "characters": "All Countries",
+      "options": [
+        "All Countries",
+        "United Kingdom",
+        "United States",
+        "Germany",
+        "France",
+        "Spain",
+        "Italy",
+        "Netherlands",
+        "Canada",
+        "Australia",
+        "Ireland",
+        "Sweden",
+        "Norway",
+        "Denmark",
+        "Finland",
+        "Belgium",
+        "Switzerland",
+        "Austria",
+        "Poland",
+        "Brazil",
+        "Mexico",
+        "Japan",
+        "South Korea"
+      ],
+      "font": "TkTextFont",
+      "state": "readonly"
+    },
+    {
+      "name": "TLabel_Genre:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 20,
+      "y": 131,
+      "width": 39,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Genre:",
+      "font": "Arial 9"
+    },
+    {
+      "name": "TCombobox_PY_VAR11",
+      "type": "RECTANGLE",
+      "widgetType": "TCombobox",
+      "x": 20,
+      "y": 149,
+      "width": 160,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "All Genres",
+      "characters": "All Genres",
+      "options": [
+        "All Genres",
+        "Rock",
+        "Pop",
+        "Classical",
+        "Jazz",
+        "Electronic",
+        "Dance",
+        "Hip Hop",
+        "Country",
+        "Blues",
+        "Metal",
+        "Alternative",
+        "Indie",
+        "Folk",
+        "R&B",
+        "Reggae",
+        "Soul",
+        "Punk",
+        "Ambient",
+        "Chillout",
+        "Lounge",
+        "New Age",
+        "World",
+        "Latin",
+        "80s",
+        "90s",
+        "News",
+        "Talk",
+        "Sports"
+      ],
+      "font": "TkTextFont",
+      "state": "readonly"
+    },
+    {
+      "name": "TLabel_Bitrate:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 20,
+      "y": 178,
+      "width": 40,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Bitrate:",
+      "font": "Arial 9"
+    },
+    {
+      "name": "TCombobox_PY_VAR12",
+      "type": "RECTANGLE",
+      "widgetType": "TCombobox",
+      "x": 20,
+      "y": 196,
+      "width": 160,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "Any",
+      "characters": "Any",
+      "options": [
+        "Any",
+        "64 kbps",
+        "96 kbps",
+        "128 kbps",
+        "192 kbps",
+        "256 kbps",
+        "320 kbps"
+      ],
+      "font": "TkTextFont",
+      "state": "readonly"
+    },
+    {
+      "name": "TButton_Search",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 230,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Search"
+    },
+    {
+      "name": "TLabelframe_Quick_Browse",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 278,
+      "width": 180,
+      "height": 293,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "sectionTitle": "Quick Browse",
+      "characters": "Quick Browse"
+    },
+    {
+      "name": "TButton_Rock",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 307,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Rock"
+    },
+    {
+      "name": "TButton_Pop",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 339,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Pop"
+    },
+    {
+      "name": "TButton_Classical",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 371,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Classical"
+    },
+    {
+      "name": "TButton_Jazz",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 403,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Jazz"
+    },
+    {
+      "name": "TButton_Electronic",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 435,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Electronic"
+    },
+    {
+      "name": "TButton_Ambient",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 467,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Ambient"
+    },
+    {
+      "name": "TButton_Chillout",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 499,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Chillout"
+    },
+    {
+      "name": "TButton_News",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 20,
+      "y": 531,
+      "width": 160,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "News"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 200,
+      "y": 10,
+      "width": 1144,
+      "height": 617,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 200,
+      "y": 10,
+      "width": 1144,
+      "height": 18,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Search_for_stations_",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 200,
+      "y": 10,
+      "width": 174,
+      "height": 18,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Search for stations to begin",
+      "font": "Arial 10 bold"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 200,
+      "y": 33,
+      "width": 1144,
+      "height": 535,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TScrollbar_scrollbar",
+      "type": "RECTANGLE",
+      "widgetType": "TScrollbar",
+      "x": 1329,
+      "y": 33,
+      "width": 15,
+      "height": 535,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.85,
+            "g": 0.85,
+            "b": 0.85,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "TScrollbar_scrollbar2",
+      "type": "RECTANGLE",
+      "widgetType": "TScrollbar",
+      "x": 200,
+      "y": 553,
+      "width": 1129,
+      "height": 15,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.85,
+            "g": 0.85,
+            "b": 0.85,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3
+    },
+    {
+      "name": "Treeview_treeview",
+      "type": "RECTANGLE",
+      "widgetType": "Treeview",
+      "x": 200,
+      "y": 33,
+      "width": 1129,
+      "height": 520,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "columns": [
+        "name",
+        "country",
+        "genre",
+        "bitrate",
+        "codec"
+      ],
+      "columnHeadings": [
+        "Station Name",
+        "Country",
+        "Genre",
+        "Bitrate",
+        "Codec"
+      ]
+    },
+    {
+      "name": "TFrame_frame3",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 200,
+      "y": 578,
+      "width": 1144,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TButton_Preview",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 203,
+      "y": 578,
+      "width": 91,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Preview"
+    },
+    {
+      "name": "TButton_Stop",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 300,
+      "y": 578,
+      "width": 75,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Stop"
+    },
+    {
+      "name": "TButton_Add_to_Stations",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 381,
+      "y": 578,
+      "width": 107,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Add to Stations"
+    },
+    {
+      "name": "TButton_Clear",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 494,
+      "y": 578,
+      "width": 75,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Clear"
+    },
+    {
+      "name": "TLabel_Limit:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 592,
+      "y": 582,
+      "width": 39,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Limit:"
+    },
+    {
+      "name": "TEntry_PY_VAR13",
+      "type": "RECTANGLE",
+      "widgetType": "TEntry",
+      "x": 641,
+      "y": 581,
+      "width": 52,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "100",
+      "characters": "100",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_Ready_to_search",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 200,
+      "y": 611,
+      "width": 91,
+      "height": 16,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Ready to search",
+      "font": "Arial 9",
+      "foreground": "gray"
+    }
+  ]
+}

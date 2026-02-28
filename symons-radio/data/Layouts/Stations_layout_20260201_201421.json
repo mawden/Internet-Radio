@@ -1,0 +1,680 @@
+{
+  "name": "Stations_Layout",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "width": 1354,
+  "height": 637,
+  "backgroundColor": {
+    "r": 0.95,
+    "g": 0.95,
+    "b": 0.95,
+    "a": 1
+  },
+  "children": [
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 10,
+      "width": 1334,
+      "height": 617,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 10,
+      "width": 1334,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TLabel_Search:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 10,
+      "y": 11,
+      "width": 50,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Search:"
+    },
+    {
+      "name": "TEntry_PY_VAR6",
+      "type": "RECTANGLE",
+      "widgetType": "TEntry",
+      "x": 65,
+      "y": 10,
+      "width": 204,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_Genre:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 284,
+      "y": 11,
+      "width": 45,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Genre:"
+    },
+    {
+      "name": "TCombobox_PY_VAR7",
+      "type": "RECTANGLE",
+      "widgetType": "TCombobox",
+      "x": 334,
+      "y": 10,
+      "width": 137,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "value": "All",
+      "characters": "All",
+      "options": [
+        "All",
+        "Classic Rock",
+        "Downtempo/Trip-Hop",
+        "Rock Mix",
+        "rock",
+        "rock classics"
+      ],
+      "font": "TkTextFont",
+      "state": "readonly"
+    },
+    {
+      "name": "TCheckbutton_Favorites_only",
+      "type": "RECTANGLE",
+      "widgetType": "TCheckbutton",
+      "x": 486,
+      "y": 10,
+      "width": 111,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Favorites only",
+      "checked": false
+    },
+    {
+      "name": "TLabel_52_stations",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 1270,
+      "y": 11,
+      "width": 74,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "52 stations"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 41,
+      "width": 1334,
+      "height": 548,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TScrollbar_scrollbar",
+      "type": "RECTANGLE",
+      "widgetType": "TScrollbar",
+      "x": 1329,
+      "y": 41,
+      "width": 15,
+      "height": 548,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.85,
+            "g": 0.85,
+            "b": 0.85,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TScrollbar_scrollbar2",
+      "type": "RECTANGLE",
+      "widgetType": "TScrollbar",
+      "x": 10,
+      "y": 574,
+      "width": 1319,
+      "height": 15,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.85,
+            "g": 0.85,
+            "b": 0.85,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "Treeview_treeview",
+      "type": "RECTANGLE",
+      "widgetType": "Treeview",
+      "x": 10,
+      "y": 41,
+      "width": 1319,
+      "height": 533,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "columns": [
+        "name",
+        "genre",
+        "country",
+        "status",
+        "favorite",
+        "plays"
+      ],
+      "columnHeadings": [
+        "Station Name",
+        "Genre",
+        "Country",
+        "Status",
+        "Fav",
+        "Plays"
+      ]
+    },
+    {
+      "name": "TFrame_frame3",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 599,
+      "width": 1334,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 599,
+      "width": 474,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TButton_Play",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 12,
+      "y": 599,
+      "width": 75,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Play"
+    },
+    {
+      "name": "TButton_Add",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 91,
+      "y": 599,
+      "width": 75,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Add"
+    },
+    {
+      "name": "TButton_Edit",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 170,
+      "y": 599,
+      "width": 75,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Edit"
+    },
+    {
+      "name": "TButton_Delete",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 249,
+      "y": 599,
+      "width": 75,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Delete"
+    },
+    {
+      "name": "TButton_Fav",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 328,
+      "y": 599,
+      "width": 59,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Fav"
+    },
+    {
+      "name": "TButton_Check_Status",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 391,
+      "y": 599,
+      "width": 91,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Check Status"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 1053,
+      "y": 599,
+      "width": 291,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TButton_Import",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 1056,
+      "y": 599,
+      "width": 91,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Import"
+    },
+    {
+      "name": "TButton_Export",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 1153,
+      "y": 599,
+      "width": 91,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Export"
+    },
+    {
+      "name": "TButton_Refresh",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 1250,
+      "y": 599,
+      "width": 91,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Refresh"
+    },
+    {
+      "name": "TFrame_frame4",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 608,
+      "width": 1334,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TLabel_Checking:_WNYC_New_Y",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 10,
+      "y": 608,
+      "width": 229,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Checking: WNYC New York (NPR)..."
+    },
+    {
+      "name": "TProgressbar_progressbar",
+      "type": "RECTANGLE",
+      "widgetType": "TProgressbar",
+      "x": 249,
+      "y": 608,
+      "width": 1047,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.2,
+            "g": 0.6,
+            "b": 0.2,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "value": 52.0,
+      "max": 52.0
+    },
+    {
+      "name": "TLabel_52/52",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 1306,
+      "y": 608,
+      "width": 38,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "52/52"
+    }
+  ]
+}

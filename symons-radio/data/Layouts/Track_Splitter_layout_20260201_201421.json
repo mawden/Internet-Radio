@@ -1,0 +1,973 @@
+{
+  "name": "Track_Splitter_Layout",
+  "type": "FRAME",
+  "x": 0,
+  "y": 0,
+  "width": 1354,
+  "height": 637,
+  "backgroundColor": {
+    "r": 0.95,
+    "g": 0.95,
+    "b": 0.95,
+    "a": 1
+  },
+  "children": [
+    {
+      "name": "TLabel_Split_Recordings_int",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 529,
+      "y": 10,
+      "width": 296,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0,
+      "characters": "Split Recordings into Individual Tracks",
+      "font": "Arial 12 bold"
+    },
+    {
+      "name": "TLabel_Split_recordings_int",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 333,
+      "y": 46,
+      "width": 688,
+      "height": 53,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0,
+      "characters": "Split recordings into individual track files using metadata timestamps. Each track saved as separate MP3 with ID3 tags.\nFiles organized by Station/Date in recordings/Split/ folder."
+    },
+    {
+      "name": "TLabelframe_Select_Recording_to_",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 109,
+      "width": 1334,
+      "height": 254,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0,
+      "sectionTitle": "Select Recording to Split",
+      "characters": "Select Recording to Split"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 22,
+      "y": 138,
+      "width": 1310,
+      "height": 175,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TScrollbar_scrollbar",
+      "type": "RECTANGLE",
+      "widgetType": "TScrollbar",
+      "x": 1317,
+      "y": 138,
+      "width": 15,
+      "height": 175,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.85,
+            "g": 0.85,
+            "b": 0.85,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "Listbox_listbox",
+      "type": "RECTANGLE",
+      "widgetType": "Listbox",
+      "x": 22,
+      "y": 138,
+      "width": 1295,
+      "height": 175,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "font": "TkDefaultFont",
+      "foreground": "#000000"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 22,
+      "y": 318,
+      "width": 1310,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1
+    },
+    {
+      "name": "TButton_Refresh_List",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 27,
+      "y": 318,
+      "width": 88,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Refresh List"
+    },
+    {
+      "name": "TButton_Split_Selected_Recor",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 125,
+      "y": 318,
+      "width": 169,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Split Selected Recording"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 10,
+      "y": 373,
+      "width": 1334,
+      "height": 160,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0
+    },
+    {
+      "name": "TLabelframe_Split_Options",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 373,
+      "width": 665,
+      "height": 160,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "sectionTitle": "Split Options",
+      "characters": "Split Options"
+    },
+    {
+      "name": "TCheckbutton_Keep_original_MP3_fi",
+      "type": "RECTANGLE",
+      "widgetType": "TCheckbutton",
+      "x": 22,
+      "y": 404,
+      "width": 253,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Keep original MP3 file after splitting",
+      "checked": true
+    },
+    {
+      "name": "TCheckbutton_Add_ID3_tags_(artist",
+      "type": "RECTANGLE",
+      "widgetType": "TCheckbutton",
+      "x": 22,
+      "y": 429,
+      "width": 260,
+      "height": 21,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "Add ID3 tags (artist/title) to split files",
+      "checked": true
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 22,
+      "y": 454,
+      "width": 246,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Min_track_length:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 22,
+      "y": 454,
+      "width": 122,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Min track length:"
+    },
+    {
+      "name": "TSpinbox_PY_VAR16",
+      "type": "RECTANGLE",
+      "widgetType": "TSpinbox",
+      "x": 146,
+      "y": 454,
+      "width": 65,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.8,
+            "g": 0.8,
+            "b": 0.8,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "10",
+      "characters": "10",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_seconds",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 213,
+      "y": 454,
+      "width": 55,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "seconds"
+    },
+    {
+      "name": "TLabel_(0_=_keep_all_tracks",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 22,
+      "y": 478,
+      "width": 200,
+      "height": 15,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2,
+      "characters": "(0 = keep all tracks, even very short ones)",
+      "font": "Arial 8",
+      "foreground": "gray"
+    },
+    {
+      "name": "TLabelframe_Track_Split_Settings",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 685,
+      "y": 373,
+      "width": 659,
+      "height": 160,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "sectionTitle": "Track Split Settings",
+      "characters": "Track Split Settings"
+    },
+    {
+      "name": "TFrame_frame",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 697,
+      "y": 403,
+      "width": 635,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Silence_threshold:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 697,
+      "y": 403,
+      "width": 122,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Silence threshold:"
+    },
+    {
+      "name": "TSpinbox_PY_VAR17",
+      "type": "RECTANGLE",
+      "widgetType": "TSpinbox",
+      "x": 821,
+      "y": 403,
+      "width": 73,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.8,
+            "g": 0.8,
+            "b": 0.8,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "-40",
+      "characters": "-40",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_dB",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 896,
+      "y": 403,
+      "width": 19,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "dB"
+    },
+    {
+      "name": "TFrame_frame2",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 697,
+      "y": 425,
+      "width": 635,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Min_silence:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 697,
+      "y": 425,
+      "width": 122,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Min silence:"
+    },
+    {
+      "name": "TSpinbox_PY_VAR18",
+      "type": "RECTANGLE",
+      "widgetType": "TSpinbox",
+      "x": 821,
+      "y": 425,
+      "width": 73,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.8,
+            "g": 0.8,
+            "b": 0.8,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "3",
+      "characters": "3",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_seconds",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 896,
+      "y": 425,
+      "width": 55,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "seconds"
+    },
+    {
+      "name": "TFrame_frame3",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 697,
+      "y": 447,
+      "width": 635,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Trim_track_start:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 697,
+      "y": 447,
+      "width": 122,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Trim track start:"
+    },
+    {
+      "name": "TSpinbox_PY_VAR19",
+      "type": "RECTANGLE",
+      "widgetType": "TSpinbox",
+      "x": 821,
+      "y": 447,
+      "width": 73,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.8,
+            "g": 0.8,
+            "b": 0.8,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "5",
+      "characters": "5",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_seconds",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 896,
+      "y": 447,
+      "width": 55,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "seconds"
+    },
+    {
+      "name": "TFrame_frame4",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 697,
+      "y": 469,
+      "width": 635,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Trim_track_end:",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 697,
+      "y": 469,
+      "width": 122,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Trim track end:"
+    },
+    {
+      "name": "TSpinbox_PY_VAR20",
+      "type": "RECTANGLE",
+      "widgetType": "TSpinbox",
+      "x": 821,
+      "y": 469,
+      "width": 73,
+      "height": 20,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.8,
+            "g": 0.8,
+            "b": 0.8,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "value": "2",
+      "characters": "2",
+      "font": "TkTextFont"
+    },
+    {
+      "name": "TLabel_seconds",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 896,
+      "y": 469,
+      "width": 55,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "seconds"
+    },
+    {
+      "name": "TFrame_frame5",
+      "type": "FRAME",
+      "widgetType": "TFrame",
+      "x": 697,
+      "y": 493,
+      "width": 635,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.95,
+            "g": 0.95,
+            "b": 0.95,
+            "a": 1
+          }
+        }
+      ],
+      "level": 2
+    },
+    {
+      "name": "TLabel_Removes_DJ_talk/jing",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 697,
+      "y": 499,
+      "width": 114,
+      "height": 15,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Removes DJ talk/jingles",
+      "font": "Arial 8",
+      "foreground": "gray"
+    },
+    {
+      "name": "TButton_Reset_Defaults",
+      "type": "RECTANGLE",
+      "widgetType": "TButton",
+      "x": 1225,
+      "y": 493,
+      "width": 107,
+      "height": 28,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.9,
+            "g": 0.9,
+            "b": 0.9,
+            "a": 1
+          }
+        }
+      ],
+      "level": 3,
+      "characters": "Reset Defaults"
+    },
+    {
+      "name": "TLabelframe_Progress",
+      "type": "FRAME",
+      "widgetType": "TLabelframe",
+      "x": 10,
+      "y": 543,
+      "width": 1334,
+      "height": 89,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.93,
+            "g": 0.93,
+            "b": 0.93,
+            "a": 1
+          }
+        }
+      ],
+      "level": 0,
+      "sectionTitle": "Progress",
+      "characters": "Progress"
+    },
+    {
+      "name": "TProgressbar_progressbar",
+      "type": "RECTANGLE",
+      "widgetType": "TProgressbar",
+      "x": 22,
+      "y": 577,
+      "width": 1310,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0.2,
+            "g": 0.6,
+            "b": 0.2,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "value": 0,
+      "max": 100.0
+    },
+    {
+      "name": "TLabel_Found_39_recordings_",
+      "type": "TEXT",
+      "widgetType": "TLabel",
+      "x": 565,
+      "y": 601,
+      "width": 224,
+      "height": 19,
+      "opacity": 1.0,
+      "fills": [
+        {
+          "type": "SOLID",
+          "color": {
+            "r": 0,
+            "g": 0,
+            "b": 0,
+            "a": 1
+          }
+        }
+      ],
+      "level": 1,
+      "characters": "Found 39 recordings ready to split",
+      "foreground": "black"
+    }
+  ]
+}
