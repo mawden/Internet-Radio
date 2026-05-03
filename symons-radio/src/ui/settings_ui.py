@@ -188,6 +188,11 @@ class SettingsUI(BaseUIComponent):
         )
         self.audio_selector_frame.pack(fill='x', pady=(0, 5), anchor='w')
 
+        ttk.Button(
+            parent, text="Refresh Devices",
+            command=self._refresh_audio_devices, width=16
+        ).pack(anchor='w', pady=(0, 4))
+
         # Mirror selection in settings_vars for persistence
         devices = self.audio_selector_frame._devices
         first_label = devices[0]['label'] if devices else ''
@@ -200,6 +205,15 @@ class SettingsUI(BaseUIComponent):
         self.settings_vars['audio_device'].set(device['label'])
         if self.on_audio_device_change:
             self.on_audio_device_change(device)
+
+    def _refresh_audio_devices(self):
+        """Re-enumerate audio devices (e.g. after Bluetooth connects)."""
+        if self.audio_selector_frame:
+            self.audio_selector_frame.refresh()
+            devices = self.audio_selector_frame._devices
+            first_label = devices[0]['label'] if devices else ''
+            if 'audio_device' not in self.settings_vars:
+                self.settings_vars['audio_device'] = tk.StringVar(value=first_label)
 
     def _build_log_management_section(self, parent):
         """Build log file management section"""

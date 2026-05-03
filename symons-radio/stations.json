@@ -59,8 +59,8 @@
     "volume": 50,
     "custom": true,
     "country": "Germany",
-    "last_played": "2026-01-29T20:39:45.946025",
-    "play_count": 1
+    "last_played": "2026-03-05T18:42:50.184941",
+    "play_count": 2
   },
   "ROCK ANTENNE Classic Perlen": {
     "url": "http://mp3channels.webradio.rockantenne.de/classic-perlen",
@@ -165,7 +165,9 @@
     "favorite": false,
     "status": "online",
     "volume": 50,
-    "custom": true
+    "custom": true,
+    "last_played": "2026-03-05T18:42:04.804171",
+    "play_count": 1
   },
   "181.FM - 80s Hairband": {
     "url": "http://listen.181fm.com/181-hairband_128k.mp3",

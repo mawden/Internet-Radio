@@ -48,3 +48,6 @@ scipy
 
 # Global hotkeys (minimised window volume control)
 keyboard
+
+# System tray icon (minimise to tray)
+pystray

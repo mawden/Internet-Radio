@@ -48,8 +48,40 @@ def get_platform():
 # Audio device enumeration
 # ---------------------------------------------------------------------------
 
-def _get_devices_linux():
-    """Enumerate ALSA playback devices via aplay -l."""
+def _get_devices_pulse():
+    """Enumerate PulseAudio/PipeWire sinks via pactl list sinks."""
+    devices = []
+    try:
+        result = subprocess.run(
+            ['pactl', 'list', 'sinks'],
+            capture_output=True, text=True, timeout=5
+        )
+        if result.returncode != 0:
+            return []
+        current_name = None
+        current_desc = None
+        for line in result.stdout.splitlines():
+            stripped = line.strip()
+            if stripped.startswith('Name:'):
+                current_name = stripped.split(':', 1)[1].strip()
+            elif stripped.startswith('Description:'):
+                current_desc = stripped.split(':', 1)[1].strip()
+                if current_name and current_desc:
+                    devices.append({
+                        'label': current_desc,
+                        'sink_name': current_name,
+                        'output_type': 'pulse',
+                        'platform': 'linux',
+                    })
+                current_name = None
+                current_desc = None
+    except (FileNotFoundError, subprocess.TimeoutExpired):
+        return []
+    return devices
+
+
+def _get_devices_alsa():
+    """Enumerate raw ALSA playback devices via aplay -l (fallback when PulseAudio/PipeWire unavailable)."""
     devices = []
     try:
         result = subprocess.run(
@@ -69,25 +101,19 @@ def _get_devices_linux():
                     if dev_match:
                         device_num = dev_match.group(1)
                         dev_rest = dev_match.group(2)
-                        # Extract device friendly name from brackets if present
                         if '[' in dev_rest and ']' in dev_rest:
                             dev_friendly = dev_rest[dev_rest.index('[') + 1: dev_rest.index(']')]
                         else:
                             dev_friendly = dev_rest.strip()
                     else:
-                        # No device part found — fall back to card name
                         device_num = '0'
                         brackets = re.findall(r'\[([^\]]+)\]', rest)
                         dev_friendly = brackets[0] if brackets else rest.strip().split(',')[0].strip()
 
-                    # Extract card long name for context
                     card_brackets = re.findall(r'\[([^\]]+)\]', rest.split(',')[0])
                     card_name = card_brackets[0] if card_brackets else f'Card {card_num}'
 
-                    # Unique label: "Device Name (Card Name)" e.g. "ALC3234 Analog (HDA Intel PCH)"
                     label = f'{dev_friendly} ({card_name})'
-
-                    # plughw:N,N addresses the specific card+device with format conversion
                     alsa_key = f'plughw:{card_num},{device_num}'
 
                     devices.append({
@@ -95,20 +121,29 @@ def _get_devices_linux():
                         'card': card_num,
                         'device': device_num,
                         'alsa_key': alsa_key,
+                        'output_type': 'alsa',
                         'platform': 'linux',
                     })
                 except (ValueError, IndexError):
                     continue
     except (FileNotFoundError, subprocess.TimeoutExpired):
-        # aplay not available — return a single generic default
         devices.append({
             'label': 'System Default',
             'card': '0',
             'device': '0',
             'alsa_key': 'default',
+            'output_type': 'alsa',
             'platform': 'linux',
         })
     return devices
+
+
+def _get_devices_linux():
+    """Return Linux audio output devices, preferring PulseAudio/PipeWire sinks over raw ALSA."""
+    pulse = _get_devices_pulse()
+    if pulse:
+        return pulse
+    return _get_devices_alsa()
 
 
 def _get_devices_windows():
@@ -203,16 +238,6 @@ def get_audio_devices():
 # VLC instance factory
 # ---------------------------------------------------------------------------
 
-def _vlc_aout_flag():
-    """Return the correct VLC --aout flag for this platform."""
-    p = get_platform()
-    return {
-        'linux':   '--aout=alsa',
-        'windows': '--aout=mmdevapi',
-        'macos':   '--aout=auhal',
-    }.get(p, '--aout=alsa')
-
-
 def create_vlc_instance(device: dict):
     """
     Create and return a configured vlc.Instance for the given device dict.
@@ -227,18 +252,29 @@ def create_vlc_instance(device: dict):
         print("python-vlc is not installed.")
         return None
 
-    aout = _vlc_aout_flag()
-    args = [aout]
-
+    import os
+    args = []
     p = device.get('platform', get_platform())
     if p == 'linux':
-        alsa_key = device.get('alsa_key', 'default')
-        args.append(f'--alsa-audio-device={alsa_key}')
+        output_type = device.get('output_type', 'pulse')
+        if output_type == 'pulse':
+            args.append('--aout=pulse')
+            sink = device.get('sink_name', '')
+            if sink:
+                os.environ['PULSE_SINK'] = sink
+            else:
+                os.environ.pop('PULSE_SINK', None)
+        else:
+            os.environ.pop('PULSE_SINK', None)
+            args.append('--aout=alsa')
+            args.append(f'--alsa-audio-device={device.get("alsa_key", "default")}')
     elif p == 'windows':
+        args.append('--aout=mmdevapi')
         name = device.get('device_name', '')
         if name:
             args.append(f'--mmdevapi-audio-device={name}')
     elif p == 'macos':
+        args.append('--aout=auhal')
         name = device.get('device_name', '')
         if name:
             args.append(f'--auhal-audio-device={name}')
@@ -325,6 +361,36 @@ class AudioSelectorFrame(tk.LabelFrame):
             if d['label'] == label:
                 return d
         return None
+
+    def refresh(self):
+        """Re-enumerate audio devices and rebuild the radio buttons."""
+        current_label = self._var.get()
+
+        for widget in self.winfo_children():
+            widget.destroy()
+
+        self._devices = get_audio_devices()
+
+        # Restore previous selection if device still exists, else pick first
+        labels = [d['label'] for d in self._devices]
+        if current_label in labels:
+            self._var.set(current_label)
+        elif self._devices:
+            self._var.set(self._devices[0]['label'])
+
+        for device in self._devices:
+            rb = tk.Radiobutton(
+                self,
+                text=device['label'],
+                variable=self._var,
+                value=device['label'],
+                command=self._on_select,
+                anchor='w',
+            )
+            rb.pack(fill='x', padx=4, pady=1)
+
+        if not self._devices:
+            tk.Label(self, text='No audio devices found.', fg='red').pack()
 
 
 # ---------------------------------------------------------------------------

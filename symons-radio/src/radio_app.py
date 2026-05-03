@@ -9,6 +9,7 @@ import threading
 import os
 import shutil
 import json
+import subprocess
 from pathlib import Path
 from typing import Optional
 import vlc
@@ -182,19 +183,35 @@ class RadioPlayerApp:
         # Metadata monitoring
         self._metadata_monitor_active = False
         self._metadata_thread: Optional[threading.Thread] = None
-        
+
+        # Silent keepalive stream — holds PipeWire audio device open so Bluetooth
+        # speakers don't disconnect during the brief gap between station switches.
+        self._audio_keepalive_proc = None
+        if get_platform() == 'linux' and self._current_audio_device:
+            self._start_audio_keepalive()
+
         self.log("Core components initialized", "INFO")
 
     def _create_vlc_instance(self, device=None):
         """Create a VLC instance with device-specific audio output flags."""
-        # Keep all existing flags except --aout (we derive that from the device)
         args = [a for a in VLC_INSTANCE_OPTIONS if not a.startswith('--aout=')]
 
         if device:
             p = device.get('platform', get_platform())
             if p == 'linux':
-                args.append('--aout=alsa')
-                args.append(f'--alsa-audio-device={device.get("alsa_key", "default")}')
+                output_type = device.get('output_type', 'pulse')
+                if output_type == 'pulse':
+                    args.append('--aout=pulse')
+                    # PULSE_SINK env var is how VLC 3.x routes to a specific PipeWire/PA sink
+                    sink = device.get('sink_name', '')
+                    if sink:
+                        os.environ['PULSE_SINK'] = sink
+                    else:
+                        os.environ.pop('PULSE_SINK', None)
+                else:
+                    os.environ.pop('PULSE_SINK', None)
+                    args.append('--aout=alsa')
+                    args.append(f'--alsa-audio-device={device.get("alsa_key", "default")}')
             elif p == 'windows':
                 args.append('--aout=mmdevapi')
                 name = device.get('device_name', '')
@@ -209,6 +226,31 @@ class RadioPlayerApp:
             args = list(VLC_INSTANCE_OPTIONS)
 
         return vlc.Instance(*args)
+
+    def _start_audio_keepalive(self):
+        """Play a silent stream via paplay to keep the PipeWire sink active."""
+        self._stop_audio_keepalive()
+        sink = (self._current_audio_device or {}).get('sink_name', '')
+        cmd = ['paplay', '--raw', '--channels=2', '--rate=44100', '--format=s16le']
+        if sink:
+            cmd += ['--device', sink]
+        cmd.append('/dev/zero')
+        try:
+            self._audio_keepalive_proc = subprocess.Popen(
+                cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+            )
+        except FileNotFoundError:
+            self._audio_keepalive_proc = None
+
+    def _stop_audio_keepalive(self):
+        """Terminate the silent keepalive stream."""
+        if self._audio_keepalive_proc:
+            try:
+                self._audio_keepalive_proc.terminate()
+                self._audio_keepalive_proc.wait(timeout=2)
+            except Exception:
+                pass
+            self._audio_keepalive_proc = None
 
     def _load_profile(self):
         """Load profile.json to determine which tabs to enable."""
@@ -2090,11 +2132,18 @@ class RadioPlayerApp:
 
     def _on_audio_device_changed(self, device):
         """Handle audio output device change from Settings tab."""
-        # Skip if the same device is already active
-        if (self._current_audio_device and
-                device.get('alsa_key') == self._current_audio_device.get('alsa_key') and
-                device.get('device_name') == self._current_audio_device.get('device_name')):
-            return
+        # Skip if the same device is already active — compare by sink_name (pulse)
+        # or alsa_key/device_name (other backends)
+        if self._current_audio_device:
+            cur = self._current_audio_device
+            if (device.get('sink_name') and
+                    device.get('sink_name') == cur.get('sink_name')):
+                return
+            if (not device.get('sink_name') and
+                    device.get('alsa_key') == cur.get('alsa_key') and
+                    device.get('device_name') == cur.get('device_name') and
+                    device.get('label') == cur.get('label')):
+                return
 
         was_playing = self.is_playing
         saved_station = self.current_station
@@ -2106,6 +2155,8 @@ class RadioPlayerApp:
             self._stop_library_playback()
 
         self._rebuild_vlc_for_device(device)
+        if get_platform() == 'linux':
+            self._start_audio_keepalive()
 
         if was_playing and saved_station:
             self.play_station(saved_station.name)
@@ -2493,10 +2544,14 @@ class RadioPlayerApp:
                 f"Try to play anyway?"):
                 return
 
-        # Stop current playback
+        # When switching stations keep the audio device open (avoids Bluetooth
+        # disconnects caused by PipeWire suspending the sink on stream close).
+        # Only stop the metadata monitor; the player itself keeps running.
         if self.is_playing:
-            self.stop_playback()
-        
+            self._stop_metadata_monitor()
+            self.current_station = None
+            self.is_playing = False
+
         # Create media
         media = self.vlc_instance.media_new(station.url)
         self.player.set_media(media)
@@ -5008,5 +5063,7 @@ class RadioPlayerApp:
                 self.player.release()
         except:
             pass
+
+        self._stop_audio_keepalive()
 
         self.log("Application shutdown complete", "INFO")
