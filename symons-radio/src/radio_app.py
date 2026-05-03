@@ -193,7 +193,7 @@ class RadioPlayerApp:
         self.log("Core components initialized", "INFO")
 
     def _create_vlc_instance(self, device=None):
-        """Create a VLC instance with device-specific audio output flags."""
+        """Create a VLC instance targeting the given device."""
         args = [a for a in VLC_INSTANCE_OPTIONS if not a.startswith('--aout=')]
 
         if device:
@@ -201,15 +201,17 @@ class RadioPlayerApp:
             if p == 'linux':
                 output_type = device.get('output_type', 'pulse')
                 if output_type == 'pulse':
-                    args.append('--aout=pulse')
-                    # PULSE_SINK env var is how VLC 3.x routes to a specific PipeWire/PA sink
+                    # Set PipeWire/PulseAudio default sink so VLC routes there.
+                    # PULSE_SINK is unreliable inside the same process; using
+                    # pactl set-default-sink is the correct cross-process method.
                     sink = device.get('sink_name', '')
                     if sink:
-                        os.environ['PULSE_SINK'] = sink
-                    else:
-                        os.environ.pop('PULSE_SINK', None)
+                        subprocess.run(
+                            ['pactl', 'set-default-sink', sink],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+                        )
+                    args.append('--aout=pulse')
                 else:
-                    os.environ.pop('PULSE_SINK', None)
                     args.append('--aout=alsa')
                     args.append(f'--alsa-audio-device={device.get("alsa_key", "default")}')
             elif p == 'windows':

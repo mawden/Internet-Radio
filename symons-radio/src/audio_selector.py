@@ -252,20 +252,19 @@ def create_vlc_instance(device: dict):
         print("python-vlc is not installed.")
         return None
 
-    import os
     args = []
     p = device.get('platform', get_platform())
     if p == 'linux':
         output_type = device.get('output_type', 'pulse')
         if output_type == 'pulse':
-            args.append('--aout=pulse')
             sink = device.get('sink_name', '')
             if sink:
-                os.environ['PULSE_SINK'] = sink
-            else:
-                os.environ.pop('PULSE_SINK', None)
+                subprocess.run(
+                    ['pactl', 'set-default-sink', sink],
+                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL
+                )
+            args.append('--aout=pulse')
         else:
-            os.environ.pop('PULSE_SINK', None)
             args.append('--aout=alsa')
             args.append(f'--alsa-audio-device={device.get("alsa_key", "default")}')
     elif p == 'windows':
