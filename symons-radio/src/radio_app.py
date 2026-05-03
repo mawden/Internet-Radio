@@ -7,10 +7,13 @@ import tkinter as tk
 from tkinter import ttk
 import threading
 import os
+import shutil
 import json
+from pathlib import Path
 from typing import Optional
 import vlc
 from audio_selector import get_audio_devices, get_platform
+from nas_path_manager import get_db_path  # requires Apps/Common in sys.path (set by main.py)
 
 # Core modules
 from core.constants import *
@@ -127,9 +130,20 @@ class RadioPlayerApp:
         self.vlc_instance = self._create_vlc_instance(self._current_audio_device)
         self.player = self.vlc_instance.media_player_new()
         
-        # Station management
+        # Station management — stations.json follows the user (NAS / travel / local).
+        # All other data (recordings, library, mood map) remains machine-local.
+        _stations_dir = get_db_path("internet_radio").parent
+        _stations_path = str(_stations_dir / "stations.json")
+
+        # One-time migration: copy stations.json from the old in-app location if the
+        # new path doesn't exist yet and the old file does.
+        _old_stations = Path(__file__).parent.parent / "stations.json"
+        if not (_stations_dir / "stations.json").exists() and _old_stations.exists():
+            shutil.copy2(_old_stations, _stations_path)
+            self.log(f"Migrated stations.json to {_stations_path}", "INFO")
+
         self.station_manager = StationManager(
-            stations_file=STATIONS_FILE,
+            stations_file=_stations_path,
             logger=self.log
         )
         

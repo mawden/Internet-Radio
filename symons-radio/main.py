@@ -15,6 +15,13 @@ def main():
     src_dir = os.path.join(script_dir, 'src')
     if src_dir not in sys.path:
         sys.path.insert(0, src_dir)
+
+    # Add Apps/Common to path for shared modules (nas_path_manager etc.)
+    # symons-radio/ -> Internet Radio/ -> Apps/
+    _apps_dir = os.path.dirname(os.path.dirname(script_dir))
+    _common_dir = os.path.join(_apps_dir, 'Common')
+    if os.path.isdir(_common_dir) and _common_dir not in sys.path:
+        sys.path.insert(0, _common_dir)
     
     # Change to script directory
     os.chdir(script_dir)
