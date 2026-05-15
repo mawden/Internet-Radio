@@ -29,10 +29,10 @@ DEFAULT_BITRATE = 128
 DEFAULT_SPLIT_DURATION = 60  # minutes
 DEFAULT_METADATA_CACHE_DURATION = 3600  # seconds
 
-# File Paths - recordings in app's data directory
+# File Paths - recordings/library in ~/Music (outside ~/Apps, not USB-synced)
 _APP_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-RECORDINGS_DIR = os.path.join(_APP_DIR, 'data', 'Recordings')
-LIBRARY_DIR = os.path.join(_APP_DIR, 'data', 'Library')
+RECORDINGS_DIR = os.path.join(os.path.expanduser('~'), 'Music', 'Internet Radio', 'Recordings')
+LIBRARY_DIR = os.path.join(os.path.expanduser('~'), 'Music', 'Internet Radio', 'Library')
 STATIONS_FILE = 'stations.json'
 NOTES_FILE = 'notes.json'
 SCHEDULE_FILE = 'schedules.json'
